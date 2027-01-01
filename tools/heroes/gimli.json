@@ -1,0 +1,524 @@
+{
+ "slug": "gimli",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 216.62,
+   "base": 100,
+   "per_level": 2.38
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 92.22,
+   "base": 54,
+   "per_level": 0.78
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 69.3,
+   "base": 35,
+   "per_level": 0.7
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Experienced Warrior",
+    "fr": "Guerrier aguerri"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal Attack Damage +**4 → 60**%",
+    "fr": "[Commandant] Dégâts des attaques normales +**4 → 60**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Self] Damage against Melee units +10%"
+    ],
+    "fr": [
+     "[Soi-même] Dégâts contre les unités de mêlée +10%"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Hunt Down",
+      "fr": "Traque"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "2, 2, 2, 2, 2, 2, 2",
+     "desc": {
+      "en": "[After the Commander Attacks] [Against Enemy Target] Damage dealt +**1.6 → 11.2**% (effect modified by Might stat) for **2** round(s), up to **2** stack(s)",
+      "fr": "[Après l'attaque du commandant] [Contre la cible] Dégâts infligés +**1,6 → 11,2**% (effet modifié par la Puissance) pendant **2** rounds, jusqu'à **2** cumuls"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.6",
+        "3.2",
+        "4.8",
+        "6.4",
+        "8",
+        "9.6",
+        "11.2"
+       ]
+      },
+      {
+       "label": {
+        "en": "Duration, rounds",
+        "fr": "Durée, rounds"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Collaboration",
+      "fr": "Collaboration"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **17.8 → 125**% Physical Damage",
+      "fr": "[Commandant] Les attaques normales infligent **17,8 → 125**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "17.8",
+        "35.7",
+        "53.5",
+        "71.4",
+        "89.2",
+        "107.1",
+        "125"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lockbearer",
+    "fr": "Porteur des mèches"
+   },
+   "icon": "icons/titles/lock-of-hair.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[2 Allied Unit(s)] **30**% chance of recovering **3.3 → 50**% HP when damage is sustained",
+    "fr": "[2 unités alliées] **30**% de chances de récupérer **3,3 → 50**% de PV en subissant des dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "3.3",
+      "6.6",
+      "10",
+      "13.3",
+      "16.6",
+      "20",
+      "23.3",
+      "26.6",
+      "30",
+      "33.3",
+      "36.6",
+      "40",
+      "43.3",
+      "46.6",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "HP Recovery is modified by Focus stat"
+    ],
+    "fr": [
+     "La récupération de PV est modifiée par la Concentration"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Friendly Relations",
+      "fr": "Relations amicales"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Elves and Dwarves] Damage received -**2 → 14**%",
+      "fr": "[Elfes et Nains] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Protect Elves",
+      "fr": "Protection des Elfes"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Dwarves Unit with the Highest Defence] Protects all Elves, and Defense +**4.2 → 30**%",
+      "fr": "[Unité naine à la Défense la plus élevée] Protège tous les Elfes, Défense +**4,2 → 30**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Durin's Blood",
+    "fr": "Sang de Durin"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Skill damage +**2.3 → 35**% during combat",
+    "fr": "Dégâts de compétence +**2,3 → 35**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Skill damage bonus, %",
+      "fr": "Bonus de dégâts de compétence, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Whirlwind",
+      "fr": "Tourbillon"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage, prioritising melee units",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts physiques, en priorité aux unités de mêlée"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "All-In",
+      "fr": "Tout pour le tout"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **107.1 → 750**% Physical Damage. The next damage dealt by the hero is reduced by **7.1 → 50**%",
+      "fr": "Inflige **107,1 → 750**% de dégâts physiques. Les prochains dégâts infligés par le héros sont réduits de **7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "107.1",
+        "214.2",
+        "321.4",
+        "428.5",
+        "535.7",
+        "642.8",
+        "750"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage reduction, %",
+        "fr": "Réduction des prochains dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of the Glittering Caves",
+    "fr": "Seigneur des Cavernes étincelantes"
+   },
+   "icon": "icons/titles/dwarf-axe.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against Enemy Melee Units] Damage dealt +**1.6 → 25**%",
+    "fr": "[Contre les unités de mêlée ennemies] Dégâts infligés +**1,6 → 25**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.6",
+      "3.3",
+      "5",
+      "6.6",
+      "8.3",
+      "10",
+      "11.6",
+      "13.3",
+      "15",
+      "16.6",
+      "18.3",
+      "20",
+      "21.6",
+      "23.3",
+      "25"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] Damage from Melee Units -5%"
+    ],
+    "fr": [
+     "[Armée] Dégâts des unités de mêlée -5%"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Break Defences",
+      "fr": "Brise-défense"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **37.1 → 260**% Physical Damage, Defence -**4.2 → 30**% for 1 round(s)",
+      "fr": "[Contre 1 cible ennemie] Inflige **37,1 → 260**% de dégâts physiques, Défense -**4,2 → 30**% pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      },
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Heavily Wounded",
+      "fr": "Grièvement blessé"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **70 → 490**% Physical Damage. The target cannot recover HP for 2 round(s)",
+      "fr": "Inflige **70 → 490**% de dégâts physiques. La cible ne peut pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "70",
+        "140",
+        "210",
+        "280",
+        "350",
+        "420",
+        "490"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

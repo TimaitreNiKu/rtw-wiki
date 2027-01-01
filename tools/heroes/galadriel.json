@@ -1,0 +1,474 @@
+{
+ "slug": "galadriel",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 88.81,
+   "base": 55,
+   "per_level": 0.69
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 265.39,
+   "base": 113,
+   "per_level": 3.11
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 76.16,
+   "base": 35,
+   "per_level": 0.84
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Mistress of Magic",
+    "fr": "Maîtresse de la magie"
+   },
+   "icon": "icons/titles/magic-hand.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Galadriel] Focus Damage +**3 → 45**%",
+    "fr": "[Galadriel] Dégâts de Concentration +**3 → 45**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24",
+      "27",
+      "30",
+      "33",
+      "36",
+      "39",
+      "42",
+      "45"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Normal attacks now cause Focus Damage"
+    ],
+    "fr": [
+     "Les attaques normales infligent désormais des dégâts de Concentration"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Surge",
+      "fr": "Déferlement"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "Deals Focus Damage twice, **21.4 → 150**% each. Each hit picks a different target",
+      "fr": "Inflige deux fois des dégâts de Concentration de **21,4 → 150**%. Chaque coup choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "21.4",
+        "42.8",
+        "64.2",
+        "85.7",
+        "107.1",
+        "128.5",
+        "150"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Focus Wrath",
+      "fr": "Courroux de Concentration"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **28.2 → 198**% Focus Damage once (Effect modified by Focus stat) and inflicts Madness for 1 round(s)",
+      "fr": "[Contre 1 unité ennemie] Inflige **28,2 → 198**% de dégâts de Concentration une fois (effet modifié par la Concentration) et provoque la Folie pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "28.2",
+        "56.5",
+        "84.8",
+        "113.1",
+        "141.4",
+        "169.7",
+        "198"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lady of Lórien",
+    "fr": "Dame de Lórien"
+   },
+   "icon": "icons/titles/elf-circlet.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Units] Recovery received +**2 → 30**%",
+    "fr": "[Unités alliées] Soins reçus +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Recovery bonus, %",
+      "fr": "Bonus de soins reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Parting Gift",
+      "fr": "Cadeau d'adieu"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "8",
+     "desc": {
+      "en": "[Round 8] [All Allied Units] Recover **54.2 → 380**% HP (effect modified by Focus stat)",
+      "fr": "[Round 8] [Toutes les unités alliées] Récupèrent **54,2 → 380**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "54.2",
+        "108.5",
+        "162.8",
+        "217.1",
+        "271.4",
+        "325.7",
+        "380"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Purity",
+      "fr": "Pureté"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] [All Allies] **14.3 → 100**% chance of removing one random debuff",
+      "fr": "[Chaque round] [Tous les alliés] **14,3 → 100**% de chances de retirer un affaiblissement au hasard"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "White Council",
+    "fr": "Conseil Blanc"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] First 3 instance(s) of damage received -**1.2 → 19**% (effect modified by Focus stat)",
+    "fr": "[Toutes les unités alliées] Les 3 premières instances de dégâts reçus -**1,2 → 19**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.2",
+      "2.5",
+      "3.8",
+      "5",
+      "6.3",
+      "7.6",
+      "8.8",
+      "10.1",
+      "11.4",
+      "12.6",
+      "13.9",
+      "15.2",
+      "16.4",
+      "17.7",
+      "19"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage reduction effect triggers an additional time"
+    ],
+    "fr": [
+     "L'effet de réduction des dégâts se déclenche une fois de plus"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Damage against Orcs, Uruk-hai Units and Trolls +**4 → 28**%",
+      "fr": "[Tous les alliés] Dégâts contre les Orques, les Uruk-hai et les Trolls +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Nenya's Guardian",
+    "fr": "Gardienne de Nenya"
+   },
+   "icon": "icons/titles/flower-ring.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Galadriel] Focus +**2 → 30**%",
+    "fr": "[Galadriel] Concentration +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Ring of Water",
+      "fr": "Anneau de l'Eau"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[1 Allied Unit(s)] Recover **51.4 → 360**% HP and gain a **50**% chance of recovering an additional **51.4 → 360**% HP",
+      "fr": "[1 unité alliée] Récupère **51,4 → 360**% de PV, avec **50**% de chances de récupérer **51,4 → 360**% de PV de plus"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "51.4",
+        "102.8",
+        "154.2",
+        "205.7",
+        "257.1",
+        "308.5",
+        "360"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Magical Barrier",
+      "fr": "Barrière magique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Army Defence +**3.2 → 23** during combat (effect modified by Focus stat)",
+      "fr": "Défense de l'armée +**3,2 → 23** pendant le combat (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Army Defence bonus",
+        "fr": "Bonus de défense de l'armée"
+       },
+       "values": [
+        "3.2",
+        "6.5",
+        "9.8",
+        "13.1",
+        "16.4",
+        "19.7",
+        "23"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  }
+ ]
+}

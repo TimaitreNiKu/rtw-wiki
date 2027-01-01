@@ -1,0 +1,524 @@
+{
+ "slug": "korol-mertvetsov",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 160.38,
+   "base": 81,
+   "per_level": 1.62
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 130.98,
+   "base": 81,
+   "per_level": 1.02
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 191.82,
+   "base": 85,
+   "per_level": 2.18
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Incorporeal",
+    "fr": "Incorporel"
+   },
+   "icon": "icons/titles/dead-king.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Normal attacks deal **106.6 → 200**% Focus Damage",
+    "fr": "Les attaques normales infligent **106,6 → 200**% de dégâts de Concentration"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "106.6",
+      "113.3",
+      "120",
+      "126.6",
+      "133.3",
+      "140",
+      "146.6",
+      "153.3",
+      "160",
+      "166.6",
+      "173.3",
+      "180",
+      "186.6",
+      "193.3",
+      "200"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Boggle",
+      "fr": "Effarement"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **18.2 → 128**% Focus Damage (effect modified by Focus stat), next Damage Received +**2.4 → 16.8**% (effect modified by Focus stat)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **18,2 → 128**% de dégâts de Concentration (effet modifié par la Concentration), prochains dégâts reçus +**2,4 → 16,8**% (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Next damage received bonus, %",
+        "fr": "Bonus de prochains dégâts reçus, %"
+       },
+       "values": [
+        "2.4",
+        "4.8",
+        "7.2",
+        "9.6",
+        "12",
+        "14.4",
+        "16.8"
+       ]
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "18.2",
+        "36.5",
+        "54.8",
+        "73.1",
+        "91.4",
+        "109.7",
+        "128"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Dreadful Presence",
+      "fr": "Présence terrifiante"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 3 Enemy Target(s)] Deals **13.7 → 96**% Focus Damage (effect modified by Focus stat) and can only cause minimum damage for the next 1 round(s)",
+      "fr": "[Contre 3 cibles ennemies] Inflige **13,7 → 96**% de dégâts de Concentration (effet modifié par la Concentration) ; elles n'infligent que des dégâts minimaux pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "13.7",
+        "27.4",
+        "41.1",
+        "54.8",
+        "68.5",
+        "82.2",
+        "96"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Betrayer",
+    "fr": "Traître"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Damage +**1.4 → 21**%",
+    "fr": "[Toutes les unités alliées] Dégâts +**1,4 → 21**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.4",
+      "2.8",
+      "4.2",
+      "5.6",
+      "7",
+      "8.4",
+      "9.8",
+      "11.2",
+      "12.6",
+      "14",
+      "15.4",
+      "16.8",
+      "18.2",
+      "19.6",
+      "21"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy and Allied Units] Cannot be healed"
+    ],
+    "fr": [
+     "[Unités ennemies et alliées] Ne peuvent pas être soignées"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Intimidation",
+      "fr": "Intimidation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander] Might -**4 → 28** each round, **2.1 → 15**% chance to inflict Stun",
+      "fr": "[Contre le commandant ennemi] Puissance -**4 → 28** chaque round, **2,1 → 15**% de chances de l'étourdir"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Might reduction",
+        "fr": "Réduction de Puissance"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "2.1",
+        "4.2",
+        "6.4",
+        "8.5",
+        "10.7",
+        "12.8",
+        "15"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Confusion",
+      "fr": "Confusion"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander] Focus -**4 → 28** each round, **4.3 → 30**% chance to inflict Silence",
+      "fr": "[Contre le commandant ennemi] Concentration -**4 → 28** chaque round, **4,3 → 30**% de chances de le réduire au Silence"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus reduction",
+        "fr": "Réduction de Concentration"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Silence chance, %",
+        "fr": "Chance de Silence, %"
+       },
+       "values": [
+        "4.3",
+        "8.6",
+        "12.9",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Men of the Mountains",
+    "fr": "Hommes des Montagnes"
+   },
+   "icon": "icons/titles/charging-warrior.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[King of the Dead] Focus +**1 → 15**% during combat [Allied and Enemy Units] Deal minimum damage",
+    "fr": "[Roi des Morts] Concentration +**1 → 15**% pendant le combat. [Unités alliées et ennemies] Infligent des dégâts minimaux"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus, %",
+      "fr": "Bonus de Concentration, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Focus Wrath",
+      "fr": "Courroux de Concentration"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **28.2 → 198**% Focus Damage once (Effect modified by Focus stat) and inflicts Madness for 1 round(s)",
+      "fr": "[Contre 1 unité ennemie] Inflige **28,2 → 198**% de dégâts de Concentration une fois (effet modifié par la Concentration) et provoque la Folie pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "28.2",
+        "56.5",
+        "84.8",
+        "113.1",
+        "141.4",
+        "169.7",
+        "198"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Chaotic Retreat",
+      "fr": "Retraite chaotique"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Defence -**5 → 35**",
+      "fr": "[Unités ennemies] Défense -**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Army of the Dead",
+    "fr": "Armée des Morts"
+   },
+   "icon": "icons/titles/skeleton-warrior.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied 1 Undead] Recovers **2.5 → 38**% HP twice (Effect modified by Focus stat). Unaffected by HP recovery debuffs",
+    "fr": "[1 unité de morts-vivants alliée] Récupère **2,5 → 38**% de PV deux fois (effet modifié par la Concentration). Insensible aux effets qui réduisent les soins"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "2.5",
+      "5",
+      "7.6",
+      "10.1",
+      "12.6",
+      "15.2",
+      "17.7",
+      "20.2",
+      "22.8",
+      "25.3",
+      "27.8",
+      "30.4",
+      "32.9",
+      "35.4",
+      "38"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[All Allied Undead Units] Gain Stun Immunity"
+    ],
+    "fr": [
+     "[Toutes les unités de morts-vivants alliées] Immunité à l'étourdissement"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Frightened",
+      "fr": "Effroi"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 4 Round(s)] [Against 2 Enemy Unit(s)] Each round, **7.1 → 50**% chance to Stun",
+      "fr": "[4 premiers rounds] [Contre 2 unités ennemies] Chaque round, **7,1 → 50**% de chances d'étourdir"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Dead Men of Dunharrow",
+      "fr": "Morts de Dunharrow"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Undead] Damage received -**1 → 7**% [Against Enemy non-Undead Units] Damage received +**2 → 14**%",
+      "fr": "[Morts-vivants alliés] Dégâts reçus -**1 → 7**%. [Contre les unités ennemies non mortes-vivantes] Dégâts reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      },
+      {
+       "label": {
+        "en": "Enemy damage received bonus, %",
+        "fr": "Bonus de dégâts reçus par l'ennemi, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

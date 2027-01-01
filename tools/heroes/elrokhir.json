@@ -1,0 +1,375 @@
+{
+ "slug": "elrokhir",
+ "ability": {
+  "en": "Balanced",
+  "icon": "icons/abilities/balance.webp"
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 203.61,
+   "base": 86,
+   "per_level": 1.89
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 193.3,
+   "base": 85,
+   "per_level": 1.7
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 159.21,
+   "base": 71,
+   "per_level": 1.29
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Grey Company",
+    "fr": "Compagnie grise"
+   },
+   "icon": "icons/titles/ranger.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[2 Target(s)] Deal **6.6 → 100**%-**23.3 → 350**% Physical Damage",
+    "fr": "[2 cibles] Inflige **6,6 → 100**%-**23,3 → 350**% de dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Minimum Physical Damage, %",
+      "fr": "Dégâts physiques minimum, %"
+     },
+     "max": 100,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Maximum Physical Damage, %",
+      "fr": "Dégâts physiques maximum, %"
+     },
+     "max": 350,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Minimum damage increased to 150% of base"
+    ],
+    "fr": [
+     "Dégâts minimum portés à 150% de la base"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renfort"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "max": 120,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Flanking",
+      "fr": "Prise de flanc"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **68.5 → 480**% Physical Damage (prioritises Ranged units)",
+      "fr": "[Contre 1 cible ennemie] Inflige **68,5 → 480**% de dégâts physiques (vise en priorité les unités à distance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 480,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "War Chant",
+    "fr": "Chant de guerre"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Damage +**2 → 30**% [Each Round] Effect reduces by 1/3",
+    "fr": "[Toutes les unités alliées] Dégâts +**2 → 30**% [Chaque round] L'effet diminue de 1/3"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "max": 30,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Effect reduces by 1/4 every round"
+    ],
+    "fr": [
+     "L'effet diminue de 1/4 à chaque round"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Relief",
+      "fr": "Soulagement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": "Focus",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Unit with the Highest Defence] Recover **32.5 → 228**% HP (effect modified by Focus stat)",
+      "fr": "[Unité alliée à la défense la plus élevée] Récupère **32,5 → 228**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "max": 228,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Level-headed",
+      "fr": "Sang-froid"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": null,
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Units] Removes one random debuff, and recovers **17.1 → 120**% HP",
+      "fr": "[Unités alliées] Retire un affaiblissement aléatoire et récupère **17,1 → 120**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "max": 120,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "Half-elven",
+    "fr": "Semi-elfe"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allies] Defense and Speed +**0.6 → 10** for each allied Men present [All Allies] Damage dealt +**0.6 → 10**% for each allied Elves unit type present",
+    "fr": "[Tous les alliés] Défense et Vitesse +**0,6 → 10** pour chaque unité d'Hommes alliée présente [Tous les alliés] Dégâts infligés +**0,6 → 10**% pour chaque type d'unité d'Elfes allié présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defense and Speed bonus per Men",
+      "fr": "Bonus de défense et de vitesse par Homme"
+     },
+     "max": 10,
+     "n": 15,
+     "min": 0.6
+    },
+    {
+     "label": {
+      "en": "Damage dealt bonus per Elves type, %",
+      "fr": "Bonus de dégâts infligés par type d'Elfes, %"
+     },
+     "max": 10,
+     "n": 15,
+     "min": 0.6
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might and Focus +10"
+    ],
+    "fr": [
+     "Puissance et Concentration +10"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Boon",
+      "fr": "Faveur"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Randomly receive one of the following buffs in battle: Physical Damage received -**2.8 → 20**% / Physical Damage +**2.8 → 20**%",
+      "fr": "[Toutes les unités alliées] Reçoivent aléatoirement l'un des bonus suivants au combat : dégâts physiques reçus -**2,8 → 20**% / dégâts physiques +**2,8 → 20**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Buff strength, %",
+        "fr": "Puissance du bonus, %"
+       },
+       "max": 20,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Coalition",
+      "fr": "Coalition"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] **10.7 → 75**% chance to deal highest damage [Elves] **10.7 → 75**% chance to gain Initiative",
+      "fr": "[Hommes] **10,7 → 75**% de chances d'infliger les dégâts les plus élevés [Elfes] **10,7 → 75**% de chances d'obtenir l'initiative"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "max": 75,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "Loyal Followers",
+    "fr": "Fidèles compagnons"
+   },
+   "icon": "icons/titles/quiver.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Unit(s)] Damage dealt +**1 → 15**%. [All Allied Units] Deal an additional **0.3 → 5**% damage for each allied Men, Elves or Dwarves unit type present",
+    "fr": "[Unités alliées] Dégâts infligés +**1 → 15**%. [Toutes les unités alliées] Infligent **0,3 → 5**% de dégâts supplémentaires pour chaque type d'unité alliée d'Hommes, d'Elfes ou de Nains présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "max": 15,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Bonus per unit type, %",
+      "fr": "Bonus par type d'unité, %"
+     },
+     "max": 5,
+     "n": 15,
+     "min": 0.3
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Controlled Madness",
+      "fr": "Folie maîtrisée"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units Subject to Madness] Damage received -**5.7 → 40**%",
+      "fr": "[Unités alliées sous l'effet de Folie] Dégâts reçus -**5,7 → 40**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "max": 40,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Shield Training",
+      "fr": "Entraînement au bouclier"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Ranged Units] Damage received -**2 → 14**%",
+      "fr": "[Unités à distance] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "max": 14,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

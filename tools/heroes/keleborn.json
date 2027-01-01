@@ -1,0 +1,509 @@
+{
+ "slug": "keleborn",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 121.47,
+   "base": 71,
+   "per_level": 1.03
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 192.06,
+   "base": 97,
+   "per_level": 1.94
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 75.91,
+   "base": 47,
+   "per_level": 0.59
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "The Wise",
+    "fr": "Le Sage"
+   },
+   "icon": "icons/titles/quill.webp",
+   "rounds": null,
+   "desc": {
+    "en": "As the Commander's stats increase, allied units gain the following effects in sequence: When Focus reaches 150: Damage received -**1 → 15**% When Focus reaches 250: Gain Madness Immune When Focus reaches 350: Gain Initiative",
+    "fr": "Selon les statistiques du commandant, les unités alliées obtiennent tour à tour : à 150 de Concentration, dégâts reçus -**1 → 15**% ; à 250, immunité à la Folie ; à 350, l'Initiative"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Silver-tall",
+      "fr": "Haute-argent"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**2 → 14**% [Commander] Speed +**1 → 7**%",
+      "fr": "[Commandant] Concentration +**2 → 14**%. [Commandant] Vitesse +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus bonus, %",
+        "fr": "Bonus de Concentration, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Magical Barrier",
+      "fr": "Barrière magique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Army Defence +**3.2 → 23** during combat (effect modified by Focus stat)",
+      "fr": "Défense de l'armée +**3,2 → 23** pendant le combat (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Army Defence bonus",
+        "fr": "Bonus de défense de l'armée"
+       },
+       "values": [
+        "3.2",
+        "6.5",
+        "9.8",
+        "13.1",
+        "16.4",
+        "19.7",
+        "23"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Guide",
+    "fr": "Guide"
+   },
+   "icon": "icons/titles/guiding-hand.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 2 Round(s)] [All Allied Units] Physical Damage +**3 → 45**%",
+    "fr": "[2 premiers rounds] [Toutes les unités alliées] Dégâts physiques +**3 → 45**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage bonus, %",
+      "fr": "Bonus de dégâts physiques, %"
+     },
+     "values": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24",
+      "27",
+      "30",
+      "33",
+      "36",
+      "39",
+      "42",
+      "45"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "While damage is increased, the army gains Stun Immunity"
+    ],
+    "fr": [
+     "Tant que les dégâts sont augmentés, l'armée gagne l'immunité à l'étourdissement"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Armed Escort",
+      "fr": "Escorte armée"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Target] Deals **20 → 140**% Physical Damage. 1 Allied Unit recovers **12.8 → 90**% HP (effect modified by Focus stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **20 → 140**% de dégâts physiques. 1 unité alliée récupère **12,8 → 90**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "20",
+        "40",
+        "60",
+        "80",
+        "100",
+        "120",
+        "140"
+       ]
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "12.8",
+        "25.7",
+        "38.5",
+        "51.4",
+        "64.2",
+        "77.1",
+        "90"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Foresight",
+      "fr": "Prévoyance"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 4 Round(s)] [All Allied Units] **10 → 70**% chance of Pursuit each round",
+      "fr": "[4 premiers rounds] [Toutes les unités alliées] **10 → 70**% de chances de poursuite à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Pursuit chance, %",
+        "fr": "Chance de poursuite, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Grey Elf",
+    "fr": "Elfe gris"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Elves] **1 → 15**% chance to Avoid damage",
+    "fr": "[Elfes alliés] **1 → 15**% de chances d'éviter les dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Shield Training",
+      "fr": "Entraînement au bouclier"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Ranged Units] Damage received -**2 → 14**%",
+      "fr": "[Unités à distance] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Deadeye",
+      "fr": "Œil infaillible"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Ranged Units] Damage +**3 → 21**%",
+      "fr": "[Unités à distance] Dégâts +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of Lórien",
+    "fr": "Seigneur de Lórien"
+   },
+   "icon": "icons/titles/elf-lord.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 2 Round(s)] [Marchwarden] Damage +**1.4 → 22**% (Effect modified by Focus stat)",
+    "fr": "[2 premiers rounds] [Gardes-frontières] Dégâts +**1,4 → 22**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.4",
+      "2.9",
+      "4.4",
+      "5.8",
+      "7.3",
+      "8.8",
+      "10.2",
+      "11.7",
+      "13.2",
+      "14.6",
+      "16.1",
+      "17.6",
+      "19",
+      "20.5",
+      "22"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "In the interim, Marchwarden gains Initiative"
+    ],
+    "fr": [
+     "Pendant cette durée, les Gardes-frontières obtiennent l'Initiative"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Firing Formation",
+      "fr": "Formation de tir"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee units] Damage received -**1.4 → 10**% [Ranged units] Damage dealt +**1.4 → 10**%",
+      "fr": "[Unités de mêlée] Dégâts reçus -**1,4 → 10**%. [Unités à distance] Dégâts infligés +**1,4 → 10**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      },
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Elven Leader",
+      "fr": "Chef elfe"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] [Elves] **3.6 → 25**% chance to gain Follow-up",
+      "fr": "[Chaque round] [Elfes] **3,6 → 25**% de chances d'obtenir Poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Follow-up chance, %",
+        "fr": "Chance de poursuite, %"
+       },
+       "values": [
+        "3.6",
+        "7.1",
+        "10.7",
+        "14.3",
+        "17.9",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

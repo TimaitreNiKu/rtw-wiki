@@ -1,0 +1,527 @@
+{
+ "slug": "balin",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 196.02,
+   "base": 99,
+   "per_level": 1.98
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 176.22,
+   "base": 89,
+   "per_level": 1.78
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 106.1,
+   "base": 62,
+   "per_level": 0.9
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Revivalist",
+    "fr": "Ravivateur"
+   },
+   "icon": "icons/titles/sword-slash.webp",
+   "rounds": "1, 4, 7, 10",
+   "desc": {
+    "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **13.3 → 200**% Physical Damage and restores **6.6 → 100**% HP to 1 allied unit",
+    "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **13,3 → 200**% de dégâts physiques et rend **6,6 → 100**% de PV à 1 unité alliée"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "values": [
+      "13.3",
+      "26.6",
+      "40",
+      "53.3",
+      "66.6",
+      "80",
+      "93.3",
+      "106.6",
+      "120",
+      "133.3",
+      "146.6",
+      "160",
+      "173.3",
+      "186.6",
+      "200"
+     ]
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Two allied targets recover HP"
+    ],
+    "fr": [
+     "Deux cibles alliées récupèrent des PV"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Frightened",
+      "fr": "Effroi"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 4 Round(s)] [Against 2 Enemy Unit(s)] Each round, **7.1 → 50**% chance to Stun",
+      "fr": "[4 premiers rounds] [Contre 2 unités ennemies] Chaque round, **7,1 → 50**% de chances d'étourdir"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Inspiration",
+      "fr": "Inspiration"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 3 Round(s)] [All Allied Units] Damage +**3.2 → 23**% (effect modified by Focus stat)",
+      "fr": "[3 premiers rounds] [Toutes les unités alliées] Dégâts +**3,2 → 23**% (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3.2",
+        "6.5",
+        "9.8",
+        "13.1",
+        "16.4",
+        "19.7",
+        "23"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of Moria",
+    "fr": "Seigneur de la Moria"
+   },
+   "icon": "icons/titles/doors-of-durin.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Dwarves] [1 Allied Unit(s)] **30**% chance of recovering **10 → 150**% HP after dealing Physical Damage",
+    "fr": "[Nains] [1 unité alliée] **30**% de chances de récupérer **10 → 150**% de PV après avoir infligé des dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Chance of taking effect +5%"
+    ],
+    "fr": [
+     "Chance de déclenchement +5%"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Dwarven Leader",
+      "fr": "Chef nain"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Dwarves] Damage received -**1 → 7**% and damage dealt +**1 → 7**%",
+      "fr": "[Nains] Dégâts reçus -**1 → 7**% et dégâts infligés +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage modifier, %",
+        "fr": "Modificateur de dégâts, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      },
+      {
+       "label": {
+        "en": "Damage modifier, %",
+        "fr": "Modificateur de dégâts, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Heavily Wounded",
+      "fr": "Grièvement blessé"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **70 → 490**% Physical Damage. The target cannot recover HP for 2 round(s)",
+      "fr": "Inflige **70 → 490**% de dégâts physiques. La cible ne peut pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "70",
+        "140",
+        "210",
+        "280",
+        "350",
+        "420",
+        "490"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Durin's Blood",
+    "fr": "Sang de Durin"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Skill damage +**2.3 → 35**% during combat",
+    "fr": "Dégâts de compétence +**2,3 → 35**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Skill damage bonus, %",
+      "fr": "Bonus de dégâts de compétence, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Whirlwind",
+      "fr": "Tourbillon"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage, prioritising melee units",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts physiques, en priorité aux unités de mêlée"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "All-In",
+      "fr": "Tout pour le tout"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **107.1 → 750**% Physical Damage. The next damage dealt by the hero is reduced by **7.1 → 50**%",
+      "fr": "Inflige **107,1 → 750**% de dégâts physiques. Les prochains dégâts infligés par le héros sont réduits de **7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "107.1",
+        "214.2",
+        "321.4",
+        "428.5",
+        "535.7",
+        "642.8",
+        "750"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage reduction, %",
+        "fr": "Réduction des prochains dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warrior of Lonely Mountain",
+    "fr": "Guerrier de la Montagne Solitaire"
+   },
+   "icon": "icons/titles/hammer-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Physical Damage received -**1 → 15**%",
+    "fr": "[Armée] Dégâts physiques reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] Burn Damage received -50%"
+    ],
+    "fr": [
+     "[Armée] Dégâts de brûlure reçus -50%"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Longbeard",
+      "fr": "Barbe-Longue"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Physical damage ignores **7.1 → 50**% of the target's Defence",
+      "fr": "Les dégâts physiques ignorent **7,1 → 50**% de la défense de la cible"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence ignored, %",
+        "fr": "Défense ignorée, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Giant Slayer",
+      "fr": "Tueur de géants"
+     },
+     "icon": "icons/skills/mumak.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Large Units +**7.1 → 50**%",
+      "fr": "[Commandant] Dégâts contre les grandes unités +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "slug": "eovin",
+ "ability": {
+  "en": "Balanced",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 165.75,
+   "base": 80,
+   "per_level": 1.75
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 121.47,
+   "base": 71,
+   "per_level": 1.03
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 182.46,
+   "base": 107,
+   "per_level": 1.54
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Shieldmaiden",
+    "fr": "Vierge au bouclier"
+   },
+   "icon": "icons/titles/round-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Melee Units] **40**% chance of reducing Physical Damage received by **2 → 30**%",
+    "fr": "[Unités de mêlée] **40**% de chances de réduire les dégâts physiques reçus de **2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "40"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Attack Vitals",
+      "fr": "Points vitaux"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **28.5 → 200**% Physical Damage and **50**% chance of dealing an additional **28.5 → 200**% Physical Damage",
+      "fr": "[Contre 1 cible ennemie] Inflige **28,5 → 200**% de dégâts physiques, avec **50**% de chances d'infliger **28,5 → 200**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "28.5",
+        "57.1",
+        "85.7",
+        "114.2",
+        "142.8",
+        "171.4",
+        "200"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Defensive Stance",
+      "fr": "Posture défensive"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **40 → 280**% Physical Damage [1 Allied Melee Unit(s)] Next Damage Received -**2 → 14**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **40 → 280**% de dégâts physiques. [1 unité de mêlée alliée] Prochains dégâts reçus -**2 → 14**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received reduction, %",
+        "fr": "Réduction des prochains dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rohirrim",
+    "fr": "Rohirrim"
+   },
+   "icon": "icons/titles/rohan-horse.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Mounted Units] Damage +**0.6 → 9.6**% upon inflicting damage (Effect modified by Speed stat) (Up to **3** stacks)",
+    "fr": "[Unités montées] Dégâts +**0,6 → 9,6**% après avoir infligé des dégâts (effet modifié par la Vitesse), jusqu'à **3** cumuls"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "0.6",
+      "1.2",
+      "1.9",
+      "2.5",
+      "3.2",
+      "3.8",
+      "4.4",
+      "5.1",
+      "5.7",
+      "6.4",
+      "7",
+      "7.6",
+      "8.3",
+      "8.9",
+      "9.6"
+     ]
+    },
+    {
+     "label": {
+      "en": "Maximum stacks",
+      "fr": "Cumuls maximum"
+     },
+     "values": [
+      "3"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Cleave",
+      "fr": "Fendre"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **48 → 336**% Physical Damage (effect modified by Speed stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **48 → 336**% de dégâts physiques (effet modifié par la Vitesse)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "48",
+        "96",
+        "144",
+        "192",
+        "240",
+        "288",
+        "336"
+       ]
+      }
+     ],
+     "tag": "Speed"
+    },
+    {
+     "name": {
+      "en": "Riding Excellence",
+      "fr": "Excellence équestre"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Mounted Units] Damage received -**2 → 14**%",
+      "fr": "[Unités montées] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Dernhelm",
+    "fr": "Dernhelm"
+   },
+   "icon": "icons/titles/rohan-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Éowyn] Damage dealt +**1.3 → 20**%",
+    "fr": "[Éowyn] Dégâts infligés +**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Normal Attack Damage +20%"
+    ],
+    "fr": [
+     "Dégâts des attaques normales +20%"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Cripple",
+      "fr": "Estropier"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **39.2 → 275**% Physical Damage and greatly reduces Speed for 2 round(s)",
+      "fr": "[Contre 1 cible ennemie] Inflige **39,2 → 275**% de dégâts physiques et réduit fortement la Vitesse pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "39.2",
+        "78.5",
+        "117.8",
+        "157.1",
+        "196.4",
+        "235.7",
+        "275"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Giant Slayer",
+      "fr": "Tueur de géants"
+     },
+     "icon": "icons/skills/mumak.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Large Units +**7.1 → 50**%",
+      "fr": "[Commandant] Dégâts contre les grandes unités +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "White Lady of Rohan",
+    "fr": "Dame blanche du Rohan"
+   },
+   "icon": "icons/titles/woman-profile.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [All Mounted Units] Recover **2 → 30**% HP",
+    "fr": "[Chaque round] [Toutes les unités montées] Récupèrent **2 → 30**% de PV"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Mounted Units] Gain Stun Immunity"
+    ],
+    "fr": [
+     "[Unités montées] Immunité à l'étourdissement"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Frontline Rescue",
+      "fr": "Secours en première ligne"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 3] [Allied Melee Units] Recover **42.8 → 300**% HP",
+      "fr": "[Round 3] [Unités de mêlée alliées] Récupèrent **42,8 → 300**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Nobility",
+      "fr": "Noblesse"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Damage dealt +**3 → 21**%",
+      "fr": "[Hommes] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage dealt bonus, %",
+        "fr": "Bonus de dégâts infligés, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

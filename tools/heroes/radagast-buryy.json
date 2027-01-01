@@ -1,0 +1,502 @@
+{
+ "slug": "radagast-buryy",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 93.77,
+   "base": 58,
+   "per_level": 0.73
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 213.74,
+   "base": 103,
+   "per_level": 2.26
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 208,
+   "base": 110,
+   "per_level": 2
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Wizard",
+    "fr": "Magicien"
+   },
+   "icon": "icons/titles/wizard-hat.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Round 1] [Against 2 Enemy Unit(s)] Inflicts Stun and Defence -**3.3 → 50** for 3 round(s)",
+    "fr": "[Round 1] [Contre 2 unités ennemies] Étourdit et réduit la Défense de **3,3 → 50** pendant 3 rounds"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence reduction",
+      "fr": "Réduction de défense"
+     },
+     "values": [
+      "3.3",
+      "6.6",
+      "10",
+      "13.3",
+      "16.6",
+      "20",
+      "23.3",
+      "26.6",
+      "30",
+      "33.3",
+      "36.6",
+      "40",
+      "43.3",
+      "46.6",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Pipe-weed Connoisseur",
+      "fr": "Connaisseur d'herbe à pipe"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**2 → 14**% and Might -**1 → 7**%",
+      "fr": "[Commandant] Concentration +**2 → 14**% et Puissance -**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stat change, %",
+        "fr": "Variation de stat, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Might reduction, %",
+        "fr": "Réduction de Puissance, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Surge",
+      "fr": "Déferlement"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "Deals Focus Damage twice, **21.4 → 150**% each. Each hit picks a different target",
+      "fr": "Inflige deux fois des dégâts de Concentration de **21,4 → 150**%. Chaque coup choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "21.4",
+        "42.8",
+        "64.2",
+        "85.7",
+        "107.1",
+        "128.5",
+        "150"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The Brown",
+    "fr": "Le Brun"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 2 round(s)] [All Allied Units] Damage Received -**1 → 16**% (effect modified by Focus stat), gain a chance of recovering **1.7 → 26**% HP when damage is sustained (effect modified by Focus stat)",
+    "fr": "[2 premiers rounds] [Toutes les unités alliées] Dégâts reçus -**1 → 16**% (effet modifié par la Concentration), avec une chance de récupérer **1,7 → 26**% de PV en subissant des dégâts (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2.1",
+      "3.2",
+      "4.2",
+      "5.3",
+      "6.4",
+      "7.4",
+      "8.5",
+      "9.6",
+      "10.6",
+      "11.7",
+      "12.8",
+      "13.8",
+      "14.9",
+      "16"
+     ]
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "1.7",
+      "3.4",
+      "5.2",
+      "6.9",
+      "8.6",
+      "10.4",
+      "12.1",
+      "13.8",
+      "15.6",
+      "17.3",
+      "19",
+      "20.8",
+      "22.5",
+      "24.2",
+      "26"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] Defence +10"
+    ],
+    "fr": [
+     "[Armée] Défense +10"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Haven",
+      "fr": "Refuge"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Physical Damage Received -**2 → 14**%",
+      "fr": "[Unités alliées] Dégâts physiques reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Pacifism",
+      "fr": "Pacifisme"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied and Enemy Units] Damage -**4 → 28**%",
+      "fr": "[Unités alliées et ennemies] Dégâts -**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Healer",
+    "fr": "Guérisseur"
+   },
+   "icon": "icons/titles/healing-hand.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Units] Recovery received +**2 → 30**%",
+    "fr": "[Unités alliées] Soins reçus +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Recovery bonus, %",
+      "fr": "Bonus de soins reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] HP +2"
+    ],
+    "fr": [
+     "[Armée] PV +2"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Cleansing Touch",
+      "fr": "Toucher purifiant"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[2 Allied Targets] Recover **11.7 → 82**% HP (effect modified by Focus stat) and randomly remove 1 debuff",
+      "fr": "[2 cibles alliées] Récupèrent **11,7 → 82**% de PV (effet modifié par la Concentration) et perdent 1 affaiblissement au hasard"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "11.7",
+        "23.4",
+        "35.1",
+        "46.8",
+        "58.5",
+        "70.2",
+        "82"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Relief",
+      "fr": "Soulagement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Unit with the Highest Defence] Recover **32.5 → 228**% HP (effect modified by Focus stat)",
+      "fr": "[Unité alliée à la défense la plus élevée] Récupère **32,5 → 228**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "32.5",
+        "65.1",
+        "97.7",
+        "130.2",
+        "162.8",
+        "195.4",
+        "228"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Bird-tamer",
+    "fr": "Dompteur d'oiseaux"
+   },
+   "icon": "icons/titles/eagle.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Eagles] Speed +**8 → 120** during combat",
+    "fr": "[Aigles] Vitesse +**8 → 120** pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Speed bonus",
+      "fr": "Bonus de Vitesse"
+     },
+     "values": [
+      "8",
+      "16",
+      "24",
+      "32",
+      "40",
+      "48",
+      "56",
+      "64",
+      "72",
+      "80",
+      "88",
+      "96",
+      "104",
+      "112",
+      "120"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Eagles] Gain Stun Immunity"
+    ],
+    "fr": [
+     "[Aigles] Immunité à l'étourdissement"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Beast Training",
+      "fr": "Dressage des bêtes"
+     },
+     "icon": "icons/skills/eagle.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Beasts] [Each Round] Recovers **14.2 → 100**% HP",
+      "fr": "[Bêtes] [Chaque round] Récupèrent **14,2 → 100**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "14.2",
+        "28.5",
+        "42.8",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "March",
+      "fr": "Marche"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] March Speed +**3 → 21**%",
+      "fr": "[Armée] Vitesse de marche +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "March Speed bonus, %",
+        "fr": "Bonus de vitesse de marche, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

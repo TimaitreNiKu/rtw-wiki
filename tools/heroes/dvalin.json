@@ -1,0 +1,499 @@
+{
+ "slug": "dvalin",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 189,
+   "base": 91,
+   "per_level": 2
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 83.79,
+   "base": 49,
+   "per_level": 0.71
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 120.23,
+   "base": 58,
+   "per_level": 1.27
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Experienced Warrior",
+    "fr": "Guerrier aguerri"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal Attack Damage +**4 → 60**%",
+    "fr": "[Commandant] Dégâts des attaques normales +**4 → 60**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Self] Damage against Melee units +10%"
+    ],
+    "fr": [
+     "[Soi-même] Dégâts contre les unités de mêlée +10%"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Hunt Down",
+      "fr": "Traque"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "2, 2, 2, 2, 2, 2, 2",
+     "desc": {
+      "en": "[After the Commander Attacks] [Against Enemy Target] Damage dealt +**1.6 → 11.2**% (effect modified by Might stat) for **2** round(s), up to **2** stack(s)",
+      "fr": "[Après l'attaque du commandant] [Contre la cible] Dégâts infligés +**1,6 → 11,2**% (effet modifié par la Puissance) pendant **2** rounds, jusqu'à **2** cumuls"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.6",
+        "3.2",
+        "4.8",
+        "6.4",
+        "8",
+        "9.6",
+        "11.2"
+       ]
+      },
+      {
+       "label": {
+        "en": "Duration, rounds",
+        "fr": "Durée, rounds"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Collaboration",
+      "fr": "Collaboration"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **17.8 → 125**% Physical Damage",
+      "fr": "[Commandant] Les attaques normales infligent **17,8 → 125**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "17.8",
+        "35.7",
+        "53.5",
+        "71.4",
+        "89.2",
+        "107.1",
+        "125"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Musician",
+    "fr": "Musicien"
+   },
+   "icon": "icons/titles/fiddle.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Speed +**1 → 15**% [Army] Defence +**1 → 15**%",
+    "fr": "[Armée] Vitesse +**1 → 15**%. [Armée] Défense +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats bonus",
+      "fr": "Bonus de statistiques"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] Attack +3"
+    ],
+    "fr": [
+     "[Armée] Attaque +3"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Relief",
+      "fr": "Soulagement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Unit with the Highest Defence] Recover **32.5 → 228**% HP (effect modified by Focus stat)",
+      "fr": "[Unité alliée à la défense la plus élevée] Récupère **32,5 → 228**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "32.5",
+        "65.1",
+        "97.7",
+        "130.2",
+        "162.8",
+        "195.4",
+        "228"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Level-headed",
+      "fr": "Sang-froid"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Units] Removes one random debuff, and recovers **17.1 → 120**% HP",
+      "fr": "[Unités alliées] Retire un affaiblissement aléatoire et récupère **17,1 → 120**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Durin's Blood",
+    "fr": "Sang de Durin"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Skill damage +**2.3 → 35**% during combat",
+    "fr": "Dégâts de compétence +**2,3 → 35**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Skill damage bonus, %",
+      "fr": "Bonus de dégâts de compétence, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Whirlwind",
+      "fr": "Tourbillon"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage, prioritising melee units",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts physiques, en priorité aux unités de mêlée"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "All-In",
+      "fr": "Tout pour le tout"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **107.1 → 750**% Physical Damage. The next damage dealt by the hero is reduced by **7.1 → 50**%",
+      "fr": "Inflige **107,1 → 750**% de dégâts physiques. Les prochains dégâts infligés par le héros sont réduits de **7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "107.1",
+        "214.2",
+        "321.4",
+        "428.5",
+        "535.7",
+        "642.8",
+        "750"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage reduction, %",
+        "fr": "Réduction des prochains dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warrior of Lonely Mountain",
+    "fr": "Guerrier de la Montagne Solitaire"
+   },
+   "icon": "icons/titles/hammer-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Physical Damage received -**1 → 15**%",
+    "fr": "[Armée] Dégâts physiques reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] Burn Damage received -50%"
+    ],
+    "fr": [
+     "[Armée] Dégâts de brûlure reçus -50%"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Longbeard",
+      "fr": "Barbe-Longue"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Physical damage ignores **7.1 → 50**% of the target's Defence",
+      "fr": "Les dégâts physiques ignorent **7,1 → 50**% de la défense de la cible"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence ignored, %",
+        "fr": "Défense ignorée, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Giant Slayer",
+      "fr": "Tueur de géants"
+     },
+     "icon": "icons/skills/mumak.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Large Units +**7.1 → 50**%",
+      "fr": "[Commandant] Dégâts contre les grandes unités +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

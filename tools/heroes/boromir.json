@@ -1,0 +1,489 @@
+{
+ "slug": "boromir",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 192.96,
+   "base": 93,
+   "per_level": 2.04
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 104.55,
+   "base": 58,
+   "per_level": 0.95
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 116.94,
+   "base": 65,
+   "per_level": 1.06
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "High Warden of the White Tower",
+    "fr": "Haut Gardien de la Tour Blanche"
+   },
+   "icon": "icons/titles/sword-slash.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 2 Enemy Targets] Deals **11.6 → 175**% Physical Damage",
+    "fr": "[Contre 2 cibles ennemies] Inflige **11,6 → 175**% de dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "11.6",
+      "23.3",
+      "35",
+      "46.6",
+      "58.3",
+      "70",
+      "81.6",
+      "93.3",
+      "105",
+      "116.6",
+      "128.3",
+      "140",
+      "151.6",
+      "163.3",
+      "175"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Increases the damage caused by this skill, and prioritises Melee targets"
+    ],
+    "fr": [
+     "Augmente les dégâts de cette compétence, qui vise en priorité les unités de mêlée"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Disarm",
+      "fr": "Désarmement"
+     },
+     "icon": "icons/skills/disarm.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **31.4 → 220**% Physical Damage and target's next attack deals much less Physical Damage",
+      "fr": "[Contre 1 cible ennemie] Inflige **31,4 → 220**% de dégâts physiques ; la prochaine attaque de la cible inflige beaucoup moins de dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "31.4",
+        "62.8",
+        "94.2",
+        "125.7",
+        "157.1",
+        "188.5",
+        "220"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Swing",
+      "fr": "Balayage"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.8 → 160**% Physical Damage",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,8 → 160**% de dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Heir",
+    "fr": "Héritier"
+   },
+   "icon": "icons/titles/broken-sword.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Every Round] [All Allied Units] Defence +**0.4 → 7** (stacks once per round)",
+    "fr": "[Chaque round] [Toutes les unités alliées] Défense +**0,4 → 7** (cumulable une fois par round)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence bonus per round",
+      "fr": "Bonus de défense par round"
+     },
+     "values": [
+      "0.4",
+      "0.9",
+      "1.4",
+      "1.8",
+      "2.3",
+      "2.8",
+      "3.2",
+      "3.7",
+      "4.2",
+      "4.6",
+      "5.1",
+      "5.6",
+      "6",
+      "6.5",
+      "7"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Gallant",
+      "fr": "Vaillant"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Might +**1 → 7**% and Speed +**1 → 7**%",
+      "fr": "[Commandant] Puissance +**1 → 7**% et Vitesse +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Might and Speed bonus, %",
+        "fr": "Bonus de Puissance et de Vitesse, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Nobility",
+      "fr": "Noblesse"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Damage dealt +**3 → 21**%",
+      "fr": "[Hommes] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage dealt bonus, %",
+        "fr": "Bonus de dégâts infligés, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warden",
+    "fr": "Gardien"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Unit(s)] **6.7 → 100**% chance to Avoid 1 instance of damage",
+    "fr": "[Unités alliées] **6,7 → 100**% de chances d'éviter 1 instance de dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "values": [
+      "6.7",
+      "13.3",
+      "20",
+      "26.7",
+      "33.3",
+      "40",
+      "46.7",
+      "53.3",
+      "60",
+      "66.7",
+      "73.3",
+      "80",
+      "86.7",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Melee Units] HP +2"
+    ],
+    "fr": [
+     "[Unités de mêlée] PV +2"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Collaboration",
+      "fr": "Collaboration"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **17.8 → 125**% Physical Damage",
+      "fr": "[Commandant] Les attaques normales infligent **17,8 → 125**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "17.8",
+        "35.7",
+        "53.5",
+        "71.4",
+        "89.2",
+        "107.1",
+        "125"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Defensive Stance",
+      "fr": "Posture défensive"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **40 → 280**% Physical Damage [1 Allied Melee Unit(s)] Next Damage Received -**2 → 14**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **40 → 280**% de dégâts physiques. [1 unité de mêlée alliée] Prochains dégâts reçus -**2 → 14**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received reduction, %",
+        "fr": "Réduction des prochains dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Horn of Gondor",
+    "fr": "Cor du Gondor"
+   },
+   "icon": "icons/titles/war-horn.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 3 Round(s)] [Commander and Allied Units] Damage +**1.3 → 20**%",
+    "fr": "[3 premiers rounds] [Commandant et unités alliées] Dégâts +**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Well-prepared",
+      "fr": "Bien préparé"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **3 → 21**% damage",
+      "fr": "[Unités de mêlée] Lorsqu'elles sont touchées par les attaques normales d'ennemis à portée, effectuent une contre-attaque qui inflige **3 → 21**% de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Counterattack damage, %",
+        "fr": "Dégâts de contre-attaque, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Lower Defences",
+      "fr": "Défenses abaissées"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[On Hit] [Against Enemy Army] **50**% chance to receive an additional **4.2 → 30**% damage",
+      "fr": "[À l'impact] [Contre l'armée ennemie] **50**% de chances de subir **4,2 → 30**% de dégâts supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

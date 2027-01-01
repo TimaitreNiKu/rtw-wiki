@@ -1,0 +1,489 @@
+{
+ "slug": "frodo-i-sem",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 51.6,
+   "base": 32,
+   "per_level": 0.4
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 183.98,
+   "base": 85,
+   "per_level": 2.02
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 118.92,
+   "base": 66,
+   "per_level": 1.08
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Master of Bag End",
+    "fr": "Maître de Cul-de-Sac"
+   },
+   "icon": "icons/titles/hobbit-hole.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Base stats from equipment +**2 → 30**%",
+    "fr": "Statistiques de base de l'équipement +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Equipment stats bonus, %",
+      "fr": "Bonus de statistiques d'équipement, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Hobbit Units] Defence +20"
+    ],
+    "fr": [
+     "[Unités hobbites] Défense +20"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Starlight",
+      "fr": "Lumière des étoiles"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Orcs, Uruk-hai and Trolls] Damage received +**2 → 14**%",
+      "fr": "[Contre les Orques, Uruk-hai et Trolls ennemis] Dégâts reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Enemy damage received bonus, %",
+        "fr": "Bonus de dégâts reçus par l'ennemi, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Prudence",
+      "fr": "Prudence"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [All Allied Units] **7.1 → 50**% chance to Avoid damage, damage -30%",
+      "fr": "[2 premiers rounds] [Toutes les unités alliées] **7,1 → 50**% de chances d'éviter les dégâts, dégâts -30%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Harfoots",
+    "fr": "Pieds-velus"
+   },
+   "icon": "icons/titles/charging-warrior.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Time needed to complete tips -**2 → 30**%",
+    "fr": "Temps nécessaire pour accomplir les conseils -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Tips time reduction, %",
+      "fr": "Réduction du temps des conseils, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Acts as 2 commanders when completing tips"
+    ],
+    "fr": [
+     "Compte comme 2 commandants pour accomplir les conseils"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Pipe-weed Connoisseur",
+      "fr": "Connaisseur d'herbe à pipe"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**2 → 14**% and Might -**1 → 7**%",
+      "fr": "[Commandant] Concentration +**2 → 14**% et Puissance -**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stat change, %",
+        "fr": "Variation de stat, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Might reduction, %",
+        "fr": "Réduction de Puissance, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Inquisitive",
+      "fr": "Curieux"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Tips experience +**5 → 35**%",
+      "fr": "Expérience des conseils +**5 → 35**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Tips experience bonus, %",
+        "fr": "Bonus d'expérience des conseils, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hobbit Adventurer",
+    "fr": "Hobbit aventurier"
+   },
+   "icon": "icons/titles/traveller.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Hobbits and Men] Damage received -**1 → 15**%",
+    "fr": "[Hobbits et Hommes] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Hobbits] HP +5"
+    ],
+    "fr": [
+     "[Hobbits] PV +5"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Ent-friend",
+      "fr": "Ami des Ents"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Speed (Ents) +**5 → 35**",
+      "fr": "[Armée] Vitesse (Ents) +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Giant Slayer",
+      "fr": "Tueur de géants"
+     },
+     "icon": "icons/skills/mumak.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Large Units +**7.1 → 50**%",
+      "fr": "[Commandant] Dégâts contre les grandes unités +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ringbearers",
+    "fr": "Porteurs des Anneaux"
+   },
+   "icon": "icons/titles/one-ring.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Each round, **1.3 → 20**% chance to avoid Physical Damage. [Commander] **25**% chance of self-inflicting Madness",
+    "fr": "[Toutes les unités alliées] Chaque round, **1,3 → 20**% de chances d'éviter les dégâts physiques. [Commandant] **25**% de chances de s'infliger la Folie"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "values": [
+      "1.3",
+      "2.7",
+      "4",
+      "5.3",
+      "6.7",
+      "8",
+      "9.3",
+      "10.7",
+      "12",
+      "13.3",
+      "14.7",
+      "16",
+      "17.3",
+      "18.7",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Self Madness chance, %",
+      "fr": "Chance d'auto-Folie, %"
+     },
+     "values": [
+      "25"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Ring of Terror",
+      "fr": "Anneau de terreur"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander and Units] Each round, **10 → 70**% chance to inflict Madness",
+      "fr": "[Contre le commandant et les unités ennemis] Chaque round, **10 → 70**% de chances d'infliger la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Elven Rope",
+      "fr": "Corde elfique"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] **12.9 → 90**% chance to inflict Stun for 3 rounds",
+      "fr": "[Contre 1 unité ennemie] **12,9 → 90**% de chances d'infliger Étourdissement pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "12.9",
+        "25.7",
+        "38.6",
+        "51.4",
+        "64.3",
+        "77.1",
+        "90"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

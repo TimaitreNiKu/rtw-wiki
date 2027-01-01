@@ -1,0 +1,509 @@
+{
+ "slug": "denetor-ii",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 34.23,
+   "base": 21,
+   "per_level": 0.27
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 196.92,
+   "base": 95,
+   "per_level": 2.08
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 88.75,
+   "base": 52,
+   "per_level": 0.75
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Ally",
+    "fr": "Allié"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[This Commander] **40**% chance of recovering **3 → 45**% HP after Men deal Physical Damage",
+    "fr": "[Ce commandant] **40**% de chances de récupérer **3 → 45**% de PV après que les Hommes ont infligé des dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "40"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24",
+      "27",
+      "30",
+      "33",
+      "36",
+      "39",
+      "42",
+      "45"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Men] HP +1"
+    ],
+    "fr": [
+     "[Hommes] PV +1"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renfort"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Fortify",
+      "fr": "Fortification"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Defending] Physical damage received by allied units -**2.5 → 18**%",
+      "fr": "[En défense] Dégâts physiques reçus par les unités alliées -**2,5 → 18**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "2.5",
+        "5.1",
+        "7.7",
+        "10.2",
+        "12.8",
+        "15.4",
+        "18"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ruling Steward",
+    "fr": "Intendant régnant"
+   },
+   "icon": "icons/titles/winged-crown.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**1 → 15**%",
+    "fr": "[Commandant] Concentration +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus, %",
+      "fr": "Bonus de Concentration, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Clear-headed",
+      "fr": "Esprit clair"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Time needed to complete tips -**3 → 21**%",
+      "fr": "Temps nécessaire pour accomplir les conseils -**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Tips time reduction, %",
+        "fr": "Réduction du temps des conseils, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Inquisitive",
+      "fr": "Curieux"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Tips experience +**5 → 35**%",
+      "fr": "Expérience des conseils +**5 → 35**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Tips experience bonus, %",
+        "fr": "Bonus d'expérience des conseils, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Palantír Scryer",
+    "fr": "Voyant du Palantír"
+   },
+   "icon": "icons/titles/sorcery-hands.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Self] **25**% chance of succumbing to Madness for 2 round(s) [2 Allied Units] Damage received -**1.8 → 28**% for the next 2 hit(s) (Effect modified by Focus stat)",
+    "fr": "[Soi-même] **25**% de chances de sombrer dans la Folie pendant 2 rounds. [2 unités alliées] Dégâts reçus -**1,8 → 28**% pour les 2 prochains coups (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.8",
+      "3.7",
+      "5.6",
+      "7.4",
+      "9.3",
+      "11.2",
+      "13",
+      "14.9",
+      "16.8",
+      "18.6",
+      "20.5",
+      "22.4",
+      "24.2",
+      "26.1",
+      "28"
+     ]
+    },
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "25"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Chance of succumbing to Madness reduced to 15%"
+    ],
+    "fr": [
+     "Chance de sombrer dans la Folie réduite à 15%"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Wild Magic",
+      "fr": "Magie sauvage"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **54.8 → 384**% Focus Damage (effect modified by Focus stat) [1 Allied Unit(s)] Inflicts an additional **22.8 → 160**% Focus Damage (effect modified by Focus stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **54,8 → 384**% de dégâts de Concentration (effet modifié par la Concentration). [1 unité alliée] Inflige **22,8 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Allied unit additional damage, %",
+        "fr": "Dégâts supplémentaires de l'unité alliée, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "54.8",
+        "109.7",
+        "164.5",
+        "219.4",
+        "274.2",
+        "329.1",
+        "384"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Fanaticism",
+      "fr": "Fanatisme"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Melee Units] Damage +**0.7 → 5**% each round",
+      "fr": "[Toutes les unités de mêlée] Dégâts +**0,7 → 5**% chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "0.7",
+        "1.4",
+        "2.1",
+        "2.8",
+        "3.5",
+        "4.2",
+        "5"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Mad Steward",
+    "fr": "Intendant fou"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Denethor] Enters a state of Madness [Denethor's Units] Damage +**2 → 30**%",
+    "fr": "[Denethor] Entre dans un état de Folie. [Unités de Denethor] Dégâts +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Arson",
+      "fr": "Incendie"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **18.5 → 130**% Burn Damage twice. Each separate attack chooses a different target",
+      "fr": "[Contre 2 cibles ennemies] Inflige **18,5 → 130**% de dégâts de brûlure deux fois. Chaque attaque choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "18.5",
+        "37.1",
+        "55.7",
+        "74.2",
+        "92.8",
+        "111.4",
+        "130"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Enrage",
+      "fr": "Rage"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[All Allied Units] **30**% chance of succumbing to Madness, damage +**8.5 → 60**% for 1 round(s)",
+      "fr": "[Toutes les unités alliées] **30**% de chances de sombrer dans la Folie, dégâts +**8,5 → 60**% pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

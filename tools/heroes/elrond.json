@@ -1,0 +1,487 @@
+{
+ "slug": "elrond",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 186.12,
+   "base": 94,
+   "per_level": 1.88
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 196.02,
+   "base": 99,
+   "per_level": 1.98
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 145.27,
+   "base": 85,
+   "per_level": 1.23
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Lord of Imladris",
+    "fr": "Seigneur d'Imladris"
+   },
+   "icon": "icons/titles/zigzag-sword.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 2 Enemy Target(s)] Deals **10.6 → 160**% Physical Damage",
+    "fr": "[Contre 2 cibles ennemies] Inflige **10,6 → 160**% de dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "10.6",
+      "21.3",
+      "32",
+      "42.6",
+      "53.3",
+      "64",
+      "74.6",
+      "85.3",
+      "96",
+      "106.6",
+      "117.3",
+      "128",
+      "138.6",
+      "149.3",
+      "160"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Prioritises Ranged units"
+    ],
+    "fr": [
+     "Vise en priorité les unités à distance"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Rush",
+      "fr": "Ruée"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "1, 3, 5, 7, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **34.2 → 240**% Physical Damage once",
+      "fr": "[Contre 1 unité ennemie] Inflige **34,2 → 240**% de dégâts physiques une fois"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "34.2",
+        "68.5",
+        "102.8",
+        "137.1",
+        "171.4",
+        "205.7",
+        "240"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Convener",
+      "fr": "Rassembleur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [All Allied Units] Gains Initiative. **10.7 → 75**% chance to gain Follow-up each round",
+      "fr": "[2 premiers rounds] [Toutes les unités alliées] Obtiennent l'Initiative. **10,7 → 75**% de chances d'obtenir une attaque supplémentaire chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Half-elven",
+    "fr": "Semi-elfe"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allies] Defense and Speed +**0.6 → 10** for each allied Men present [All Allies] Damage dealt +**0.6 → 10**% for each allied Elves unit type present",
+    "fr": "[Tous les alliés] Défense et Vitesse +**0,6 → 10** pour chaque unité d'Hommes alliée présente [Tous les alliés] Dégâts infligés +**0,6 → 10**% pour chaque type d'unité d'Elfes allié présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage dealt bonus per Elves type, %",
+      "fr": "Bonus de dégâts infligés par type d'Elfes, %"
+     },
+     "values": [
+      "0.6",
+      "1.3",
+      "2",
+      "2.6",
+      "3.3",
+      "4",
+      "4.6",
+      "5.3",
+      "6",
+      "6.6",
+      "7.3",
+      "8",
+      "8.6",
+      "9.3",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Damage dealt bonus per Elves type, %",
+      "fr": "Bonus de dégâts infligés par type d'Elfes, %"
+     },
+     "values": [
+      "0.6",
+      "1.3",
+      "2",
+      "2.6",
+      "3.3",
+      "4",
+      "4.6",
+      "5.3",
+      "6",
+      "6.6",
+      "7.3",
+      "8",
+      "8.6",
+      "9.3",
+      "10"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might and Focus +10"
+    ],
+    "fr": [
+     "Puissance et Concentration +10"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Boon",
+      "fr": "Faveur"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Randomly receive one of the following buffs in battle: Physical Damage received -**2.8 → 20**% / Physical Damage +**2.8 → 20**%",
+      "fr": "[Toutes les unités alliées] Reçoivent aléatoirement l'un des bonus suivants au combat : dégâts physiques reçus -**2,8 → 20**% / dégâts physiques +**2,8 → 20**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Buff strength, %",
+        "fr": "Puissance du bonus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Coalition",
+      "fr": "Coalition"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Men] **10.7 → 75**% chance to deal highest damage [Elves] **10.7 → 75**% chance to gain Initiative",
+      "fr": "[Hommes] **10,7 → 75**% de chances d'infliger les dégâts les plus élevés [Elfes] **10,7 → 75**% de chances d'obtenir l'initiative"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "White Council",
+    "fr": "Conseil Blanc"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] First 3 instance(s) of damage received -**1.2 → 19**% (effect modified by Focus stat)",
+    "fr": "[Toutes les unités alliées] Les 3 premières instances de dégâts reçus -**1,2 → 19**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.2",
+      "2.5",
+      "3.8",
+      "5",
+      "6.3",
+      "7.6",
+      "8.8",
+      "10.1",
+      "11.4",
+      "12.6",
+      "13.9",
+      "15.2",
+      "16.4",
+      "17.7",
+      "19"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage reduction effect triggers an additional time"
+    ],
+    "fr": [
+     "L'effet de réduction des dégâts se déclenche une fois de plus"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Damage against Orcs, Uruk-hai Units and Trolls +**4 → 28**%",
+      "fr": "[Tous les alliés] Dégâts contre les Orques, les Uruk-hai et les Trolls +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Vilya's Ringbearer",
+    "fr": "Porteur de Vilya"
+   },
+   "icon": "icons/titles/elven-ring.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Elves Allied Unit(s)] Damage dealt +**1.6 → 25**%",
+    "fr": "[Unités elfes alliées] Dégâts infligés +**1,6 → 25**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.6",
+      "3.3",
+      "5",
+      "6.6",
+      "8.3",
+      "10",
+      "11.6",
+      "13.3",
+      "15",
+      "16.6",
+      "18.3",
+      "20",
+      "21.6",
+      "23.3",
+      "25"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Rapid Healing",
+      "fr": "Guérison rapide"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Melee Units] Recover **5.7 → 40**% HP each round",
+      "fr": "[Unités de mêlée alliées] Récupèrent **5,7 → 40**% de PV chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "5.7",
+        "11.4",
+        "17.1",
+        "22.8",
+        "28.5",
+        "34.2",
+        "40"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Starlight",
+      "fr": "Lumière des étoiles"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Orcs, Uruk-hai and Trolls] Damage received +**2 → 14**%",
+      "fr": "[Contre les Orques, Uruk-hai et Trolls ennemis] Dégâts reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Enemy damage received bonus, %",
+        "fr": "Bonus de dégâts reçus par l'ennemi, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

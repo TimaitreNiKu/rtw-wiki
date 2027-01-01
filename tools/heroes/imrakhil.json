@@ -1,0 +1,363 @@
+{
+ "slug": "imrakhil",
+ "ability": {
+  "en": "Leader",
+  "icon": "icons/abilities/leader.webp"
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 170.36,
+   "base": 90,
+   "per_level": 1.64
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 157.83,
+   "base": 76,
+   "per_level": 1.67
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 207.9,
+   "base": 105,
+   "per_level": 2.1
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Ally",
+    "fr": "Allié"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[This Commander] **40**% chance of recovering **3 → 45**% HP after Men deal Physical Damage",
+    "fr": "[Ce commandant] **40**% de chances de récupérer **3 → 45**% de PV après que les Hommes ont infligé des dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "const": 40
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "max": 45,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Men] HP +1"
+    ],
+    "fr": [
+     "[Hommes] PV +1"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renfort"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "max": 120,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Fortify",
+      "fr": "Fortification"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[While Defending] [Allied Units] Physical Damage received -**2.5 → 18**%",
+      "fr": "[En défense] [Unités alliées] Dégâts physiques reçus -**2,5 → 18**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage received reduction, %",
+        "fr": "Réduction des dégâts physiques reçus, %"
+       },
+       "max": 18,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "The Fair",
+    "fr": "Le Beau"
+   },
+   "icon": "icons/titles/elf-lord.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Against 1 Enemy Unit(s)] Deals **24 → 360**% Physical Damage once [Next Round] [All Allied Units] Gain Initiative",
+    "fr": "[Contre 1 unité ennemie] Inflige **24 → 360**% de dégâts physiques une fois [Round suivant] [Toutes les unités alliées] Gagnent l'initiative"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 360,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Battle Experience +5%"
+    ],
+    "fr": [
+     "Expérience de combat +5%"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Cleave",
+      "fr": "Fendre"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Speed",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **48 → 336**% Physical Damage (effect modified by Speed stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **48 → 336**% de dégâts physiques (effet modifié par la Vitesse)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 336,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Brawler",
+      "fr": "Bagarreur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Melee units +**3.5 → 25**%",
+      "fr": "[Commandant] Dégâts contre les unités de mêlée +**3,5 → 25**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 25,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "Heir",
+    "fr": "Héritier"
+   },
+   "icon": "icons/titles/broken-sword.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Every Round] [Allied Units] Defence +**0.4 → 7**, stacks once per round",
+    "fr": "[Chaque round] [Unités alliées] Défense +**0,4 → 7**, cumulable une fois par round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence bonus per round",
+      "fr": "Bonus de défense par round"
+     },
+     "max": 7,
+     "n": 15,
+     "min": 0.4
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Gallant",
+      "fr": "Vaillant"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Might +**1 → 7**% [Commander] Speed +**1 → 7**%",
+      "fr": "[Commandant] Puissance +**1 → 7**% [Commandant] Vitesse +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Might and Speed bonus, %",
+        "fr": "Bonus de Puissance et de Vitesse, %"
+       },
+       "max": 7,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Nobility",
+      "fr": "Noblesse"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Damage dealt +**3 → 21**%",
+      "fr": "[Hommes] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage dealt bonus, %",
+        "fr": "Bonus de dégâts infligés, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "Prince of Dol Amroth",
+    "fr": "Prince de Dol Amroth"
+   },
+   "icon": "icons/titles/longsword.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Mounted Units] Speed +**1 → 15**, gain Stun and Madness Immunity",
+    "fr": "[Unités montées] Vitesse +**1 → 15**, obtiennent l'immunité à l'Étourdissement et à la Folie"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Speed",
+      "fr": "Vitesse"
+     },
+     "max": 15,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Horseman/Knight/Cataphract/Swan Knight HP +6"
+    ],
+    "fr": [
+     "Cavalier/Chevalier/Cataphracte/Chevalier-Cygne PV +6"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Mounted Combat",
+      "fr": "Combat monté"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Mounted Units] **20**% chance of dealing an additional **10 → 70**% damage after dealing Physical Damage",
+      "fr": "[Unités montées] **20**% de chances d'infliger **10 → 70**% de dégâts supplémentaires après avoir infligé des dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "const": 20
+      },
+      {
+       "label": {
+        "en": "Additional damage, %",
+        "fr": "Dégâts supplémentaires, %"
+       },
+       "max": 70,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Coalition",
+      "fr": "Coalition"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] **10.7 → 75**% chance to deal highest damage [Elves] **10.7 → 75**% chance to gain Initiative",
+      "fr": "[Hommes] **10,7 → 75**% de chances d'infliger des dégâts maximaux [Elfes] **10,7 → 75**% de chances de gagner l'initiative"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "max": 75,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

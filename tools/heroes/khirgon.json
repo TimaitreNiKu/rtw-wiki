@@ -1,0 +1,502 @@
+{
+ "slug": "khirgon",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 145.68,
+   "base": 81,
+   "per_level": 1.32
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 138.74,
+   "base": 77,
+   "per_level": 1.26
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 207.31,
+   "base": 100,
+   "per_level": 2.19
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Devotion",
+    "fr": "Dévouement"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Against 2 Enemy Target(s)] Deals **18.3 → 275**% Physical Damage, but Commander's Might -30 for 1 round(s)",
+    "fr": "[Contre 2 cibles ennemies] Inflige **18,3 → 275**% de dégâts physiques, mais Puissance du commandant -30 pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "18.3",
+      "36.6",
+      "55",
+      "73.3",
+      "91.6",
+      "110",
+      "128.3",
+      "146.6",
+      "165",
+      "183.3",
+      "201.6",
+      "220",
+      "238.3",
+      "256.6",
+      "275"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Cleave",
+      "fr": "Fendre"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **48 → 336**% Physical Damage (effect modified by Speed stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **48 → 336**% de dégâts physiques (effet modifié par la Vitesse)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "48",
+        "96",
+        "144",
+        "192",
+        "240",
+        "288",
+        "336"
+       ]
+      }
+     ],
+     "tag": "Speed"
+    },
+    {
+     "name": {
+      "en": "Gallant",
+      "fr": "Vaillant"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Might +**1 → 7**% and Speed +**1 → 7**%",
+      "fr": "[Commandant] Puissance +**1 → 7**% et Vitesse +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Might and Speed bonus, %",
+        "fr": "Bonus de Puissance et de Vitesse, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Herald",
+    "fr": "Messager"
+   },
+   "icon": "icons/titles/charging-warrior.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Time needed to complete tips -**2 → 30**%",
+    "fr": "Temps nécessaire pour accomplir les conseils -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Tips time reduction, %",
+      "fr": "Réduction du temps des conseils, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Logistics",
+      "fr": "Logistique"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Siege +**1 → 7**",
+      "fr": "[Armée] Siège +**1 → 7**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Siege bonus",
+        "fr": "Bonus de siège"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "March",
+      "fr": "Marche"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] March Speed +**3 → 21**%",
+      "fr": "[Armée] Vitesse de marche +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "March Speed bonus, %",
+        "fr": "Bonus de vitesse de marche, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Red Arrow",
+    "fr": "Flèche rouge"
+   },
+   "icon": "icons/titles/red-arrow.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[2 Allied Unit(s)] Recover **2.4 → 36**% HP (effect modified by Speed stat) and the next damage dealt +**0.9 → 14**% (effect modified by Speed stat)",
+    "fr": "[2 unités alliées] Récupèrent **2,4 → 36**% de PV (effet modifié par la Vitesse), prochains dégâts infligés +**0,9 → 14**% (effet modifié par la Vitesse)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "0.9",
+      "1.8",
+      "2.8",
+      "3.7",
+      "4.6",
+      "5.6",
+      "6.5",
+      "7.4",
+      "8.4",
+      "9.3",
+      "10.2",
+      "11.2",
+      "12.1",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "2.4",
+      "4.8",
+      "7.2",
+      "9.6",
+      "12",
+      "14.4",
+      "16.8",
+      "19.2",
+      "21.6",
+      "24",
+      "26.4",
+      "28.8",
+      "31.2",
+      "33.6",
+      "36"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renfort"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Phalanx",
+      "fr": "Phalange"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] Physical Damage received -**2 → 14**%",
+      "fr": "[Unités de mêlée] Dégâts physiques reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warden",
+    "fr": "Gardien"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Unit(s)] **6.7 → 100**% chance to Avoid 1 instance of damage",
+    "fr": "[Unités alliées] **6,7 → 100**% de chances d'éviter 1 instance de dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "values": [
+      "6.7",
+      "13.3",
+      "20",
+      "26.7",
+      "33.3",
+      "40",
+      "46.7",
+      "53.3",
+      "60",
+      "66.7",
+      "73.3",
+      "80",
+      "86.7",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Melee Units] HP +2"
+    ],
+    "fr": [
+     "[Unités de mêlée] PV +2"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Collaboration",
+      "fr": "Collaboration"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **17.8 → 125**% Physical Damage",
+      "fr": "[Commandant] Les attaques normales infligent **17,8 → 125**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "17.8",
+        "35.7",
+        "53.5",
+        "71.4",
+        "89.2",
+        "107.1",
+        "125"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Defensive Stance",
+      "fr": "Posture défensive"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **40 → 280**% Physical Damage [1 Allied Melee Unit(s)] Next Damage Received -**2 → 14**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **40 → 280**% de dégâts physiques. [1 unité de mêlée alliée] Prochains dégâts reçus -**2 → 14**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received reduction, %",
+        "fr": "Réduction des prochains dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  }
+ ]
+}

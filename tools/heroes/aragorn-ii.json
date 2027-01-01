@@ -1,0 +1,362 @@
+{
+ "slug": "aragorn-ii",
+ "ability": {
+  "en": "Balanced",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 223.9,
+   "base": 96,
+   "per_level": 2.1
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 144.49,
+   "base": 70,
+   "per_level": 1.01
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 193.38,
+   "base": 89,
+   "per_level": 1.62
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Andúril",
+    "fr": "Andúril"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Against 2 Enemy Target(s)] Deals **20 → 300**% Physical Damage",
+    "fr": "[Contre 2 cibles ennemies] Inflige **20 → 300**% de dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 300,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Cull the Weak",
+      "fr": "Éliminer les faibles"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against Enemy Target with the Lowest Defence] Deals **30 → 210**% Physical Damage",
+      "fr": "[Contre l'ennemi à la défense la plus basse] Inflige **30 → 210**% de dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 210,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Weapons Expertise",
+      "fr": "Maîtrise des armes"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] **50**% chance of gaining Damage +**7.1 → 50**%",
+      "fr": "[Commandant] **50**% de chances d'obtenir Dégâts +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "const": 50
+      },
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Dúnedain Chieftain",
+    "fr": "Chef des Dúnedain"
+   },
+   "icon": "icons/titles/ranger.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Defence +**2 → 30**",
+    "fr": "[Armée] Défense +**2 → 30**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence bonus",
+      "fr": "Bonus de défense"
+     },
+     "max": 30,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] HP +2"
+    ],
+    "fr": [
+     "[Armée] PV +2"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Brawling Training",
+      "fr": "Entraînement au corps à corps"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Melee Units] Damage dealt +**3 → 21**%",
+      "fr": "[Contre les unités ennemies de mêlée] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Well-prepared",
+      "fr": "Bien préparé"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **3 → 21**% damage",
+      "fr": "[Unités de mêlée] Lorsqu'elles sont touchées par les attaques normales d'ennemis à portée, effectuent une contre-attaque qui inflige **3 → 21**% de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Counterattack damage, %",
+        "fr": "Dégâts de contre-attaque, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "Strider",
+    "fr": "Grand-Pas"
+   },
+   "icon": "icons/titles/boot.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Base stats from equipment +**2 → 30**%",
+    "fr": "Stats de base de l'équipement +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Equipment base stats bonus, %",
+      "fr": "Bonus aux stats de base de l'équipement, %"
+     },
+     "max": 30,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Aragorn II] Ignores the race restrictions of all equipment"
+    ],
+    "fr": [
+     "[Aragorn II] Ignore les restrictions de race de tout l'équipement"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Precise Blow",
+      "fr": "Coup précis"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **40 → 280**% Physical Damage once. This damage carries the Pursuit effect",
+      "fr": "[Contre 1 unité ennemie] Inflige **40 → 280**% de dégâts physiques une fois. Ces dégâts portent l'effet de poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 280,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Raid",
+      "fr": "Raid"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "1, 4, 7, 10",
+     "desc": {
+      "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **34.2 → 240**% Physical Damage once. **50**% chance to deal an additional **34.2 → 240**% damage",
+      "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **34,2 → 240**% de dégâts physiques une fois. **50**% de chances d'infliger **34,2 → 240**% de dégâts supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 240,
+       "n": 7
+      },
+      {
+       "label": {
+        "en": "Additional damage chance, %",
+        "fr": "Chance de dégâts supplémentaires, %"
+       },
+       "const": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "Hidden Heir",
+    "fr": "Héritier caché"
+   },
+   "icon": "icons/titles/winged-crown.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Aragorn] Skill Damage +**1.3 → 20**% and gain Initiative during combat",
+    "fr": "[Aragorn] Dégâts de compétence +**1,3 → 20**% et obtient l'initiative pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Skill Damage bonus, %",
+      "fr": "Bonus de dégâts de compétence, %"
+     },
+     "max": 20,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +20"
+    ],
+    "fr": [
+     "Vitesse +20"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Sun and Moon's Splendour",
+      "fr": "Splendeur du Soleil et de la Lune"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Gain Stun Immunity [Against Enemy Orcs and Uruk-hai] Normal Attack Damage -**3 → 21**%",
+      "fr": "[Hommes] Obtiennent l'immunité à l'étourdissement [Contre les Orques et Uruk-hai ennemis] Dégâts des attaques normales -**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Normal Attack Damage reduction, %",
+        "fr": "Réduction des dégâts des attaques normales, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Nobility",
+      "fr": "Noblesse"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Damage dealt +**3 → 21**%",
+      "fr": "[Hommes] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage dealt bonus, %",
+        "fr": "Bonus de dégâts infligés, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

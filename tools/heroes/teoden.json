@@ -1,0 +1,509 @@
+{
+ "slug": "teoden",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 158.07,
+   "base": 88,
+   "per_level": 1.43
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 164.34,
+   "base": 83,
+   "per_level": 1.66
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 203.94,
+   "base": 103,
+   "per_level": 2.06
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "The Renewed",
+    "fr": "Le Renouvelé"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Commander and Allied Units] **6.7 → 100**% chance of removing one random debuff",
+    "fr": "[Commandant et unités alliées] **6,7 → 100**% de chances de retirer un affaiblissement au hasard"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "6.7",
+      "13.3",
+      "20",
+      "26.7",
+      "33.3",
+      "40",
+      "46.7",
+      "53.3",
+      "60",
+      "66.7",
+      "73.3",
+      "80",
+      "86.7",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renfort"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Defensive Stance",
+      "fr": "Posture défensive"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **40 → 280**% Physical Damage [1 Allied Melee Unit(s)] Next Damage Received -**2 → 14**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **40 → 280**% de dégâts physiques. [1 unité de mêlée alliée] Prochains dégâts reçus -**2 → 14**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received reduction, %",
+        "fr": "Réduction des prochains dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Rohirrim",
+    "fr": "Rohirrim"
+   },
+   "icon": "icons/titles/rohan-horse.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Mounted Units] Damage +**0.6 → 9.6**% upon inflicting damage (Effect modified by Speed stat) (Up to **3** stacks)",
+    "fr": "[Unités montées] Dégâts +**0,6 → 9,6**% après avoir infligé des dégâts (effet modifié par la Vitesse), jusqu'à **3** cumuls"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "0.6",
+      "1.2",
+      "1.9",
+      "2.5",
+      "3.2",
+      "3.8",
+      "4.4",
+      "5.1",
+      "5.7",
+      "6.4",
+      "7",
+      "7.6",
+      "8.3",
+      "8.9",
+      "9.6"
+     ]
+    },
+    {
+     "label": {
+      "en": "Maximum stacks",
+      "fr": "Cumuls maximum"
+     },
+     "values": [
+      "3"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Cleave",
+      "fr": "Fendre"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **48 → 336**% Physical Damage (effect modified by Speed stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **48 → 336**% de dégâts physiques (effet modifié par la Vitesse)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "48",
+        "96",
+        "144",
+        "192",
+        "240",
+        "288",
+        "336"
+       ]
+      }
+     ],
+     "tag": "Speed"
+    },
+    {
+     "name": {
+      "en": "Riding Excellence",
+      "fr": "Excellence équestre"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Mounted Units] Damage received -**2 → 14**%",
+      "fr": "[Unités montées] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Éored Leader",
+    "fr": "Chef d'éored"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [Mounted Units] **75**% chance of recovering **3 → 45**% HP",
+    "fr": "[Chaque round] [Unités montées] **75**% de chances de récupérer **3 → 45**% de PV"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "75"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24",
+      "27",
+      "30",
+      "33",
+      "36",
+      "39",
+      "42",
+      "45"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Each Round] Recover HP"
+    ],
+    "fr": [
+     "[Chaque round] Récupèrent des PV à coup sûr"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Flanking",
+      "fr": "Prise de flanc"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **68.5 → 480**% Physical Damage (prioritises Ranged units)",
+      "fr": "[Contre 1 cible ennemie] Inflige **68,5 → 480**% de dégâts physiques (vise en priorité les unités à distance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "68.5",
+        "137.1",
+        "205.7",
+        "274.2",
+        "342.8",
+        "411.4",
+        "480"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Mounted Combat",
+      "fr": "Combat monté"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Mounted Units] **20**% chance of dealing an additional **10 → 70**% damage after dealing Physical Damage",
+      "fr": "[Unités montées] **20**% de chances d'infliger **10 → 70**% de dégâts supplémentaires après avoir infligé des dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "20"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Additional damage, %",
+        "fr": "Dégâts supplémentaires, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Horsemaster",
+    "fr": "Maître des chevaux"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Attack (Mounted Unit) +**1 → 15**",
+    "fr": "[Armée] Attaque (unités montées) +**1 → 15**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Attack bonus",
+      "fr": "Bonus d'attaque"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Mounted Units] HP +5"
+    ],
+    "fr": [
+     "[Unités montées] PV +5"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Vow of Protection",
+      "fr": "Serment de protection"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Speed +**4.2 → 30**, gain Initiative during combat",
+      "fr": "[Commandant] Vitesse +**4,2 → 30**, obtient l'Initiative pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Chaotic Retreat",
+      "fr": "Retraite chaotique"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Defence -**5 → 35**",
+      "fr": "[Unités ennemies] Défense -**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

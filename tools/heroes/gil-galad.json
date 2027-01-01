@@ -1,0 +1,351 @@
+{
+ "slug": "gil-galad",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 188.1,
+   "base": 95,
+   "per_level": 1.9
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 190.98,
+   "base": 92,
+   "per_level": 2.02
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 127.92,
+   "base": 75,
+   "per_level": 1.08
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Icicle",
+    "fr": "Glaçon"
+   },
+   "icon": "icons/titles/elven-blade.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Against 2 Enemy Unit(s)] Deals **10 → 150**% Physical Damage once and inflicts Stun for 1 round(s)",
+    "fr": "[Contre 2 unités ennemies] Inflige **10 → 150**% de dégâts physiques une fois et étourdit pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 150,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Precise Blow",
+      "fr": "Coup précis"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **40 → 280**% Physical Damage once. This damage carries the Pursuit effect",
+      "fr": "[Contre 1 unité ennemie] Inflige **40 → 280**% de dégâts physiques une fois. Ces dégâts portent l'effet de poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 280,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Dazzle",
+      "fr": "Éblouissement"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": null,
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against Enemy Commander] **14.3 → 100**% chance to inflict Stun for 2 round(s)",
+      "fr": "[Contre le commandant ennemi] **14,3 → 100**% de chances d'étourdir pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "max": 100,
+       "n": 7,
+       "min": 14.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Kingly Kin",
+    "fr": "Lignée royale"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 2 Round(s)] [Elves] **4.7 → 70**% chance to Avoid all damage",
+    "fr": "[2 premiers rounds] [Elfes] **4,7 → 70**% de chances d'éviter tous les dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "max": 70,
+     "n": 15,
+     "min": 4.7
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Elves] Defence +10"
+    ],
+    "fr": [
+     "[Elfes] Défense +10"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Well-prepared",
+      "fr": "Bien préparé"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **3 → 21**% damage",
+      "fr": "[Unités de mêlée] Touchées par une attaque normale ennemie à portée, elles ripostent pour **3 → 21**% de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Counterattack damage, %",
+        "fr": "Dégâts de riposte, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Exorbitance",
+      "fr": "Prodigalité"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Damage +**2 → 14**%",
+      "fr": "[Toutes les unités alliées] Dégâts +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 14,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "White Council",
+    "fr": "Conseil Blanc"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] First 3 instance(s) of damage received -**1.2 → 19**% (effect modified by Focus stat)",
+    "fr": "[Toutes les unités alliées] Les 3 premières instances de dégâts reçus -**1,2 → 19**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "max": 19,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage reduction effect triggers an additional time"
+    ],
+    "fr": [
+     "L'effet de réduction des dégâts se déclenche une fois de plus"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Damage against Orcs, Uruk-hai Units and Trolls +**4 → 28**%",
+      "fr": "[Tous les alliés] Dégâts contre les Orques, les Uruk-hai et les Trolls +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 28,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "High King",
+    "fr": "Haut-roi"
+   },
+   "icon": "icons/titles/arrow-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Elves] Damage received -**1 → 15**%",
+    "fr": "[Elfes alliés] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "max": 15,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Elves] HP +3"
+    ],
+    "fr": [
+     "[Elfes] PV +3"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Chaotic Retreat",
+      "fr": "Retraite chaotique"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Defence -**5 → 35**",
+      "fr": "[Unités ennemies] Défense -**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "max": 35,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Elven Leader",
+      "fr": "Chef elfe"
+     },
+     "icon": "icons/skills/ent.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] [Elves] **3.6 → 25**% chance to gain Follow-up",
+      "fr": "[Chaque round] [Elfes] **3,6 → 25**% de chances d'obtenir Poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Follow-up chance, %",
+        "fr": "Chance de poursuite, %"
+       },
+       "max": 25,
+       "n": 7,
+       "min": 3.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

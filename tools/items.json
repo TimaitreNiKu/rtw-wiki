@@ -1,0 +1,10475 @@
+{
+"aeglos": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+],
+[
+[
+"Army attack (Elves)",
+"Attaque de l'armée (Elfes)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army defence (Elves)",
+"Défense de l'armée (Elfes)"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+]
+],
+"effects": [
+{
+"n": "Blessing of the High King",
+"en": "[Allied Army] Damage dealt +**1 → 6**% when Men units perform an action (up to 5 stacks). [Allied Army] Recover **5 → 30**% HP when Elves units perform an action",
+"fr": "[Armée alliée] Dégâts infligés +**1 → 6**% quand des unités d'Hommes agissent (jusqu'à 5 cumuls). [Armée alliée] Récupère **5 → 30**% de PV quand des unités elfes agissent"
+}
+]
+},
+"ancient-numenorean-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP (Men, Elves)",
+"PV de l'armée (Hommes, Elfes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Determination",
+"en": "[Allied Commander] [Each round] **15 → 90**% chance to gain Madness Immunity",
+"fr": "[Commandant allié] [Chaque round] **15 → 90**% de chances d'obtenir l'immunité à la Folie"
+},
+{
+"n": "Shock",
+"en": "[First 1 round(s) of battle] [All Enemies] **10 → 60**% chance to inflict Stun each round",
+"fr": "[1er round] [Tous les ennemis] **10 → 60**% de chances d'étourdir chaque round"
+},
+{
+"n": "Fortitude of Elves",
+"en": "[Elves Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Elfes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Dominion",
+"en": "[First 2 Round(s)] [Against Enemy Commander] Damage dealt −**6 → 36**%",
+"fr": "[2 premiers rounds] [Contre le commandant ennemi] Dégâts infligés −**6 → 36**%"
+},
+{
+"n": "Cavalry Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Mounted Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : montées] Dégâts infligés −**5 → 30**%"
+}
+]
+},
+"anduril": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"17",
+"22.1",
+"27.2",
+"34",
+"42.5",
+"51"
+]
+],
+[
+[
+"Army HP (Men)",
+"PV de l'armée (Hommes)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Kingly Inspiration",
+"en": "[All Men] Upon dealing damage, 50% chance of damage dealt +**1 → 6**% until the end of battle (Can stack 20 time(s))",
+"fr": "[Tous les Hommes] En infligeant des dégâts, 50% de chances d'obtenir dégâts infligés +**1 → 6**% jusqu'à la fin du combat (cumulable 20 fois)"
+}
+]
+},
+"arnor-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Warding",
+"en": "[First 2 Round(s)] [All Allies] **16.7 → 100**% chance to gain Stun Immunity each round",
+"fr": "[2 premiers rounds] [Tous les alliés] **16,7 → 100**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Tenacity",
+"en": "[First 2 Round(s)] [Allied Commander] **16.7 → 100**% chance to gain Silence Immunity each round",
+"fr": "[2 premiers rounds] [Commandant allié] **16,7 → 100**% de chances d'obtenir l'immunité au Silence chaque round"
+},
+{
+"n": "Men Vigour",
+"en": "[Men Allied Unit(s)] Damage received −**1 → 6**%",
+"fr": "[Alliés : Hommes] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Blinding Barrier",
+"en": "[Knights] Focus, Burn, and Poison damage received −**10 → 60**%",
+"fr": "[Chevaliers] Dégâts de Concentration, de brûlure et de poison reçus −**10 → 60**%"
+}
+]
+},
+"bagryanyy-topor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack (Uruk-hai)",
+"Attaque de l'armée (Uruk-hai)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Pyromaniac",
+"en": "[This Commander] Burn Damage dealt +**2 → 12**% after causing Burn Damage (up to 10 stacks)",
+"fr": "[Ce commandant] Dégâts de brûlure infligés +**2 → 12**% après avoir infligé des dégâts de brûlure (jusqu'à 10 cumuls)"
+}
+]
+},
+"baichen-belt": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army HP (Men)",
+"PV de l'armée (Hommes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Iron Guard",
+"en": "[Allied Melee Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités de mêlée alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Improved Manoeuvre",
+"en": "[Army] March Speed +**3 → 18**%",
+"fr": "[Armée] Vitesse de marche +**3 → 18**%"
+},
+{
+"n": "Might of Men",
+"en": "[Men Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Hommes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Serenity",
+"en": "[While defending] [Allied Units] Damage Received −**1.5 → 9**%",
+"fr": "[En défense] [Unités alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Arnor Defence",
+"en": "[Army] Defence (Men) +**6 → 36**. [Army] Speed (Men) −**2 → 12**",
+"fr": "[Armée] Défense (Hommes) +**6 → 36**. [Armée] Vitesse (Hommes) −**2 → 12**"
+}
+]
+},
+"barad-dur-drums": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Melee)",
+"Attaque de l'armée (mêlée)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Irreparable Injury",
+"en": "[Against All Enemies] Recovery received −**5 → 30**%",
+"fr": "[Contre tous les ennemis] Soins reçus −**5 → 30**%"
+},
+{
+"n": "Iron Guard",
+"en": "[Allied Melee Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités de mêlée alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Might of Soldiers",
+"en": "[Allied Melee Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Improved Manoeuvre",
+"en": "[Army] March Speed +**3 → 18**%",
+"fr": "[Armée] Vitesse de marche +**3 → 18**%"
+},
+{
+"n": "Grudge of Gundabad",
+"en": "[Army] Attack (Orcs) +**1 → 6**, [Army] Defence (Orcs) −**6 → 36**",
+"fr": "[Armée] Attaque (Orques) +**1 → 6**, [Armée] Défense (Orques) −**6 → 36**"
+}
+]
+},
+"barrow-signet": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP (Orcs, Evil Men)",
+"PV de l'armée (Orques, Hommes mauvais)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army speed (Orcs, Evil Men)",
+"Vitesse de l'armée (Orques, Hommes mauvais)"
+],
+[
+"7",
+"9.1",
+"11.2",
+"14",
+"17.5",
+"21"
+]
+]
+],
+"effects": [
+{
+"n": "Critical Care",
+"en": "[All Allied Units] Recover **10 → 60**% HP once when taking damage for the first 4 time(s)",
+"fr": "[Toutes les unités alliées] Récupèrent **10 → 60**% de PV les 4 premières fois qu'elles subissent des dégâts"
+},
+{
+"n": "Blitz",
+"en": "[First 4 Round(s)] [Commander and Army] **16.7 → 100**% chance of gaining Initiative",
+"fr": "[4 premiers rounds] [Commandant et armée] **16,7 → 100**% de chances d'obtenir l'Initiative"
+},
+{
+"n": "Might of Evil Men",
+"en": "[Evil Men Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Dwarves",
+"en": "[Against Enemy Dwarves Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Nains] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Wilderland Threats",
+"en": "[Evil Men] Damage to Elves and Dwarves +**4 → 24**%",
+"fr": "[Hommes mauvais] Dégâts contre les Elfes et les Nains +**4 → 24**%"
+}
+]
+},
+"battle-axe": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+]
+],
+"effects": [
+{
+"n": "Flay",
+"en": "[First 4 Round(s)] [Allied Commander] Physical Damage ignores **5 → 30**% of target's Defence",
+"fr": "[4 premiers rounds] [Commandant allié] Les dégâts physiques ignorent **5 → 30**% de la Défense de la cible"
+},
+{
+"n": "Concussion",
+"en": "[After the Commander's Normal Attack] [Against Target] 50% chance of inflicting Damage −**6 → 36**% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] 50% de chances d'infliger un malus : Dégâts −**6 → 36**% pendant 1 round"
+},
+{
+"n": "Melee Might",
+"en": "[Allied Melee Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Double Throw",
+"en": "[Axe Thrower Units] **2 → 12**% chance of performing 2 normal attacks each round",
+"fr": "[Lanceurs de haches] **2 → 12**% de chances d'effectuer 2 attaques normales chaque round"
+}
+]
+},
+"battle-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army defence (Orcs)",
+"Défense de l'armée (Orques)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Discord",
+"en": "[First 2 Round(s)] [Against All Enemies] **16.7 → 100**% chance of afflicting Madness each round",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] **16,7 → 100**% de chances de provoquer la Folie chaque round"
+},
+{
+"n": "Terror",
+"en": "[First 1 Round(s)] [Enemy Commander] **10 → 60**% chance to inflict Stun each round",
+"fr": "[1er round] [Commandant ennemi] **10 → 60**% de chances d'étourdir chaque round"
+},
+{
+"n": "Fortitude of Orcs",
+"en": "[Orcs Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Orques] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "War Cry",
+"en": "[First 2 Round(s)] [All Allies] Damage dealt +**3 → 18**%",
+"fr": "[2 premiers rounds] [Tous les alliés] Dégâts infligés +**3 → 18**%"
+},
+{
+"n": "Resolve of Orcs",
+"en": "[Each Round] [Orc Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Unités orques] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+}
+]
+},
+"berserker-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Army HP (Orcs)",
+"PV de l'armée (Orques)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Forestall",
+"en": "[While attacking] [Allied Army] Damage received −**1.5 → 9**%",
+"fr": "[En attaque] [Armée alliée] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Vulnerability",
+"en": "[First 2 Round(s)] [Against All Enemies] Defence −**5.8 → 35**%",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] Défense −**5,8 → 35**%"
+},
+{
+"n": "Resilience of Uruk-hai",
+"en": "[Army] Defence (Uruk-hai) +**4 → 24**",
+"fr": "[Armée] Défense (Uruk-hai) +**4 → 24**"
+},
+{
+"n": "Fortitude of Uruk-hai",
+"en": "[Uruk-hai Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Uruk-hai] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Concentration",
+"en": "[Each Round] [Commander] Might +**2 → 12** (up to 5 stacks)",
+"fr": "[Chaque round] [Commandant] Puissance +**2 → 12** (jusqu'à 5 cumuls)"
+}
+]
+},
+"berserker-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Army attack (Uruk-hai)",
+"Attaque de l'armée (Uruk-hai)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Curse",
+"en": "[First 2 Round(s)] [Against All Enemies] Damage dealt −**6 → 36**%",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] Dégâts infligés −**6 → 36**%"
+},
+{
+"n": "Determination",
+"en": "[Allied Commander] [Each round] **15 → 90**% chance to gain Madness Immunity",
+"fr": "[Commandant allié] [Chaque round] **15 → 90**% de chances d'obtenir l'immunité à la Folie"
+},
+{
+"n": "Fortitude of Uruk-hai",
+"en": "[Uruk-hai Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Uruk-hai] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Shock",
+"en": "[First 1 round(s) of battle] [All Enemies] **10 → 60**% chance to inflict Stun each round",
+"fr": "[1er round] [Tous les ennemis] **10 → 60**% de chances d'étourdir chaque round"
+},
+{
+"n": "Resolve of Uruk-hai",
+"en": "[Each Round] [Uruk-hai Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Uruk-hai] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+}
+]
+},
+"bezlikiy": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"7",
+"9.1",
+"11.2",
+"14",
+"17.5",
+"21"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+],
+[
+[
+"Army speed (Orcs, Trolls)",
+"Vitesse de l'armée (Orques, Trolls)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Parley",
+"en": "[First Round] [Mouth of Sauron and Enemy Commander] **10 → 60**% chance of being stunned for 3 round(s)",
+"fr": "[1er round] [Bouche de Sauron et commandant ennemi] **10 → 60**% de chances d'être étourdi pendant 3 rounds"
+}
+]
+},
+"black-bow": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Cleave",
+"en": "[Commander] Normal attacks have a 50% chance of dealing an additional **40 → 240**% Physical Damage",
+"fr": "[Commandant] Les attaques normales ont 50% de chances d'infliger **40 → 240**% de dégâts physiques supplémentaires"
+},
+{
+"n": "Motivate",
+"en": "[After the Commander Attacks] [1 Allied Unit(s)] Damage +**2 → 12**% for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [1 unité alliée] Dégâts +**2 → 12**% pendant 1 round"
+},
+{
+"n": "Might of Archers",
+"en": "[Allied Ranged Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités à distance alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "An Eye for an Eye",
+"en": "[Round 7 Onwards] [All Allies] Damage dealt +**5 → 30**%",
+"fr": "[À partir du round 7] [Tous les alliés] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Might of Orcs",
+"en": "[Orcs Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Orques] Dégâts infligés +**2 → 12**%"
+}
+]
+},
+"black-hammer": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army attack (Orcs)",
+"Attaque de l'armée (Orques)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "An Eye for an Eye",
+"en": "[Round 7 Onwards] [All Allies] Damage dealt +**5 → 30**%",
+"fr": "[À partir du round 7] [Tous les alliés] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Panic",
+"en": "[After the Commander Attacks] [Against Enemy Target] **8.3 → 50**% chance to inflict Madness for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **8,3 → 50**% de chances de provoquer la Folie pendant 1 round"
+},
+{
+"n": "Might of Orcs",
+"en": "[Orcs Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Orques] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Lethal Weapon",
+"en": "[Allied Commander] 25% chance of dealing +**10 → 60**% Physical Damage",
+"fr": "[Commandant allié] 25% de chances d'infliger +**10 → 60**% de dégâts physiques"
+},
+{
+"n": "Dominate",
+"en": "[After Commander Attacks] [Against Enemy Commander] 50% chance of reducing next damage dealt by **10 → 60**%",
+"fr": "[Après l'attaque du commandant] [Contre le commandant ennemi] 50% de chances de réduire les prochains dégâts infligés de **10 → 60**%"
+}
+]
+},
+"bolshoy-topor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack (Orcs, Evil Men)",
+"Attaque de l'armée (Orques, Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army defence (Orcs, Evil Men)",
+"Défense de l'armée (Orques, Hommes mauvais)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Mountain-bound",
+"en": "[Agzok] Damage dealt +**5 → 30**% when battling on Stone producing land",
+"fr": "[Agzok] Dégâts infligés +**5 → 30**% en combattant sur un terrain producteur de pierre"
+}
+]
+},
+"bone-amulet": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+]
+],
+"effects": [
+{
+"n": "Husbandry",
+"en": "Resources gathered +**2 → 12**%",
+"fr": "Ressources récoltées +**2 → 12**%"
+},
+{
+"n": "Evil Men Strength",
+"en": "[Evil Men Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Siege of Evil Men",
+"en": "[Army] Siege (Evil Men) +**2 → 12**",
+"fr": "[Armée] Siège (Hommes mauvais) +**2 → 12**"
+},
+{
+"n": "Spiked Armor",
+"en": "[Army] Speed (Cave Troll) +**3 → 18**",
+"fr": "[Armée] Vitesse (Troll des cavernes) +**3 → 18**"
+}
+]
+},
+"bone-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army defence (Orcs)",
+"Défense de l'armée (Orques)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Serenity",
+"en": "[While defending] [Allied Units] Damage Received −**1.5 → 9**%",
+"fr": "[En défense] [Unités alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Mindfulness",
+"en": "[Commander] Focus +**2 → 12** during combat (effect modified by Commander's Speed stat)",
+"fr": "[Commandant] Concentration +**2 → 12** pendant le combat (effet modifié par la Vitesse)"
+},
+{
+"n": "Resilience of Trolls",
+"en": "[Army] Defence (Trolls) +**4 → 24**",
+"fr": "[Armée] Défense (Trolls) +**4 → 24**"
+},
+{
+"n": "Fortitude of Orcs",
+"en": "[Orcs Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Orques] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Tactical Retreat",
+"en": "[Round 6 Onwards] [Allied Units] Damage received −**5 → 30**%",
+"fr": "[À partir du round 6] [Unités alliées] Dégâts reçus −**5 → 30**%"
+}
+]
+},
+"bone-mask": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Manipulate",
+"en": "[Every 2 Round(s)] [Against 1 Enemy Target(s)] Damage −**7 → 42**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [Contre 1 cible ennemie] Dégâts −**7 → 42**% pendant 1 round"
+},
+{
+"n": "Hysteria",
+"en": "[Every 2 Round(s)] [Against 1 Enemy Target(s)] **16.7 → 100**% chance to inflict Madness for 1 round(s)",
+"fr": "[Tous les 2 rounds] [Contre 1 cible ennemie] **16,7 → 100**% de chances de provoquer la Folie pendant 1 round"
+},
+{
+"n": "Relief",
+"en": "[Allied Commander] Focus Damage dealt +**2 → 12**%",
+"fr": "[Commandant allié] Dégâts de Concentration infligés +**2 → 12**%"
+},
+{
+"n": "Scorch",
+"en": "[Allied Commander] Burn Damage dealt +**2 → 12**%",
+"fr": "[Commandant allié] Dégâts de brûlure infligés +**2 → 12**%"
+}
+]
+},
+"carved-dragon-tooth": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5",
+"6",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army attack (Men, Elves, Dwarves, Hobbits, Ents)",
+"Attaque de l'armée (Hommes, Elfes, Nains, Hobbits, Ents)"
+],
+[
+"2",
+"2",
+"2",
+"2",
+"2",
+"2"
+]
+],
+[
+[
+"Army HP (Orcs, Uruk-hai, Trolls, Undead, Evil Men)",
+"PV de l'armée (Orques, Uruk-hai, Trolls, Morts-vivants, Hommes mauvais)"
+],
+[
+"2",
+"2",
+"2",
+"2",
+"2",
+"2"
+]
+],
+[
+[
+"Army defence (Trolls, Beasts, Ents)",
+"Défense de l'armée (Trolls, Bêtes, Ents)"
+],
+[
+"15",
+"15",
+"15",
+"15",
+"15",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Blitz",
+"en": "[First 4 Round(s)] [Commander and Army] **16.7 → 100**% chance of gaining Initiative",
+"fr": "[4 premiers rounds] [Commandant et armée] **16,7 → 100**% de chances d'obtenir l'Initiative"
+},
+{
+"n": "Dragon Energy",
+"en": "[Against Enemy Mounted Units & Large Units] Damage received +**2 → 12**%",
+"fr": "[Contre les unités montées et grandes unités ennemies] Dégâts reçus +**2 → 12**%"
+},
+{
+"n": "Opportune Strike",
+"en": "[Each Round] [Allied Units] **16.7 → 100**% chance of causing maximum damage",
+"fr": "[Chaque round] [Unités alliées] **16,7 → 100**% de chances d'infliger les dégâts maximaux"
+},
+{
+"n": "Dragon's Will",
+"en": "[First 3 Round(s)] [Allied Dragons & Beasts] **58.3 → 100**% chance to gain Stun and Madness Immunity each round",
+"fr": "[3 premiers rounds] [Dragons et Bêtes alliés] **58,3 → 100**% de chances d'être immunisé à l'étourdissement et à la Folie chaque round"
+},
+{
+"n": "Sharp Fang",
+"en": "[Allied Dragons & Beasts] Damage dealt +**2 → 12**%",
+"fr": "[Dragons et Bêtes alliés] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Tactical Mark",
+"en": "[First 3 Round(s)] [All Allies] Gain Pursuit and **5 → 30**% chance of causing maximum damage each round",
+"fr": "[3 premiers rounds] [Tous les alliés] Obtiennent Poursuite et **5 → 30**% de chances d'infliger les dégâts maximaux chaque round"
+}
+]
+},
+"chieftains-gaze": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15",
+"19",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10",
+"12",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army attack (Uruk-hai)",
+"Attaque de l'armée (Uruk-hai)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Melee Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Melee Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : mêlée] Dégâts infligés −**5 → 30**%"
+},
+{
+"n": "Arrow Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Ranged Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : distance] Dégâts infligés −**5 → 30**%"
+},
+{
+"n": "Cavalry Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Mounted Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : montées] Dégâts infligés −**5 → 30**%"
+},
+{
+"n": "Uruk-hai Armor",
+"en": "[Allied Uruk-hai Unit(s)] Speed −**3.3 → 20** and Physical Damage received −**2 → 12**%",
+"fr": "[Alliés : Uruk-hai] Vitesse −**3,3 → 20** et dégâts physiques reçus −**2 → 12**%"
+},
+{
+"n": "Uruk-hai's Command",
+"en": "[Each 2 Round(s)] [1 Uruk-hai Allied Unit(s)] Damage dealt +**7.5 → 45**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité alliée : Uruk-hai] Dégâts infligés +**7,5 → 45**% pendant 1 round"
+}
+]
+},
+"citadel-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"11",
+"14.3",
+"17.6",
+"22",
+"27.5",
+"33"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+]
+],
+"effects": [
+{
+"n": "Barrier",
+"en": "[First 2 Round(s)] [All Allies] Defence +**5 → 30**%",
+"fr": "[2 premiers rounds] [Tous les alliés] Défense +**5 → 30**%"
+},
+{
+"n": "Serenity",
+"en": "[While defending] [Allied Units] Damage Received −**1.5 → 9**%",
+"fr": "[En défense] [Unités alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Resilience of Men",
+"en": "[Army] Defence (Men) +**4 → 24**",
+"fr": "[Armée] Défense (Hommes) +**4 → 24**"
+},
+{
+"n": "Fortitude of Men",
+"en": "[Men Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Hommes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Tactical Retreat",
+"en": "[Round 6 Onwards] [Allied Units] Damage received −**5 → 30**%",
+"fr": "[À partir du round 6] [Unités alliées] Dégâts reçus −**5 → 30**%"
+}
+]
+},
+"closed-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+]
+],
+"effects": [
+{
+"n": "Inspire",
+"en": "[Every 2 Round(s)] [1 Allied Unit(s)] Damage +**5 → 30**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité alliée] Dégâts +**5 → 30**% pendant 1 round"
+},
+{
+"n": "Men Vigour",
+"en": "[Men Allied Unit(s)] Damage received −**1 → 6**%",
+"fr": "[Alliés : Hommes] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Melee Vigour",
+"en": "[Allied Melee Units] Damage received −**1 → 6**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Blinding Barrier",
+"en": "[Knights] Focus, Burn, and Poison damage received −**10 → 60**%",
+"fr": "[Chevaliers] Dégâts de Concentration, de brûlure et de poison reçus −**10 → 60**%"
+}
+]
+},
+"cruel-hook": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Melee)",
+"Attaque de l'armée (mêlée)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army attack (Berserker)",
+"Attaque de l'armée (Berserker)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+],
+[
+[
+"Army HP (Berserker)",
+"PV de l'armée (Berserker)"
+],
+[
+"-1",
+"-1",
+"-1",
+"-2",
+"-2",
+"-3"
+]
+]
+],
+"effects": [
+{
+"n": "Might of Soldiers",
+"en": "[Allied Melee Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Retaliate",
+"en": "[Allied Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **35 → 60**% damage. However, your Normal attack damage will be reduced by 70%",
+"fr": "[Unités de mêlée alliées] Touchées par une attaque normale ennemie à portée, elles ripostent pour **35 → 60**% de dégâts. En contrepartie, leurs attaques normales infligent 70% de dégâts en moins"
+},
+{
+"n": "Lethal Weapon",
+"en": "[Allied Commander] 25% chance of dealing +**10 → 60**% Physical Damage",
+"fr": "[Commandant allié] 25% de chances d'infliger +**10 → 60**% de dégâts physiques"
+},
+{
+"n": "Accelerate",
+"en": "[First 3 Round(s)] [Allied Commander] Has a **15 → 90**% chance of performing an additional attack each round",
+"fr": "[3 premiers rounds] [Commandant allié] **15 → 90**% de chances d'effectuer une attaque supplémentaire chaque round"
+},
+{
+"n": "Melee Blitz",
+"en": "[First 1 Round(s)] [Allied Melee Units] **16.7 → 100**% chance to gain Follow-up",
+"fr": "[1er round] [Unités de mêlée alliées] **16,7 → 100**% de chances d'obtenir une attaque supplémentaire"
+}
+]
+},
+"dar-kuznetsa": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Great Deception",
+"en": "[First 2 Round(s)] [Against Enemy Commander] Might and Focus +**5 → 30** each round. [3 Round Onwards] [Against Enemy Commander] Might, Focus and Speed -**5 → 30** (stacks each round and cannot be cured)",
+"fr": "[2 premiers rounds] [Contre le commandant ennemi] Puissance et Concentration +**5 → 30** chaque round. [À partir du round 3] [Contre le commandant ennemi] Puissance, Concentration et Vitesse -**5 → 30** (cumulable chaque round, ne peut pas être dissipé)"
+}
+]
+},
+"dar-lesa": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army speed (Ents)",
+"Vitesse de l'armée (Ents)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Natural Force",
+"en": "[Commander] [1 Ally] Recovers **6 → 36**% HP once. **10 → 60**% chance to clear 1 debuff. This effect is also applied to 1 ally when allied Ents perform an action",
+"fr": "[Commandant] [1 allié] Récupère **6 → 36**% de PV une fois. **10 → 60**% de chances de retirer 1 affaiblissement. L'effet s'applique aussi à 1 allié quand des Ents alliés agissent"
+}
+]
+},
+"dawn": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+],
+[
+[
+"Army speed (Men)",
+"Vitesse de l'armée (Hommes)"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+]
+],
+"effects": [
+{
+"n": "Trauma",
+"en": "[After the Commander Attacks] [Against Enemy Target] **5 → 30**% chance to inflict Stun for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **5 → 30**% de chances d'étourdir pendant 1 round"
+},
+{
+"n": "Bane of Soldiers",
+"en": "[Against Enemy Melee Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : mêlée] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Might of Men",
+"en": "[Men Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Hommes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Lethal Weapon",
+"en": "[Allied Commander] 25% chance of dealing +**10 → 60**% Physical Damage",
+"fr": "[Commandant allié] 25% de chances d'infliger +**10 → 60**% de dégâts physiques"
+},
+{
+"n": "Strip Armour",
+"en": "[After the Commander's Normal Attack] [Against Target] **8.3 → 50**% chance of inflicting Defence −50% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] **8,3 → 50**% de chances d'infliger un malus : Défense −50% pendant 1 round"
+}
+]
+},
+"dlinnyy-mech-prizraka-koltsa": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army attack (Evil Men)",
+"Attaque de l'armée (Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army HP (Evil Men)",
+"PV de l'armée (Hommes mauvais)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Dark Ways",
+"en": "[Khamûl] Normal attacks increase Might and Focus by **3 → 18** (stacks with each attack)",
+"fr": "[Khamûl] Chaque attaque normale augmente la Puissance et la Concentration de **3 → 18** (cumulable)"
+}
+]
+},
+"dospekh-strazha-granitsy": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP (Elves)",
+"PV de l'armée (Elfes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Warden of the Forest",
+"en": "[Elves Units] Gain Initiative and Defense +**5 → 30** when battling on wood lands",
+"fr": "[Elfes] Obtiennent l'Initiative et Défense +**5 → 30** en combattant sur un terrain boisé"
+}
+]
+},
+"dospekh-uzhasa": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Melee)",
+"Défense de l'armée (mêlée)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Revel in Fear",
+"en": "As Adûnae's stats increase, her army gains the following effects in sequence:Might reaches 150: [Allied Army] Damage dealt +**1 → 6**%Might reaches 300: [Allied Army] Damage dealt +**1 → 6**%Focus reaches 150: [Allied Army] Damage received -**1 → 6**%Focus reaches 300: [Allied Army] Damage received -**1 → 6**%",
+"fr": "L'armée d'Adûnae obtient tour à tour : à 150 de Puissance, dégâts infligés +**1 → 6**% ; à 300 de Puissance, dégâts infligés +**1 → 6**% ; à 150 de Concentration, dégâts reçus -**1 → 6**% ; à 300 de Concentration, dégâts reçus -**1 → 6**%"
+}
+]
+},
+"dread-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP (Melee)",
+"PV de l'armée (mêlée)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Dread",
+"en": "[Every 3 Round(s)] [Against 1 Enemy Target(s)] **8.3 → 50**% chance to inflict Stun for 1 round(s)",
+"fr": "[Tous les 3 rounds] [Contre 1 cible ennemie] **8,3 → 50**% de chances d'étourdir pendant 1 round"
+},
+{
+"n": "Melee Vigour",
+"en": "[Allied Melee Units] Damage received −**1 → 6**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Uruk-Hai Vigour",
+"en": "[Uruk-hai Allied Unit(s)] Damage received −**1 → 6**%",
+"fr": "[Alliés : Uruk-hai] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Devastate",
+"en": "[Sappers and Breakers] Damage against Large units +**5 → 30**%",
+"fr": "[Sapeurs et Briseurs] Dégâts contre les grandes unités +**5 → 30**%"
+}
+]
+},
+"durin-cuirass": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army HP (Dwarves)",
+"PV de l'armée (Nains)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army attack (Dwarves)",
+"Attaque de l'armée (Nains)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Dominance",
+"en": "[Commander] Might +**5 → 30**",
+"fr": "[Commandant] Puissance +**5 → 30**"
+},
+{
+"n": "Vulnerability",
+"en": "[First 2 Round(s)] [Against All Enemies] Defence −**5.8 → 35**%",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] Défense −**5,8 → 35**%"
+},
+{
+"n": "Resilience of Soldiers",
+"en": "[Army] Defence (Melee) +**4 → 24**",
+"fr": "[Armée] Défense (mêlée) +**4 → 24**"
+},
+{
+"n": "Fortitude of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Nains] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Tactical Manoeuvres",
+"en": "[First 3 Round(s)] [Allied Units] Damage received −**3 → 18**%",
+"fr": "[3 premiers rounds] [Unités alliées] Dégâts reçus −**3 → 18**%"
+}
+]
+},
+"dvoynoy-kinzhal": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack (Evil Men)",
+"Attaque de l'armée (Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "War Dance",
+"en": "[First 3 Round(s)] [Allied Units] **15 → 90**% chance to gain Follow-up when your army is composed of only Evil Men",
+"fr": "[3 premiers rounds] [Unités alliées] **15 → 90**% de chances d'obtenir une attaque supplémentaire si l'armée ne contient que : Hommes mauvais"
+}
+]
+},
+"dvuruchnyy-mech-iz-kazad-dum": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army HP (Dwarves)",
+"PV de l'armée (Nains)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Ancestral Strength",
+"en": "[Balin and Dwarves Units] [Against Orcs and Dragons] Damage dealt +**5 → 30**%",
+"fr": "[Balin et unités naines] [Contre les Orques et Dragons] Dégâts infligés +**5 → 30**%"
+}
+]
+},
+"easterling-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army defence (Evil Men)",
+"Défense de l'armée (Hommes mauvais)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "War Cry",
+"en": "[First 2 Round(s)] [All Allies] Damage dealt +**3 → 18**%",
+"fr": "[2 premiers rounds] [Tous les alliés] Dégâts infligés +**3 → 18**%"
+},
+{
+"n": "Courage",
+"en": "[First 3 Round(s)] [Allied Commander] Damage dealt +**5 → 30**%",
+"fr": "[3 premiers rounds] [Commandant allié] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Fortitude of Evil Men",
+"en": "[Evil Men Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Intimidation",
+"en": "[First 3 Round(s)] [Enemy Commander] **8.3 → 50**% chance to inflict Silence each round",
+"fr": "[3 premiers rounds] [Commandant ennemi] **8,3 → 50**% de chances de réduire au Silence chaque round"
+},
+{
+"n": "Resolve of Evil Men",
+"en": "[Each Round] [Evil Men Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Hommes mauvais] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+}
+]
+},
+"easterling-spear": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Evil Men)",
+"Attaque de l'armée (Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Pierce",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals **13.3 → 80**% Physical Damage",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **13,3 → 80**% de dégâts physiques"
+},
+{
+"n": "Bane of Mounted Units",
+"en": "[Against Enemy Mounted Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : montées] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Mounted Might",
+"en": "[Allied Mounted Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités montées alliées] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Eastern Spear",
+"en": "[Skirmishers] Damage +**2 → 12**% while attacking",
+"fr": "[Tirailleurs] Dégâts +**2 → 12**% en attaque"
+}
+]
+},
+"eastern-armor": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP (Evil Men)",
+"PV de l'armée (Hommes mauvais)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Forestall",
+"en": "[While attacking] [Allied Army] Damage received −**1.5 → 9**%",
+"fr": "[En attaque] [Armée alliée] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Fortitude of Cavalry",
+"en": "[Allied Mounted Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités montées alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Resilience of Evil Men",
+"en": "[Army] Defence (Evil Men) +**4 → 24**",
+"fr": "[Armée] Défense (Hommes mauvais) +**4 → 24**"
+},
+{
+"n": "Fortitude of Evil Men",
+"en": "[Evil Men Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Hazard Training",
+"en": "[Melee Units] First 2 instance(s) of damage received −**10 → 60**%",
+"fr": "[Unités de mêlée] Les 2 premières instances de dégâts reçus −**10 → 60**%"
+}
+]
+},
+"eldest-fiddle": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army defence",
+"Défense de l'armée"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army speed",
+"Vitesse de l'armée"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Improved Husbandry",
+"en": "Resources gathered +**3 → 18**%",
+"fr": "Ressources récoltées +**3 → 18**%"
+},
+{
+"n": "Blitz",
+"en": "[First 4 Round(s)] [Commander and Army] **16.7 → 100**% chance of gaining Initiative",
+"fr": "[4 premiers rounds] [Commandant et armée] **16,7 → 100**% de chances d'obtenir l'Initiative"
+},
+{
+"n": "Might of Soldiers",
+"en": "[Allied Melee Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Second Wind",
+"en": "[Round 4] [All Allies] Removes all debuffs and recover **11.6 → 70**% HP (effect modified by Focus stat)",
+"fr": "[Round 4] [Tous les alliés] Retire tous les affaiblissements et récupère **11,6 → 70**% de PV (effet modifié par la Concentration)"
+},
+{
+"n": "Heroism",
+"en": "[Commander] Damage +**3 → 18**%. [Allied Units] Damage −**1 → 6**%",
+"fr": "[Commandant] Dégâts +**3 → 18**%. [Unités alliées] Dégâts −**1 → 6**%"
+}
+]
+},
+"elven-cloak": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Unity",
+"en": "[Commander] Focus +**5 → 30**",
+"fr": "[Commandant] Concentration +**5 → 30**"
+},
+{
+"n": "Resistance",
+"en": "[All Allies] Burn, Poison and Focus Damage received −**5 → 30**%",
+"fr": "[Tous les alliés] Dégâts de brûlure, de poison et de Concentration reçus −**5 → 30**%"
+},
+{
+"n": "Resilience of Elves",
+"en": "[Army] Defence (Elves) +**4 → 24**",
+"fr": "[Armée] Défense (Elfes) +**4 → 24**"
+},
+{
+"n": "Fortitude of Elves",
+"en": "[Elves Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Elfes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Hazard Training",
+"en": "[Melee Units] First 2 instance(s) of damage received −**10 → 60**%",
+"fr": "[Unités de mêlée] Les 2 premières instances de dégâts reçus −**10 → 60**%"
+}
+]
+},
+"elven-dirk": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army speed (Elves)",
+"Vitesse de l'armée (Elfes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Pierce",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals **13.3 → 80**% Physical Damage",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **13,3 → 80**% de dégâts physiques"
+},
+{
+"n": "Bane of Archers",
+"en": "[Against Enemy Ranged Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : distance] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Ranged Might",
+"en": "[Allied Ranged Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités à distance alliées] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Elven Craftsmanship",
+"en": "[Army] Defence (Warden) +**2 → 12**",
+"fr": "[Armée] Défense (Garde) +**2 → 12**"
+}
+]
+},
+"elven-white-knife": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack (Elves)",
+"Attaque de l'armée (Elfes)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Frenzy",
+"en": "[Every Round] [Allied Commander] Has a **15 → 90**% chance of performing normal attacks twice, but each attack deals −**8.3 → 50**% damage",
+"fr": "[Chaque round] [Commandant allié] **15 → 90**% de chances d'effectuer deux attaques normales, mais chacune inflige −**8,3 → 50**% de dégâts"
+},
+{
+"n": "Bane of Giants",
+"en": "[Large Units] Damage received +**3 → 18**%",
+"fr": "[Grandes unités] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Might of Elves",
+"en": "[Elves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "An Eye for an Eye",
+"en": "[Round 7 Onwards] [All Allies] Damage dealt +**5 → 30**%",
+"fr": "[À partir du round 7] [Tous les alliés] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Specialist",
+"en": "[Commander] Skill Damage +**2.5 → 15**%, normal attack damage −**5 → 30**%",
+"fr": "[Commandant] Dégâts de compétence +**2,5 → 15**%, dégâts des attaques normales −**5 → 30**%"
+}
+]
+},
+"ent-draught-gourd": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Wound Treatment",
+"en": "[All Allied Units] Recovery received +**2 → 12**%",
+"fr": "[Toutes les unités alliées] Soins reçus +**2 → 12**%"
+},
+{
+"n": "Ents' Rage",
+"en": "[Army] Speed (Ents) +**8 → 48**, [Army] Siege (Ents) +**150 → 900**",
+"fr": "[Armée] Vitesse (Ents) +**8 → 48**, [Armée] Siège (Ents) +**150 → 900**"
+},
+{
+"n": "Hobbits' Health",
+"en": "[Allied Hobbits Units] Healing effects received +**3.3 → 20**%",
+"fr": "[Alliés : Hobbits] Soins reçus +**3,3 → 20**%"
+},
+{
+"n": "Gift of Nature",
+"en": "[Commander] Might +**3 → 18**, [Commander] Focus +**3 → 18**, [Commander] Speed +**2 → 12**",
+"fr": "[Commandant] Puissance +**3 → 18**, [Commandant] Concentration +**3 → 18**, [Commandant] Vitesse +**2 → 12**"
+},
+{
+"n": "Bane of Giants",
+"en": "[Large Units] Damage received +**3 → 18**%",
+"fr": "[Grandes unités] Dégâts reçus +**3 → 18**%"
+}
+]
+},
+"estekara": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army attack (Elves)",
+"Attaque de l'armée (Elfes)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Frenzy",
+"en": "[Every Round] [Allied Commander] Has a **15 → 90**% chance of performing normal attacks twice, but each attack deals −**8.3 → 50**% damage",
+"fr": "[Chaque round] [Commandant allié] **15 → 90**% de chances d'effectuer deux attaques normales, mais chacune inflige −**8,3 → 50**% de dégâts"
+},
+{
+"n": "Counterstrike",
+"en": "[First 2 Round(s)] [Allied Melee Units] Perform a counterattack that deals **8.3 → 50**% damage when sustaining normal attacks from enemies within range",
+"fr": "[2 premiers rounds] [Unités de mêlée alliées] Ripostent pour **8,3 → 50**% de dégâts aux attaques normales ennemies à portée"
+},
+{
+"n": "Might of Elves",
+"en": "[Elves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Rend",
+"en": "[Allied Army] Physical Damage ignores **3 → 18**% of target's Defence",
+"fr": "[Armée alliée] Les dégâts physiques ignorent **3 → 18**% de la Défense de la cible"
+},
+{
+"n": "Strip Armour",
+"en": "[After the Commander's Normal Attack] [Against Target] **8.3 → 50**% chance of inflicting Defence −50% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] **8,3 → 50**% de chances d'infliger un malus : Défense −50% pendant 1 round"
+}
+]
+},
+"evenstar": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army speed (Men)",
+"Vitesse de l'armée (Hommes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Rear Reinforcement",
+"en": "[Allied Ranged Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités à distance alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Tactical Mark",
+"en": "[First 3 Round(s)] [All Allies] Gain Pursuit and **5 → 30**% chance of causing maximum damage each round",
+"fr": "[3 premiers rounds] [Tous les alliés] Obtiennent Poursuite et **5 → 30**% de chances d'infliger les dégâts maximaux chaque round"
+},
+{
+"n": "Might of Archers",
+"en": "[Allied Ranged Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités à distance alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Uruk-hai",
+"en": "[Against Enemy Uruk-hai Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Uruk-hai] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Opportune Strike",
+"en": "[Each Round] [Allied Units] **16.7 → 100**% chance of causing maximum damage",
+"fr": "[Chaque round] [Unités alliées] **16,7 → 100**% de chances d'infliger les dégâts maximaux"
+}
+]
+},
+"explorer-garb": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP (Men, Hobbits)",
+"PV de l'armée (Hommes, Hobbits)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Resilience of Men",
+"en": "[Army] Defence (Men) +**4 → 24**",
+"fr": "[Armée] Défense (Hommes) +**4 → 24**"
+},
+{
+"n": "Hobbits' Tenacity",
+"en": "[Army] Defence (Hobbits) +**4 → 24**",
+"fr": "[Armée] Défense (Hobbits) +**4 → 24**"
+},
+{
+"n": "Mindfulness",
+"en": "[Commander] Focus +**2 → 12** during combat (effect modified by Commander's Speed stat)",
+"fr": "[Commandant] Concentration +**2 → 12** pendant le combat (effet modifié par la Vitesse)"
+},
+{
+"n": "The Pathbreaker",
+"en": "[Commander] Might +**3.3 → 20** and Focus +**3.3 → 20** while attacking",
+"fr": "[Commandant] Puissance +**3,3 → 20** et Concentration +**3,3 → 20** en attaque"
+},
+{
+"n": "Spirit of Adventure",
+"en": "[Allied Unit(s)] Defence +**4 → 24** while attacking",
+"fr": "[Unités alliées] Défense +**4 → 24** en attaque"
+}
+]
+},
+"fial-galadriel": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army HP (Elves)",
+"PV de l'armée (Elfes)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Lady of Light",
+"en": "[1 Allied Target(s)] Recover **20 → 120**% HP when Galadriel deals Focus Damage",
+"fr": "[1 cible alliée] Récupère **20 → 120**% de PV quand Galadriel inflige des dégâts de Concentration"
+}
+]
+},
+"fine-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army defence",
+"Défense de l'armée"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Shroud",
+"en": "[3 Allied Unit(s)] **10 → 60**% chance of avoiding the first instance of damage",
+"fr": "[3 unités alliées] **10 → 60**% de chances d'éviter la première instance de dégâts"
+},
+{
+"n": "Fire Protection",
+"en": "[All Allies] Burn Damage received −**10 → 60**%",
+"fr": "[Tous les alliés] Dégâts de brûlure reçus −**10 → 60**%"
+},
+{
+"n": "Melee Vigour",
+"en": "[Allied Melee Units] Damage received −**1 → 6**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Disgust",
+"en": "[Brutes] Damage dealt to Men +**5 → 30**%",
+"fr": "[Brutes] Dégâts infligés aux Hommes +**5 → 30**%"
+}
+]
+},
+"fine-pipe": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"20",
+"26",
+"32",
+"40",
+"50",
+"60"
+]
+],
+[
+[
+"Army HP (Melee)",
+"PV de l'armée (mêlée)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Heroism",
+"en": "[Commander] Damage +**3 → 18**%. [Allied Units] Damage −**1 → 6**%",
+"fr": "[Commandant] Dégâts +**3 → 18**%. [Unités alliées] Dégâts −**1 → 6**%"
+},
+{
+"n": "Critical Care",
+"en": "[All Allied Units] Recover **10 → 60**% HP once when taking damage for the first 4 time(s)",
+"fr": "[Toutes les unités alliées] Récupèrent **10 → 60**% de PV les 4 premières fois qu'elles subissent des dégâts"
+},
+{
+"n": "Second Wind",
+"en": "[Round 4] [All Allies] Removes all debuffs and recover **11.6 → 70**% HP (effect modified by Focus stat)",
+"fr": "[Round 4] [Tous les alliés] Retire tous les affaiblissements et récupère **11,6 → 70**% de PV (effet modifié par la Concentration)"
+},
+{
+"n": "Improved Husbandry",
+"en": "Resources gathered +**3 → 18**%",
+"fr": "Ressources récoltées +**3 → 18**%"
+},
+{
+"n": "Defensive Tactics",
+"en": "[Melee Units] Damage received −**2 → 12**%, damage dealt −**2 → 12**%",
+"fr": "[Unités de mêlée] Dégâts reçus −**2 → 12**%, dégâts infligés −**2 → 12**%"
+}
+]
+},
+"flaming-tongue": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Army attack",
+"Attaque de l'armée"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Scorch",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Burn Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de brûlure supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Mind Split",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Focus Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Might of Evil Men",
+"en": "[Evil Men Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Panic",
+"en": "[After the Commander Attacks] [Against Enemy Target] **8.3 → 50**% chance to inflict Madness for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **8,3 → 50**% de chances de provoquer la Folie pendant 1 round"
+},
+{
+"n": "Ignition",
+"en": "[First 5 Round(s)] [Allied Commander] Burn Damage dealt +**5 → 30**%",
+"fr": "[5 premiers rounds] [Commandant allié] Dégâts de brûlure infligés +**5 → 30**%"
+}
+]
+},
+"forest-veil": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Beasts)",
+"Défense de l'armée (Bêtes)"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+]
+],
+"effects": [
+{
+"n": "War Cry",
+"en": "[First 2 Round(s)] [All Allies] Damage dealt +**3 → 18**%",
+"fr": "[2 premiers rounds] [Tous les alliés] Dégâts infligés +**3 → 18**%"
+},
+{
+"n": "Beasts' Toughness",
+"en": "[Beasts Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Bêtes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Woodland Protection",
+"en": "[Round 6 and on] [Beast Units] **16.7 → 100**% chance each round for Stun and Madness immunity",
+"fr": "[À partir du round 6] [Bêtes] **16,7 → 100**% de chances chaque round d'être immunisé à l'étourdissement et à la Folie"
+},
+{
+"n": "Defensive Stance",
+"en": "[First 4 Round(s)] [Allied Beasts Units] Physical damage received −**5 → 30**%, all damage dealt −**5 → 30**%",
+"fr": "[4 premiers rounds] [Alliés : Bêtes] Dégâts physiques reçus −**5 → 30**%, dégâts infligés −**5 → 30**%"
+},
+{
+"n": "Curse",
+"en": "[First 2 Round(s)] [Against All Enemies] Damage dealt −**6 → 36**%",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] Dégâts infligés −**6 → 36**%"
+}
+]
+},
+"galadrimskiy-luk": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army attack (Elves)",
+"Attaque de l'armée (Elfes)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Mirkwood Dexterity",
+"en": "Normal attacks have a 35% chance of activating Lv.**1 → 6** Greenleaf",
+"fr": "Les attaques normales ont 35% de chances de déclencher Vertefeuille niv. **1 → 6**"
+}
+]
+},
+"gerugrim": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP (Mounted units)",
+"PV de l'armée (unités montées)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Lord of the Mark",
+"en": "[Light Cavalry, Outriders, Cavaliers and Marshals] Damage received -**2.5 → 15**%",
+"fr": "[Cavalerie légère, Éclaireurs montés, Cavaliers et Maréchaux] Dégâts reçus -**2,5 → 15**%"
+}
+]
+},
+"giant-hammer": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack",
+"Attaque de l'armée"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+],
+[
+[
+"Army attack (Large units)",
+"Attaque de l'armée (grandes unités)"
+],
+[
+"30",
+"39",
+"48",
+"60",
+"75",
+"90"
+]
+]
+],
+"effects": [
+{
+"n": "Giant's Power",
+"en": "[Army] Attack (Large Unit) +**6 → 36**",
+"fr": "[Armée] Attaque (grandes unités) +**6 → 36**"
+},
+{
+"n": "Rend",
+"en": "[Allied Army] Physical Damage ignores **3 → 18**% of target's Defence",
+"fr": "[Armée alliée] Les dégâts physiques ignorent **3 → 18**% de la Défense de la cible"
+},
+{
+"n": "Frenzy",
+"en": "[Every Round] [Allied Commander] Has a **15 → 90**% chance of performing normal attacks twice, but each attack deals −**8.3 → 50**% damage",
+"fr": "[Chaque round] [Commandant allié] **15 → 90**% de chances d'effectuer deux attaques normales, mais chacune inflige −**8,3 → 50**% de dégâts"
+},
+{
+"n": "Trolls' Command",
+"en": "[Each 2 Round(s)] [1 Allied Trolls] Damage dealt +**7.5 → 45**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité de Trolls alliée] Dégâts infligés +**7,5 → 45**% pendant 1 round"
+},
+{
+"n": "Break Defences",
+"en": "[After the Commander Attacks] [Against Target] Defence −**1 → 6**. The effect lasts till the end of combat. Can stack 10 time(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible] Défense −**1 → 6** jusqu'à la fin du combat (cumulable 10 fois)"
+}
+]
+},
+"glamdring": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack",
+"Attaque de l'armée"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Back to the Shadow",
+"en": "[After the Commander Attacks] Deal **10 → 60**% Physical Damage once and **10 → 60**% Focus Damage once. [Allied Army] Damage received -**1 → 6**% when enemy army includes Orcs",
+"fr": "[Après l'attaque du commandant] Inflige **10 → 60**% de dégâts physiques et **10 → 60**% de dégâts de Concentration. [Armée alliée] Dégâts reçus -**1 → 6**% si l'armée ennemie contient : Orques"
+}
+]
+},
+"gnev": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+],
+[
+[
+"Army speed (Orcs)",
+"Vitesse de l'armée (Orques)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Siege Tactics",
+"en": "[Allied Orcs and Trolls] Damage dealt +**3 → 18**% when battling on a Structure Land",
+"fr": "[Orques et Trolls alliés] Dégâts infligés +**3 → 18**% en combattant sur un terrain de structure"
+}
+]
+},
+"gnomya-prashcha": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army speed (Dwarves)",
+"Vitesse de l'armée (Nains)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Perfect Planning",
+"en": "[Round 4 and Onwards] [Allied Dwarves Ranged Units] **50 → 100**% chance of causing maximum damage each round",
+"fr": "[À partir du round 4] [Unités naines à distance alliées] **50 → 100**% de chances d'infliger les dégâts maximaux chaque round"
+}
+]
+},
+"goblin-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army defence (Orcs, Uruk-hai)",
+"Défense de l'armée (Orques, Uruk-hai)"
+],
+[
+"3",
+"3.9",
+"4.8",
+"6",
+"7.5",
+"9"
+]
+]
+],
+"effects": [
+{
+"n": "Gallant",
+"en": "[Commander] Might +**3 → 18**",
+"fr": "[Commandant] Puissance +**3 → 18**"
+},
+{
+"n": "Poison Protection",
+"en": "[All Allies] Poison Damage received −**10 → 60**%",
+"fr": "[Tous les alliés] Dégâts de poison reçus −**10 → 60**%"
+},
+{
+"n": "Orcs Vigour",
+"en": "[Orcs Allied Unit(s)] Damage received −**1 → 6**%",
+"fr": "[Alliés : Orques] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Disgust",
+"en": "[Brutes] Damage dealt to Men +**5 → 30**%",
+"fr": "[Brutes] Dégâts infligés aux Hommes +**5 → 30**%"
+}
+]
+},
+"golden-mantle": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+]
+],
+"effects": [
+{
+"n": "Dominance",
+"en": "[Commander] Might +**5 → 30**",
+"fr": "[Commandant] Puissance +**5 → 30**"
+},
+{
+"n": "Improved Shroud",
+"en": "[First 1 Round(s)] [3 Allied Unit(s)] **5 → 30**% chance of avoiding damage",
+"fr": "[1er round] [3 unités alliées] **5 → 30**% de chances d'éviter les dégâts"
+},
+{
+"n": "Fortitude of Cavalry",
+"en": "[Allied Mounted Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités montées alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Concentration",
+"en": "[Each Round] [Commander] Might +**2 → 12** (up to 5 stacks)",
+"fr": "[Chaque round] [Commandant] Puissance +**2 → 12** (jusqu'à 5 cumuls)"
+},
+{
+"n": "Contemplate",
+"en": "[Each Round] [Commander] Focus +**2 → 12** (up to 5 stacks)",
+"fr": "[Chaque round] [Commandant] Concentration +**2 → 12** (jusqu'à 5 cumuls)"
+}
+]
+},
+"great-orc-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army defence (Orcs, Trolls)",
+"Défense de l'armée (Orques, Trolls)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Fortitude of Soldiers",
+"en": "[Allied Melee Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Determination",
+"en": "[Allied Commander] [Each round] **15 → 90**% chance to gain Madness Immunity",
+"fr": "[Commandant allié] [Chaque round] **15 → 90**% de chances d'obtenir l'immunité à la Folie"
+},
+{
+"n": "Unwavering",
+"en": "[Allied Commander] **15 → 90**% chance to gain Stun Immunity each round",
+"fr": "[Commandant allié] **15 → 90**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Orcish Armour",
+"en": "[Allied Orcs Unit(s)] Speed −**3.3 → 20** and Physical Damage received −**2 → 12**%",
+"fr": "[Alliés : Orques] Vitesse −**3,3 → 20** et dégâts physiques reçus −**2 → 12**%"
+},
+{
+"n": "Orcish Overlord",
+"en": "[Allied Orcs Unit(s)] Damage received −**8.3 → 50**% when affected by Stun or Madness",
+"fr": "[Alliés : Orques] Dégâts reçus −**8,3 → 50**% sous l'effet de l'étourdissement ou de la Folie"
+}
+]
+},
+"grey-wizard-hat": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army HP (Men, Elves, Dwarves, Hobbits)",
+"PV de l'armée (Hommes, Elfes, Nains, Hobbits)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Fortitude of Cavalry",
+"en": "[Allied Mounted Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités montées alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Arrow Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Ranged Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : distance] Dégâts infligés −**5 → 30**%"
+},
+{
+"n": "Courage",
+"en": "[First 3 Round(s)] [Allied Commander] Damage dealt +**5 → 30**%",
+"fr": "[3 premiers rounds] [Commandant allié] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Dominion",
+"en": "[First 2 Round(s)] [Against Enemy Commander] Damage dealt −**6 → 36**%",
+"fr": "[2 premiers rounds] [Contre le commandant ennemi] Dégâts infligés −**6 → 36**%"
+},
+{
+"n": "Tranquillity",
+"en": "[Every 2 Round(s)] [All Allied Units] Remove one random debuff [3 Allied Unit(s)] Recover **5 → 30**% HP",
+"fr": "[Tous les 2 rounds] [Toutes les unités alliées] Retire un affaiblissement au hasard [3 unités alliées] Récupère **5 → 30**% de PV"
+}
+]
+},
+"gutvin": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Mounted units)",
+"Attaque de l'armée (unités montées)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Like the Wind",
+"en": "Éomer and his army gain the following effects in sequence:Increases Éomer's next damage dealt by **10 → 60**% when Speed reaches 200Allied Mounted Units prioritize enemy ranged units when Speed reaches 350",
+"fr": "Éomer et son armée obtiennent tour à tour : à 200 de Vitesse, prochains dégâts d'Éomer +**10 → 60**% ; à 350 de Vitesse, les unités montées alliées visent en priorité les unités à distance ennemies"
+}
+]
+},
+"harad-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army defence (Evil Men)",
+"Défense de l'armée (Hommes mauvais)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Fortitude of Evil Men",
+"en": "[Evil Men Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Unwavering",
+"en": "[Allied Commander] **15 → 90**% chance to gain Stun Immunity each round",
+"fr": "[Commandant allié] **15 → 90**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Resolve of Evil Men",
+"en": "[Each Round] [Evil Men Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Hommes mauvais] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+},
+{
+"n": "Evil Man Overlord",
+"en": "[Allied Evil Men Unit(s)] Damage received −**8.3 → 50**% when affected by Stun or Madness",
+"fr": "[Alliés : Hommes mauvais] Dégâts reçus −**8,3 → 50**% sous l'effet de l'étourdissement ou de la Folie"
+},
+{
+"n": "Southern Leader",
+"en": "[Commander] Physical Damage dealt +**1 → 6**% for each allied Evil Men unit type present",
+"fr": "[Commandant] Dégâts physiques infligés +**1 → 6**% par type d'unité alliée présent (Hommes mauvais)"
+}
+]
+},
+"helm-of-pride": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"11",
+"14.3",
+"17.6",
+"22",
+"27.5",
+"33"
+]
+],
+[
+[
+"Army defence (Melee)",
+"Défense de l'armée (mêlée)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Unwavering",
+"en": "[Allied Commander] **15 → 90**% chance to gain Stun Immunity each round",
+"fr": "[Commandant allié] **15 → 90**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "War Cry",
+"en": "[First 2 Round(s)] [All Allies] Damage dealt +**3 → 18**%",
+"fr": "[2 premiers rounds] [Tous les alliés] Dégâts infligés +**3 → 18**%"
+},
+{
+"n": "Fortitude of Soldiers",
+"en": "[Allied Melee Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Terror",
+"en": "[First 1 Round(s)] [Enemy Commander] **10 → 60**% chance to inflict Stun each round",
+"fr": "[1er round] [Commandant ennemi] **10 → 60**% de chances d'étourdir chaque round"
+},
+{
+"n": "Melee Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Melee Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : mêlée] Dégâts infligés −**5 → 30**%"
+}
+]
+},
+"high-elven-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army defence (Elves)",
+"Défense de l'armée (Elfes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Unity",
+"en": "[Commander] Focus +**5 → 30**",
+"fr": "[Commandant] Concentration +**5 → 30**"
+},
+{
+"n": "Resistance",
+"en": "[All Allies] Burn, Poison and Focus Damage received −**5 → 30**%",
+"fr": "[Tous les alliés] Dégâts de brûlure, de poison et de Concentration reçus −**5 → 30**%"
+},
+{
+"n": "Resilience of Elves",
+"en": "[Army] Defence (Elves) +**4 → 24**",
+"fr": "[Armée] Défense (Elfes) +**4 → 24**"
+},
+{
+"n": "Fortitude of Elves",
+"en": "[Elves Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Elfes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Mindfulness",
+"en": "[Commander] Focus +**2 → 12** during combat (effect modified by Commander's Speed stat)",
+"fr": "[Commandant] Concentration +**2 → 12** pendant le combat (effet modifié par la Vitesse)"
+}
+]
+},
+"high-elven-bow": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army speed (Ranged)",
+"Vitesse de l'armée (distance)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Rend",
+"en": "[Allied Army] Physical Damage ignores **3 → 18**% of target's Defence",
+"fr": "[Armée alliée] Les dégâts physiques ignorent **3 → 18**% de la Défense de la cible"
+},
+{
+"n": "Mind Split",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Focus Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Might of Elves",
+"en": "[Elves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Might of Cavalry",
+"en": "[Allied Mounted Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités montées alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Reckoning",
+"en": "[Every 5 Round(s)] [Against Target with the Lowest Defence] Deals **100 → 600**% Physical Damage",
+"fr": "[Tous les 5 rounds] [Contre la cible à la Défense la plus basse] Inflige **100 → 600**% de dégâts physiques"
+}
+]
+},
+"high-elven-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army defence (Elves)",
+"Défense de l'armée (Elfes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Unwavering",
+"en": "[Allied Commander] **15 → 90**% chance to gain Stun Immunity each round",
+"fr": "[Commandant allié] **15 → 90**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Fortitude of Archers",
+"en": "[Allied Ranged Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités à distance alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Fortitude of Elves",
+"en": "[Elves Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Elfes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Resolve of Elves",
+"en": "[Each Round] [Elven Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Unités elfes] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+},
+{
+"n": "Cavalry Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Mounted Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : montées] Dégâts infligés −**5 → 30**%"
+}
+]
+},
+"hithlain": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Mend",
+"en": "[Every 2 Round(s)] [1 Allied Unit(s)] Recover **20 → 120**% HP",
+"fr": "[Tous les 2 rounds] [1 unité alliée] Récupère **20 → 120**% de PV"
+},
+{
+"n": "Bane of Orcs",
+"en": "[Against Enemy Orcs Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Orques] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Siege of Elves",
+"en": "[Army] Siege (Elves) +**2 → 12**",
+"fr": "[Armée] Siège (Elfes) +**2 → 12**"
+},
+{
+"n": "Manoeuver",
+"en": "[Army] March Speed +**2 → 12**%",
+"fr": "[Armée] Vitesse de marche +**2 → 12**%"
+}
+]
+},
+"hobbit-fiddle": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army speed",
+"Vitesse de l'armée"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Ents' March",
+"en": "[Army] Speed (Ents) +**4 → 24**",
+"fr": "[Armée] Vitesse (Ents) +**4 → 24**"
+},
+{
+"n": "Husbandry",
+"en": "Resources gathered +**2 → 12**%",
+"fr": "Ressources récoltées +**2 → 12**%"
+},
+{
+"n": "Haste of Soldiers",
+"en": "[Army] Speed (Melee) +**2 → 12**",
+"fr": "[Armée] Vitesse (mêlée) +**2 → 12**"
+},
+{
+"n": "Sure-footed",
+"en": "Resources gathered (Militia Hobbit Slinger) +**3 → 18**%",
+"fr": "Ressources récoltées (Milice, Frondeur hobbit) +**3 → 18**%"
+}
+]
+},
+"horsemaster-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Mounted units)",
+"Défense de l'armée (unités montées)"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+]
+],
+"effects": [
+{
+"n": "Fortitude of Cavalry",
+"en": "[Allied Mounted Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités montées alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Hunter's Strike",
+"en": "[First 2 Round(s)] [Allied Mounted Units] **5 → 30**% chance to avoid physical damage",
+"fr": "[2 premiers rounds] [Unités montées alliées] **5 → 30**% de chances d'éviter les dégâts physiques"
+},
+{
+"n": "Melee Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Melee Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : mêlée] Dégâts infligés −**5 → 30**%"
+},
+{
+"n": "Cavalry Armour",
+"en": "[Allied Mounted Units] Damage received −**8.3 → 50**% when inflicted with Stun or Madness",
+"fr": "[Unités montées alliées] Dégâts reçus −**8,3 → 50**% sous l'effet de l'étourdissement ou de la Folie"
+},
+{
+"n": "Fine Forge",
+"en": "[All Allies] Defence +**6 → 36**. Effect's initial value reduces by 1/6 each time damage is sustained",
+"fr": "[Tous les alliés] Défense +**6 → 36**. La valeur initiale baisse de 1/6 à chaque fois que des dégâts sont subis"
+}
+]
+},
+"hunters-guide": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Aegis",
+"en": "[First 4 Round(s)] [All Allies] **16.7 → 100**% chance to gain Immunity to Stuns and Madness each round",
+"fr": "[4 premiers rounds] [Tous les alliés] **16,7 → 100**% de chances d'être immunisé à l'étourdissement et à la Folie chaque round"
+},
+{
+"n": "Last Resort",
+"en": "[Round 6 Onwards] [Allied Commander] Damage dealt +**5 → 30**%",
+"fr": "[À partir du round 6] [Commandant allié] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Fortitude of Archers",
+"en": "[Allied Ranged Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités à distance alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Discord",
+"en": "[First 2 Round(s)] [Against All Enemies] **16.7 → 100**% chance of afflicting Madness each round",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] **16,7 → 100**% de chances de provoquer la Folie chaque round"
+},
+{
+"n": "Melee Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Melee Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : mêlée] Dégâts infligés −**5 → 30**%"
+}
+]
+},
+"hunters-hood": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Hysteria",
+"en": "[Every 2 Round(s)] [Against 1 Enemy Target(s)] **16.7 → 100**% chance to inflict Madness for 1 round(s)",
+"fr": "[Tous les 2 rounds] [Contre 1 cible ennemie] **16,7 → 100**% de chances de provoquer la Folie pendant 1 round"
+},
+{
+"n": "Poison",
+"en": "[Allied Commander] Poison Damage dealt +**2 → 12**%",
+"fr": "[Commandant allié] Dégâts de poison infligés +**2 → 12**%"
+},
+{
+"n": "Ranged Vigour",
+"en": "[Allied Ranged Units] Damage received −**1 → 6**%",
+"fr": "[Unités à distance alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Dragon Slaying",
+"en": "[Goat Rider] Damage against Large units +**5 → 30**%",
+"fr": "[Chevaucheur de bouc] Dégâts contre les grandes unités +**5 → 30**%"
+}
+]
+},
+"hunters-pelt": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army defence (Ranged)",
+"Défense de l'armée (distance)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Guard",
+"en": "[Every 2 Round(s)] [1 Allied Unit(s)] Defence +**5 → 30**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité alliée] Défense +**5 → 30**% pendant 1 round"
+},
+{
+"n": "Poison Protection",
+"en": "[All Allies] Poison Damage received −**10 → 60**%",
+"fr": "[Tous les alliés] Dégâts de poison reçus −**10 → 60**%"
+},
+{
+"n": "Ranged Vigour",
+"en": "[Allied Ranged Units] Damage received −**1 → 6**%",
+"fr": "[Unités à distance alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Thrill of the Hunt",
+"en": "[Cavalry Archers] Damage +**2 → 12**% while attacking",
+"fr": "[Archers à cheval] Dégâts +**2 → 12**% en attaque"
+}
+]
+},
+"iron-bascinet": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army defence (Dwarves)",
+"Défense de l'armée (Nains)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Fortitude of Soldiers",
+"en": "[Allied Melee Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Unwavering",
+"en": "[Allied Commander] **15 → 90**% chance to gain Stun Immunity each round",
+"fr": "[Commandant allié] **15 → 90**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Fortitude of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Nains] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Resolve of Dwarves",
+"en": "[Each Round] [Dwarven Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Unités naines] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+},
+{
+"n": "Arrow Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Ranged Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : distance] Dégâts infligés −**5 → 30**%"
+}
+]
+},
+"iron-hills-mattock": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Army attack (Dwarves)",
+"Attaque de l'armée (Nains)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Retaliate",
+"en": "[Allied Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **35 → 60**% damage. However, your Normal attack damage will be reduced by 70%",
+"fr": "[Unités de mêlée alliées] Touchées par une attaque normale ennemie à portée, elles ripostent pour **35 → 60**% de dégâts. En contrepartie, leurs attaques normales infligent 70% de dégâts en moins"
+},
+{
+"n": "Motivate",
+"en": "[After the Commander Attacks] [1 Allied Unit(s)] Damage +**2 → 12**% for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [1 unité alliée] Dégâts +**2 → 12**% pendant 1 round"
+},
+{
+"n": "Might of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Nains] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Fury",
+"en": "[First 4 Round(s)] [Allied Commander] Physical Damage dealt +**4 → 24**%",
+"fr": "[4 premiers rounds] [Commandant allié] Dégâts physiques infligés +**4 → 24**%"
+},
+{
+"n": "Dominate",
+"en": "[After Commander Attacks] [Against Enemy Commander] 50% chance of reducing next damage dealt by **10 → 60**%",
+"fr": "[Après l'attaque du commandant] [Contre le commandant ennemi] 50% de chances de réduire les prochains dégâts infligés de **10 → 60**%"
+}
+]
+},
+"khadkhafang": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Army HP (Elves)",
+"PV de l'armée (Elfes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army attack (Elves)",
+"Attaque de l'armée (Elfes)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Throng-cleaver",
+"en": "[Against All Enemies] Deals **11.6 → 70**% Damage once after dealing normal attack, inflicts Pursuit",
+"fr": "[Contre tous les ennemis] Deals **11,6 → 70**% Dégâts once après une attaque normale, avec Poursuite"
+}
+]
+},
+"khazad-dum-axe": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"21",
+"27.3",
+"33.6",
+"42",
+"52.5",
+"63"
+]
+]
+],
+"effects": [
+{
+"n": "Cleave",
+"en": "[Commander] Normal attacks have a 50% chance of dealing an additional **40 → 240**% Physical Damage",
+"fr": "[Commandant] Les attaques normales ont 50% de chances d'infliger **40 → 240**% de dégâts physiques supplémentaires"
+},
+{
+"n": "Motivate",
+"en": "[After the Commander Attacks] [1 Allied Unit(s)] Damage +**2 → 12**% for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [1 unité alliée] Dégâts +**2 → 12**% pendant 1 round"
+},
+{
+"n": "Might of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Nains] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Panic",
+"en": "[After the Commander Attacks] [Against Enemy Target] **8.3 → 50**% chance to inflict Madness for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **8,3 → 50**% de chances de provoquer la Folie pendant 1 round"
+},
+{
+"n": "Strip Armour",
+"en": "[After the Commander's Normal Attack] [Against Target] **8.3 → 50**% chance of inflicting Defence −50% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] **8,3 → 50**% de chances d'infliger un malus : Défense −50% pendant 1 round"
+}
+]
+},
+"kinzhal-grimy": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army speed (Uruk-hai)",
+"Vitesse de l'armée (Uruk-hai)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Silver Tongue",
+"en": "[First Round] **16.7 → 100**% chance of activating Lv.**1 → 6** Wormtongue",
+"fr": "[1er round] **16,7 → 100**% de chances de déclencher Wormtongue niv. **1 → 6**"
+}
+]
+},
+"klinok-iz-mogilnikov": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army speed (Hobbits, Ents)",
+"Vitesse de l'armée (Hobbits, Ents)"
+],
+[
+"7",
+"9.1",
+"11.2",
+"14",
+"17.5",
+"21"
+]
+]
+],
+"effects": [
+{
+"n": "Last March",
+"en": "[Allied Ents Units] Recover **10 → 60**% HP once when Hobbits units perform an action",
+"fr": "[Ents alliés] Récupèrent **10 → 60**% de PV une fois quand des unités hobbites agissent"
+}
+]
+},
+"klinok-yarosti": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"20",
+"26",
+"32",
+"40",
+"50",
+"60"
+]
+],
+[
+[
+"Army attack (Orcs, Uruk-hai)",
+"Attaque de l'armée (Orques, Uruk-hai)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Seeing Red",
+"en": "[Allied Army] Defense -**5 → 30** and ignores **10 → 60**% of target's Defense when your army is composed of only Uruk-hai Units",
+"fr": "[Armée alliée] Défense -**5 → 30** et ignore **10 → 60**% de la Défense de la cible si l'armée ne contient que : Uruk-hai"
+}
+]
+},
+"klyk-vostoka": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army speed (Evil Men)",
+"Vitesse de l'armée (Hommes mauvais)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Outburst",
+"en": "[First 4 Round(s)] [Allied Units] Damage received from Mounted Units -**4 → 24**%",
+"fr": "[4 premiers rounds] [Unités alliées] Dégâts reçus des unités montées -**4 → 24**%"
+}
+]
+},
+"kolchan-iz-imladrisa": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10",
+"12",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5",
+"6",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army attack (Elves)",
+"Attaque de l'armée (Elfes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"5",
+"6",
+"8",
+"10",
+"12",
+"15"
+]
+],
+[
+[
+"Army HP (Dwarves)",
+"PV de l'armée (Nains)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Homeland Guardians",
+"en": "[Allied Units] Different races gain the following effects in sequence:[Elves] Damage dealt +**3 → 18**%. [Men] Damage received -**2 → 12**%. [Dwarves] Gain Madness Immunity",
+"fr": "[Unités alliées] Effet selon la race : [Elfes] Dégâts infligés +**3 → 18**%. [Hommes] Dégâts reçus -**2 → 12**%. [Nains] Immunité à la Folie"
+}
+]
+},
+"kolchuga-likholesya": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army defence (Elves)",
+"Défense de l'armée (Elfes)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Sindar Nobility",
+"en": "[Elves Units] Damage received -**3 → 18**% when battling on Wood producing land",
+"fr": "[Elfes] Dégâts reçus -**3 → 18**% en combattant sur un terrain producteur de bois"
+}
+]
+},
+"koltso-barakhira": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army speed (Elves)",
+"Vitesse de l'armée (Elfes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Mortal Bond",
+"en": "[Arwen] Recovery effectiveness +**5 → 30**% and Focus Damage dealt +**5 → 30**% when the army includes both Elves and Men",
+"fr": "[Arwen] Efficacité des soins +**5 → 30**% et dégâts de Concentration infligés +**5 → 30**% si l'armée contient à la fois des Elfes et des Hommes"
+}
+]
+},
+"korona-angmara": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP (Orcs, Evil Men)",
+"PV de l'armée (Orques, Hommes mauvais)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Hidden Grasp",
+"en": "Witch-king gains the following effects in sequence:Focus reaches 200: [Each Round] [Allied Units] **5 → 30**% chance of causing maximum damageMight reaches 300: [Allied Units] First Damage dealt +**16.6 → 100**%Speed reaches 350: [Each Round] [Allied Units] **3 → 18**% chance of receiving Follow-up",
+"fr": "Le Roi-Sorcier obtient tour à tour : à 200 de Concentration, [Chaque round] [Unités alliées] **5 → 30**% de chances d'infliger les dégâts maximaux ; à 300 de Puissance, [Unités alliées] premiers dégâts infligés +**16,6 → 100**% ; à 350 de Vitesse, [Chaque round] [Unités alliées] **3 → 18**% de chances d'obtenir une attaque supplémentaire"
+}
+]
+},
+"kostyanoy-totem": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"17",
+"22.1",
+"27.2",
+"34",
+"42.5",
+"51"
+]
+],
+[
+[
+"Army siege (Uruk-hai)",
+"Siège de l'armée (Uruk-hai)"
+],
+[
+"3",
+"3.9",
+"4.8",
+"6",
+"7.5",
+"9"
+]
+]
+],
+"effects": [
+{
+"n": "Warg Leader",
+"en": "[Sharku] Might, Focus and Speed +**5 → 30** when your army includes Raiders",
+"fr": "[Sharku] Puissance, Concentration et Vitesse +**5 → 30** si l'armée contient : Pillards"
+}
+]
+},
+"krasnaya-strela": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Army speed (Men)",
+"Vitesse de l'armée (Hommes)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Dual Heritage",
+"en": "[Allied Units] Recovery received +**10 → 60**% when your army is comprised of only Men",
+"fr": "[Unités alliées] Soins reçus +**10 → 60**% si l'armée ne contient que : Hommes"
+}
+]
+},
+"krestik": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army attack",
+"Attaque de l'armée"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Smite",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals an additional **5.6 → 34**% Focus Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **5,6 → 34**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Flay",
+"en": "[First 4 Round(s)] [Allied Commander] Physical Damage ignores **5 → 30**% of target's Defence",
+"fr": "[4 premiers rounds] [Commandant allié] Les dégâts physiques ignorent **5 → 30**% de la Défense de la cible"
+},
+{
+"n": "Men Strength",
+"en": "[Men Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Hommes] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Last Will",
+"en": "[Rangers] Damage against Orcs +**5 → 30**%",
+"fr": "[Rôdeurs] Dégâts contre les Orques +**5 → 30**%"
+}
+]
+},
+"kubok-pravyashchego-premer-minstra": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Army HP (Men)",
+"PV de l'armée (Hommes)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Steward's Hubris",
+"en": "[Militia, Spearmen and Guards of the Tower] Damage received -**3 → 18**%",
+"fr": "[Milice, Lanciers et Gardes de la Tour] Dégâts reçus -**3 → 18**%"
+}
+]
+},
+"leader-shortsword": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Melee)",
+"Attaque de l'armée (mêlée)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Smite",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals an additional **5.6 → 34**% Focus Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **5,6 → 34**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Flay",
+"en": "[First 4 Round(s)] [Allied Commander] Physical Damage ignores **5 → 30**% of target's Defence",
+"fr": "[4 premiers rounds] [Commandant allié] Les dégâts physiques ignorent **5 → 30**% de la Défense de la cible"
+},
+{
+"n": "Melee Might",
+"en": "[Allied Melee Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Overconfidence",
+"en": "[Army] Attack (Pirate) +**1 → 6**, [Army] Defence (Pirate) +**1 → 6**, [Army] Speed (Pirate) +**1 → 6**, [Army] HP (Pirate) −**1 → 6**",
+"fr": "[Armée] Attaque (Pirate) +**1 → 6**, [Armée] Défense (Pirate) +**1 → 6**, [Armée] Vitesse (Pirate) +**1 → 6**, [Armée] PV (Pirate) −**1 → 6**"
+}
+]
+},
+"lhang": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army HP (Elves)",
+"PV de l'armée (Elfes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Cleave",
+"en": "[Commander] Normal attacks have a 50% chance of dealing an additional **40 → 240**% Physical Damage",
+"fr": "[Commandant] Les attaques normales ont 50% de chances d'infliger **40 → 240**% de dégâts physiques supplémentaires"
+},
+{
+"n": "Counterstrike",
+"en": "[First 2 Round(s)] [Allied Melee Units] Perform a counterattack that deals **8.3 → 50**% damage when sustaining normal attacks from enemies within range",
+"fr": "[2 premiers rounds] [Unités de mêlée alliées] Ripostent pour **8,3 → 50**% de dégâts aux attaques normales ennemies à portée"
+},
+{
+"n": "Might of Elves",
+"en": "[Elves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Retaliate",
+"en": "[Allied Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **35 → 60**% damage. However, your Normal attack damage will be reduced by 70%",
+"fr": "[Unités de mêlée alliées] Touchées par une attaque normale ennemie à portée, elles ripostent pour **35 → 60**% de dégâts. En contrepartie, leurs attaques normales infligent 70% de dégâts en moins"
+},
+{
+"n": "Reckoning",
+"en": "[Every 5 Round(s)] [Against Target with the Lowest Defence] Deals **100 → 600**% Physical Damage",
+"fr": "[Tous les 5 rounds] [Contre la cible à la Défense la plus basse] Inflige **100 → 600**% de dégâts physiques"
+}
+]
+},
+"lore-casket": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10",
+"12",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10",
+"12",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Lore of the Arcane - Warrior",
+"en": "[Warrior]: [Commander] [Each Effect] [Each Round] **10 → 60**% chance for the following effects to be triggered: [Commander] Physical Damage dealt +9%. [Commander] Physical Damage ignores 30% of target's Defence",
+"fr": "[Guerrier] [Commandant] [Chaque round] **10 → 60**% de chances de déclencher chacun de ces effets : dégâts physiques infligés +9% ; les dégâts physiques ignorent 30% de la Défense de la cible"
+},
+{
+"n": "Lore of the Arcane - Strategist",
+"en": "[Strategist]: [Commander] [Each Effect] [Each Round] **10 → 60**% chance for the following effects to be triggered: [Commander] Focus Damage dealt +9%. [Against 1 Random Target] Deals 80% Focus Damage once (effect modified by Focus stat)",
+"fr": "[Stratège] [Commandant] [Chaque round] **10 → 60**% de chances de déclencher chacun de ces effets : dégâts de Concentration infligés +9% ; 80% de dégâts de Concentration contre 1 cible au hasard (effet modifié par la Concentration)"
+},
+{
+"n": "Lore of the Arcane - Leader",
+"en": "[Leader] [Commander's Unit(s)] [Each Effect] [Each Round] **10 → 60**% chance for the following effects to be triggered: Physical Damage received −9%. Deals highest damage when attacking",
+"fr": "[Meneur] [Unités du commandant] [Chaque round] **10 → 60**% de chances de déclencher chacun de ces effets : dégâts physiques reçus −9% ; dégâts maximaux en attaquant"
+},
+{
+"n": "Lore of the Arcane - Support",
+"en": "[Support] [Commander's Unit(s)] [Each Effect] [Each Round] **10 → 60**% chance for the following effects to be triggered: Recovery received +9%. Recovers 24% HP once",
+"fr": "[Soutien] [Unités du commandant] [Chaque round] **10 → 60**% de chances de déclencher chacun de ces effets : soins reçus +9% ; récupère 24% de PV une fois"
+},
+{
+"n": "Lore of the Arcane - Balance",
+"en": "[Balance] [Commander] [Each Effect] [Each Round] **10 → 60**% chance for the following effects to be triggered: Remove a random debuff. Damage dealt +9% for 1 round",
+"fr": "[Polyvalent] [Commandant] [Chaque round] **10 → 60**% de chances de déclencher chacun de ces effets : retirer un affaiblissement au hasard ; dégâts infligés +9% pendant 1 round"
+}
+]
+},
+"lothlorien-belt": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army speed (Ranged)",
+"Vitesse de l'armée (distance)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Rear Reinforcement",
+"en": "[Allied Ranged Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités à distance alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Wound Treatment",
+"en": "[All Allied Units] Recovery received +**2 → 12**%",
+"fr": "[Toutes les unités alliées] Soins reçus +**2 → 12**%"
+},
+{
+"n": "Might of Elves",
+"en": "[Elves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Iron Guard",
+"en": "[Allied Melee Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités de mêlée alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Lindon's Inheritance",
+"en": "[Elves] 25% chance of damage received −**5 → 30**%",
+"fr": "[Elfes] 25% de chances de dégâts reçus −**5 → 30**%"
+}
+]
+},
+"lothlorien-harp": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army speed (Elves)",
+"Vitesse de l'armée (Elfes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Hunter's Mark",
+"en": "[First 3 Round(s)] [All Allies] **15 → 90**% chance to gain Pursuit status",
+"fr": "[3 premiers rounds] [Tous les alliés] **15 → 90**% de chances d'obtenir Poursuite"
+},
+{
+"n": "Sustain",
+"en": "[Every 2 Round(s)] [All Allies] Recover **6.3 → 38**% HP (effect modified by Focus stat)",
+"fr": "[Tous les 2 rounds] [Tous les alliés] Récupère **6,3 → 38**% de PV (effet modifié par la Concentration)"
+},
+{
+"n": "Elves Strength",
+"en": "[Elves Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Melee Might",
+"en": "[Allied Melee Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**1,5 → 9**%"
+}
+]
+},
+"luk-lazutchika": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"22",
+"28.6",
+"35.2",
+"44",
+"55",
+"66"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Dark Ambush",
+"en": "[Round 1] [Against 1 Enemy] Deals **250 → 1500**% Poison Damage. [Prioritizes Enemy Ranged Units][Against Enemy Ranged Units] Poison Damage received +**3 → 18**%. The effect lasts till the end of combat",
+"fr": "[1er round] [Contre 1 ennemi] Inflige **250 → 1500**% de dégâts de poison. [Vise en priorité les unités à distance ennemies] [Contre les unités ennemies : distance] Dégâts de poison reçus +**3 → 18**%. L'effet dure jusqu'à la fin du combat"
+}
+]
+},
+"luk-s-lezviyami": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+],
+[
+[
+"Army attack (Uruk-hai)",
+"Attaque de l'armée (Uruk-hai)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army HP (Uruk-hai)",
+"PV de l'armée (Uruk-hai)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Pin Down",
+"en": "[Lurtz] 35% chance of activating Lv.**1 → 6** Uruk-hai First-born after each normal attack",
+"fr": "[Lurtz] 35% de chances de déclencher Uruk-hai First-born niv. **1 → 6** après chaque attaque normale"
+}
+]
+},
+"maska-nablyudatelya": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army defence (Beasts)",
+"Défense de l'armée (Bêtes)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Master Tamer",
+"en": "[Against Enemy Target] **10 → 60**% chance of succumbing to Madness for 1 round(s) after receiving normal attacks from Beasts",
+"fr": "[Contre la cible ennemie] **10 → 60**% de chances de faire sombrer la cible dans la Folie pendant 1 round après avoir subi les attaques normales de Bêtes"
+}
+]
+},
+"maska-vostoka": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"7",
+"9",
+"11",
+"14",
+"17",
+"21"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"9",
+"11",
+"14",
+"18",
+"22",
+"27"
+]
+],
+[
+[
+"Army HP (Evil Men)",
+"PV de l'armée (Hommes mauvais)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Enfeoffment",
+"en": "[Army] Attack (Evil Men) +**1 → 6**. [Army] HP (Evil Men) +**1 → 6**",
+"fr": "[Armée] Attaque (Hommes mauvais) +**1 → 6**. [Armée] PV (Hommes mauvais) +**1 → 6**"
+}
+]
+},
+"massive-cuirass": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10",
+"12",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence",
+"Défense de l'armée"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army defence (Large units)",
+"Défense de l'armée (grandes unités)"
+],
+[
+"5",
+"6",
+"8",
+"10",
+"12",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Resilience of Giants",
+"en": "[Army] Defence (Large Unit) +**4 → 24**",
+"fr": "[Armée] Défense (grandes unités) +**4 → 24**"
+},
+{
+"n": "Might Extraction",
+"en": "[First 4 Round(s)] [Against Enemy Commander] Might −**3 → 18** [Allied Commander] Might +**3 → 18**",
+"fr": "[4 premiers rounds] [Contre le commandant ennemi] Puissance −**3 → 18** [Commandant allié] Puissance +**3 → 18**"
+},
+{
+"n": "Concentration",
+"en": "[Each Round] [Commander] Might +**2 → 12** (up to 5 stacks)",
+"fr": "[Chaque round] [Commandant] Puissance +**2 → 12** (jusqu'à 5 cumuls)"
+},
+{
+"n": "Significant Protection",
+"en": "[Allied Unit(s) with the Lowest Defence] Defence +**5 → 30**",
+"fr": "[Unité alliée à la Défense la plus basse] Défense +**5 → 30**"
+},
+{
+"n": "Plated Armour",
+"en": "[Allied Unit with Highest Defence] Defence +**8 → 48**. Effect's initial value reduces by 1/8 each time damage is sustained",
+"fr": "[Unité alliée à la Défense la plus élevée] Défense +**8 → 48**. La valeur initiale baisse de 1/8 à chaque fois que des dégâts sont subis"
+}
+]
+},
+"mearas-reins": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army attack (Mounted units)",
+"Attaque de l'armée (unités montées)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army HP (Mounted units)",
+"PV de l'armée (unités montées)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Might of Cavalry",
+"en": "[Allied Mounted Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités montées alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Riders' Rush",
+"en": "[Army] Speed (Mounted Unit) +**3 → 18**",
+"fr": "[Armée] Vitesse (unités montées) +**3 → 18**"
+},
+{
+"n": "Mounted Unit Supply",
+"en": "[Allied Mounted Units] [Each Round] Recover **6 → 36**% HP",
+"fr": "[Unités montées alliées] [Chaque round] Récupère **6 → 36**% de PV"
+},
+{
+"n": "Fine Horse",
+"en": "[Allied Mounted Units] Healing effects received +**3 → 18**%",
+"fr": "[Unités montées alliées] Soins reçus +**3 → 18**%"
+},
+{
+"n": "Fearless Cavalry",
+"en": "[First 3 Round(s)] [Allied Mounted Units] [Each Round] **16.7 → 100**% chance to gain Stun Immunity and **16.7 → 100**% chance to gain Madness Immunity",
+"fr": "[3 premiers rounds] [Unités montées alliées] [Chaque round] **16,7 → 100**% de chances d'obtenir l'immunité à l'étourdissement et **16,7 → 100**% de chances d'obtenir l'immunité à la Folie"
+}
+]
+},
+"mech-minas-moger": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Orcs, Uruk-hai)",
+"Attaque de l'armée (Orques, Uruk-hai)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "War Veteran",
+"en": "[Orcs] Defense +**4.3 → 26** (Effect modified by Commander's Focus stat)",
+"fr": "[Orques] Défense +**4,3 → 26** (effet modifié par la Concentration)"
+}
+]
+},
+"mercenary-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"11",
+"14.3",
+"17.6",
+"22",
+"27.5",
+"33"
+]
+],
+[
+[
+"Army defence (Melee)",
+"Défense de l'armée (mêlée)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army speed (Melee)",
+"Vitesse de l'armée (mêlée)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Forestall",
+"en": "[While attacking] [Allied Army] Damage received −**1.5 → 9**%",
+"fr": "[En attaque] [Armée alliée] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Improved Shroud",
+"en": "[First 1 Round(s)] [3 Allied Unit(s)] **5 → 30**% chance of avoiding damage",
+"fr": "[1er round] [3 unités alliées] **5 → 30**% de chances d'éviter les dégâts"
+},
+{
+"n": "Resilience of Soldiers",
+"en": "[Army] Defence (Melee) +**4 → 24**",
+"fr": "[Armée] Défense (mêlée) +**4 → 24**"
+},
+{
+"n": "Fortitude of Soldiers",
+"en": "[Allied Melee Units] Damage received −**1.5 → 9**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Strength from Dexterity",
+"en": "[Commander] Might +**2 → 12** during combat (effect modified by Commander's Speed stat)",
+"fr": "[Commandant] Puissance +**2 → 12** pendant le combat (effet modifié par la Vitesse)"
+}
+]
+},
+"mirkwood-bow": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Pierce",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals **13.3 → 80**% Physical Damage",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **13,3 → 80**% de dégâts physiques"
+},
+{
+"n": "Ranged Might",
+"en": "[Allied Ranged Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités à distance alliées] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Elves Strength",
+"en": "[Elves Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Sharpshooter",
+"en": "[Marksman Units] 50% chance gaining Damage +**5 → 30**% each round",
+"fr": "[Tireurs d'élite] 50% de chances d'obtenir dégâts +**5 → 30**% chaque round"
+}
+]
+},
+"mirkwood-thorns": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5",
+"6",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Beasts)",
+"Attaque de l'armée (Bêtes)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Poison Coating",
+"en": "[First 5 Round(s)] [Allied Commander] Poison Damage dealt +**5 → 30**%",
+"fr": "[5 premiers rounds] [Commandant allié] Dégâts de poison infligés +**5 → 30**%"
+},
+{
+"n": "Blight",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de poison supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Beasts' Power",
+"en": "[Beasts Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Bêtes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Toxin",
+"en": "[Each 5 Round(s)] [Against Target with the Highest Defence] Deals **80 → 480**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Tous les 5 rounds] [Contre la cible à la Défense la plus élevée] Inflige **80 → 480**% de dégâts de poison (effet modifié par la Concentration)"
+},
+{
+"n": "Animal Husbandry",
+"en": "[Each 2 Round(s)] [1 Beasts Allied Unit(s)] Damage dealt +**7.5 → 45**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité alliée : Bêtes] Dégâts infligés +**7,5 → 45**% pendant 1 round"
+}
+]
+},
+"mithril-coat": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence",
+"Défense de l'armée"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+]
+],
+"effects": [
+{
+"n": "Barrier",
+"en": "[First 2 Round(s)] [All Allies] Defence +**5 → 30**%",
+"fr": "[2 premiers rounds] [Tous les alliés] Défense +**5 → 30**%"
+},
+{
+"n": "Improved Shroud",
+"en": "[First 1 Round(s)] [3 Allied Unit(s)] **5 → 30**% chance of avoiding damage",
+"fr": "[1er round] [3 unités alliées] **5 → 30**% de chances d'éviter les dégâts"
+},
+{
+"n": "Resilience of Dwarves",
+"en": "[Army] Defence (Dwarves) +**4 → 24**",
+"fr": "[Armée] Défense (Nains) +**4 → 24**"
+},
+{
+"n": "Serenity",
+"en": "[While defending] [Allied Units] Damage Received −**1.5 → 9**%",
+"fr": "[En défense] [Unités alliées] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Tactical Manoeuvres",
+"en": "[First 3 Round(s)] [Allied Units] Damage received −**3 → 18**%",
+"fr": "[3 premiers rounds] [Unités alliées] Dégâts reçus −**3 → 18**%"
+}
+]
+},
+"morgul-dagger": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army attack (Orcs, Uruk-hai, Trolls)",
+"Attaque de l'armée (Orques, Uruk-hai, Trolls)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Blight",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de poison supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Frenzy",
+"en": "[Every Round] [Allied Commander] Has a **15 → 90**% chance of performing normal attacks twice, but each attack deals −**8.3 → 50**% damage",
+"fr": "[Chaque round] [Commandant allié] **15 → 90**% de chances d'effectuer deux attaques normales, mais chacune inflige −**8,3 → 50**% de dégâts"
+},
+{
+"n": "Might of Uruk-hai",
+"en": "[Uruk-hai Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Uruk-hai] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Poison Coating",
+"en": "[First 5 Round(s)] [Allied Commander] Poison Damage dealt +**5 → 30**%",
+"fr": "[5 premiers rounds] [Commandant allié] Dégâts de poison infligés +**5 → 30**%"
+},
+{
+"n": "Specialist",
+"en": "[Commander] Skill Damage +**2.5 → 15**%, normal attack damage −**5 → 30**%",
+"fr": "[Commandant] Dégâts de compétence +**2,5 → 15**%, dégâts des attaques normales −**5 → 30**%"
+}
+]
+},
+"moria-drums": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Melee)",
+"Attaque de l'armée (mêlée)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Haste of Soldiers",
+"en": "[Army] Speed (Melee) +**2 → 12**",
+"fr": "[Armée] Vitesse (mêlée) +**2 → 12**"
+},
+{
+"n": "Bane of Dwarves",
+"en": "[Against Enemy Dwarves Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Nains] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Siege of Dwarves",
+"en": "[Army] Siege (Dwarves) +**2 → 12**",
+"fr": "[Armée] Siège (Nains) +**2 → 12**"
+},
+{
+"n": "Shadow Minion",
+"en": "[Stalkers] **2 → 12**% chance of avoiding damage",
+"fr": "[Traqueurs] **2 → 12**% de chances d'éviter les dégâts"
+}
+]
+},
+"moria-hammer": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"17",
+"22.1",
+"27.2",
+"34",
+"42.5",
+"51"
+]
+],
+[
+[
+"Army defence (Dwarves)",
+"Défense de l'armée (Nains)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Trauma",
+"en": "[After the Commander Attacks] [Against Enemy Target] **5 → 30**% chance to inflict Stun for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **5 → 30**% de chances d'étourdir pendant 1 round"
+},
+{
+"n": "Panic",
+"en": "[After the Commander Attacks] [Against Enemy Target] **8.3 → 50**% chance to inflict Madness for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **8,3 → 50**% de chances de provoquer la Folie pendant 1 round"
+},
+{
+"n": "Might of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Nains] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Lethal Weapon",
+"en": "[Allied Commander] 25% chance of dealing +**10 → 60**% Physical Damage",
+"fr": "[Commandant allié] 25% de chances d'infliger +**10 → 60**% de dégâts physiques"
+},
+{
+"n": "Dominate",
+"en": "[After Commander Attacks] [Against Enemy Commander] 50% chance of reducing next damage dealt by **10 → 60**%",
+"fr": "[Après l'attaque du commandant] [Contre le commandant ennemi] 50% de chances de réduire les prochains dégâts infligés de **10 → 60**%"
+}
+]
+},
+"mountain-guardian": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army defence (Dwarves)",
+"Défense de l'armée (Nains)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Might of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Nains] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Iron Guard",
+"en": "[Allied Melee Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités de mêlée alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Wound Treatment",
+"en": "[All Allied Units] Recovery received +**2 → 12**%",
+"fr": "[Toutes les unités alliées] Soins reçus +**2 → 12**%"
+},
+{
+"n": "Alarm",
+"en": "[Each Round] [Commander] **10 → 60**% chance to remove a random debuff while defending",
+"fr": "[Chaque round] [Commandant] **10 → 60**% de chances de retirer un affaiblissement en défense"
+},
+{
+"n": "Hold the Line",
+"en": "[All Allied Units] Recovery received +**3 → 18**% while defending",
+"fr": "[Toutes les unités alliées] Soins reçus +**3 → 18**% en défense"
+}
+]
+},
+"nakidka-sledopyta": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Ithilien Ambush",
+"en": "[First 2 Round(s)] [Faramir and Allied Ranged Units] Gain Initiative, damage dealt +**10 → 60**%",
+"fr": "[2 premiers rounds] [Faramir et unités à distance alliées] Obtient l'Initiative, dégâts infligés +**10 → 60**%"
+}
+]
+},
+"narsil": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack (Men, Elves)",
+"Attaque de l'armée (Hommes, Elfes)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+],
+[
+[
+"Army HP (Ranger, Dúnedain, Ranger of the North)",
+"PV de l'armée (Rôdeur, Dúnedain, Rôdeur du Nord)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Sun and Moon's Splendour",
+"en": "**15 → 90**% chance for the target to succumb to Madness after each normal attack when your army is comprised of only Men. Lasts for 1 round.**15 → 90**% chance to remove a buff from the target when your army is comprised of Men and Elves",
+"fr": "**15 → 90**% de chances de plonger la cible dans la Folie pendant 1 round après chaque attaque normale si l'armée ne contient que des Hommes. **15 → 90**% de chances de retirer un bonus à la cible si l'armée est composée d'Hommes et d'Elfes"
+}
+]
+},
+"necromancer-helm": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army HP (Undead)",
+"PV de l'armée (Morts-vivants)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Intimidation",
+"en": "[First 3 Round(s)] [Enemy Commander] **8.3 → 50**% chance to inflict Silence each round",
+"fr": "[3 premiers rounds] [Commandant ennemi] **8,3 → 50**% de chances de réduire au Silence chaque round"
+},
+{
+"n": "Curse",
+"en": "[First 2 Round(s)] [Against All Enemies] Damage dealt −**6 → 36**%",
+"fr": "[2 premiers rounds] [Contre tous les ennemis] Dégâts infligés −**6 → 36**%"
+},
+{
+"n": "Formation Break",
+"en": "[First 4 Round(s)] [This Commander] Damage against melee units +**4 → 24**%",
+"fr": "[4 premiers rounds] [Ce commandant] Dégâts contre les unités de mêlée +**4 → 24**%"
+},
+{
+"n": "Void Spirit",
+"en": "[Round 1] [Undead] **58.3 → 100**% chance to avoid damage",
+"fr": "[1er round] [Morts-vivants] **58,3 → 100**% de chances d'éviter les dégâts"
+},
+{
+"n": "Constant Terror",
+"en": "[First 3 Round(s)] [Against All Enemies] **8.3 → 50**% chance to inflict Madness each round when army includes only Undead",
+"fr": "[3 premiers rounds] [Contre tous les ennemis] **8,3 → 50**% de chances de provoquer la Folie chaque round si l'armée ne contient que : Morts-vivants"
+}
+]
+},
+"noktyurn": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Sudden Strike",
+"en": "The target of each normal attack suffers one of the following effects:Defence -**5 → 30** for 1 round(s)Attack -**1 → 6** for 1 round(s)Receives **20 → 120**% Physical Damage once",
+"fr": "La cible de chaque attaque normale subit un de ces effets : Défense -**5 → 30** pendant 1 round ; Attaque -**1 → 6** pendant 1 round ; **20 → 120**% de dégâts physiques une fois"
+}
+]
+},
+"noldor-sword": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army attack (Men, Elves)",
+"Attaque de l'armée (Hommes, Elfes)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Mind Split",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Focus Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Might of Soldiers",
+"en": "[Allied Melee Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Accelerate",
+"en": "[First 3 Round(s)] [Allied Commander] Has a **15 → 90**% chance of performing an additional attack each round",
+"fr": "[3 premiers rounds] [Commandant allié] **15 → 90**% de chances d'effectuer une attaque supplémentaire chaque round"
+},
+{
+"n": "Amplification",
+"en": "[First 5 Round(s)] [Allied Commander] Focus Damage dealt +**5 → 30**%",
+"fr": "[5 premiers rounds] [Commandant allié] Dégâts de Concentration infligés +**5 → 30**%"
+},
+{
+"n": "Battered",
+"en": "[After Commander Attacks] [Against Target] 50% chance of next damage dealt −**10 → 60**%",
+"fr": "[Après l'attaque du commandant] [Contre la cible] 50% de chances que les prochains dégâts infligés soient de −**10 → 60**%"
+}
+]
+},
+"numenor-plate": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army HP (Undead, Evil Men)",
+"PV de l'armée (Morts-vivants, Hommes mauvais)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Resilience of Evil Men",
+"en": "[Army] Defence (Evil Men) +**4 → 24**",
+"fr": "[Armée] Défense (Hommes mauvais) +**4 → 24**"
+},
+{
+"n": "Undying Toughness",
+"en": "[Undead Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Morts-vivants] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Eastern Resolve",
+"en": "[First 5 Round(s)] [Allied Evil Men Units] Burn, Poison, Focus damage received −**10 → 60**%",
+"fr": "[5 premiers rounds] [Alliés : Hommes mauvais] Dégâts de brûlure, de poison et de Concentration reçus −**10 → 60**%"
+},
+{
+"n": "Spirits Awaken",
+"en": "[Allied Undead Units] Focus damage received −**8.3 → 50**%, Burn, Poison damage received +**8.3 → 50**%",
+"fr": "[Alliés : Morts-vivants] Dégâts de Concentration reçus −**8,3 → 50**%, dégâts de brûlure et de poison reçus +**8,3 → 50**%"
+},
+{
+"n": "Resilience of Giants",
+"en": "[Army] Defence (Large Unit) +**4 → 24**",
+"fr": "[Armée] Défense (grandes unités) +**4 → 24**"
+}
+]
+},
+"obsidian-dagger": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack (Undead)",
+"Attaque de l'armée (Morts-vivants)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Amplification",
+"en": "[First 5 Round(s)] [Allied Commander] Focus Damage dealt +**5 → 30**%",
+"fr": "[5 premiers rounds] [Commandant allié] Dégâts de Concentration infligés +**5 → 30**%"
+},
+{
+"n": "Power of Immortality",
+"en": "[Undead Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Morts-vivants] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Sharp Point",
+"en": "[Allied Commander] Physical Damage ignores **5 → 30**% of target's Defence",
+"fr": "[Commandant allié] Les dégâts physiques ignorent **5 → 30**% de la Défense de la cible"
+},
+{
+"n": "Evil's Threat",
+"en": "[Commander] [Against Men, Elves and Dwarves] Damage dealt +**2 → 12**%",
+"fr": "[Commandant] [Contre les Hommes, Elfes et Nains] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Resurrection",
+"en": "[1 Allied Target] [Each Round] Recovers **10 → 60**% HP once when your army is comprised of only Undead Units. Unaffected by HP recovery debuffs",
+"fr": "[1 cible alliée] [Chaque round] Récupère **10 → 60**% de PV une fois si l'armée ne contient que : Morts-vivants. Insensible aux effets qui réduisent les soins"
+}
+]
+},
+"oplot-dol-amrota": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+]
+],
+"effects": [
+{
+"n": "Unyielding",
+"en": "[Each Round] [Allied Men Units] **16.7 → 100**% chance of removing a random debuff when defending",
+"fr": "[Chaque round] [Hommes alliés] **16,7 → 100**% de chances de retirer un affaiblissement au hasard en défense"
+}
+]
+},
+"orkrist": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack (Dwarves)",
+"Attaque de l'armée (Nains)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Slayer of Orcs",
+"en": "[Thorin] Damage dealt +**15 → 90**% against Orcs and Uruk-hai Units. [Allied Army] Damage received -**1 → 6**% when enemy army includes Orcs",
+"fr": "[Thorin] Dégâts infligés +**15 → 90**% contre les Orques et les Uruk-hai. [Armée alliée] Dégâts reçus -**1 → 6**% si l'armée ennemie contient des Orques"
+}
+]
+},
+"orthanc-machinations": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army siege (Uruk-hai)",
+"Siège de l'armée (Uruk-hai)"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+]
+],
+"effects": [
+{
+"n": "Tactical Mark",
+"en": "[First 3 Round(s)] [All Allies] Gain Pursuit and **5 → 30**% chance of causing maximum damage each round",
+"fr": "[3 premiers rounds] [Tous les alliés] Obtiennent Poursuite et **5 → 30**% de chances d'infliger les dégâts maximaux chaque round"
+},
+{
+"n": "Opportune Strike",
+"en": "[Each Round] [Allied Units] **16.7 → 100**% chance of causing maximum damage",
+"fr": "[Chaque round] [Unités alliées] **16,7 → 100**% de chances d'infliger les dégâts maximaux"
+},
+{
+"n": "Might of Uruk-hai",
+"en": "[Uruk-hai Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Uruk-hai] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Men",
+"en": "[Against Enemy Men Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Hommes] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Isen Elixir",
+"en": "[Each Round] [Uruk-hai] Recover **5 → 30**% HP",
+"fr": "[Chaque round] [Uruk-hai] Récupère **5 → 30**% de PV"
+}
+]
+},
+"orthanc-palantir": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack",
+"Attaque de l'armée"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Irreparable Injury",
+"en": "[Against All Enemies] Recovery received −**5 → 30**%",
+"fr": "[Contre tous les ennemis] Soins reçus −**5 → 30**%"
+},
+{
+"n": "Tactical Mark",
+"en": "[First 3 Round(s)] [All Allies] Gain Pursuit and **5 → 30**% chance of causing maximum damage each round",
+"fr": "[3 premiers rounds] [Tous les alliés] Obtiennent Poursuite et **5 → 30**% de chances d'infliger les dégâts maximaux chaque round"
+},
+{
+"n": "Might of Soldiers",
+"en": "[Allied Melee Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Elves",
+"en": "[Against Enemy Elves Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Elfes] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Isen Elixir",
+"en": "[Each Round] [Uruk-hai] Recover **5 → 30**% HP",
+"fr": "[Chaque round] [Uruk-hai] Récupère **5 → 30**% de PV"
+}
+]
+},
+"parnye-topory": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack (Dwarves)",
+"Attaque de l'armée (Nains)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Battle Dance",
+"en": "[Dwalin] Normal Attacks have a 20% chance of Damage dealt +**16.6 → 100**%",
+"fr": "[Dwalin] Les attaques normales ont 20% de chances d'infliger +**16,6 → 100**% de dégâts"
+}
+]
+},
+"piratskaya-flyazhka": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"7",
+"9.1",
+"11.2",
+"14",
+"17.5",
+"21"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Evil Men)",
+"Défense de l'armée (Hommes mauvais)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Combustion",
+"en": "[Against Enemy Army] Burn Damage received +**10 → 60**% when your army includes Corsairs",
+"fr": "[Contre l'armée ennemie] Dégâts de brûlure reçus +**10 → 60**% si l'armée contient : Corsaires"
+}
+]
+},
+"plashch-prizraka": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Army speed (Orcs, Uruk-hai)",
+"Vitesse de l'armée (Orques, Uruk-hai)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Unspeakable Horror",
+"en": "[Each Round] [Against 3 Enemy Unit(s)] **5 → 30**% chance of succumbing to Madness",
+"fr": "[Chaque round] [Contre 3 unités ennemies] **5 → 30**% de chances de faire sombrer la cible dans la Folie"
+}
+]
+},
+"plate-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army defence (Melee)",
+"Défense de l'armée (mêlée)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Gallant",
+"en": "[Commander] Might +**3 → 18**",
+"fr": "[Commandant] Puissance +**3 → 18**"
+},
+{
+"n": "Guard",
+"en": "[Every 2 Round(s)] [1 Allied Unit(s)] Defence +**5 → 30**% for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité alliée] Défense +**5 → 30**% pendant 1 round"
+},
+{
+"n": "Melee Vigour",
+"en": "[Allied Melee Units] Damage received −**1 → 6**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Upright",
+"en": "[Spearmen] First damage received −**10 → 60**%",
+"fr": "[Lanciers] Premiers dégâts reçus −**10 → 60**%"
+}
+]
+},
+"podzornaya-truba": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army attack",
+"Attaque de l'armée"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Crow's Nest",
+"en": "[Each Round] [All Allies]: Recovers **10 → 60**% HP once for 5 round(s).[When battling on Crossings] The effect lasts till the end of the combat",
+"fr": "[Chaque round] [Tous les alliés] Récupèrent **10 → 60**% de PV une fois pendant 5 rounds. [En combattant sur un passage] L'effet dure jusqu'à la fin du combat"
+}
+]
+},
+"posokh-morgula": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"22",
+"28.6",
+"35.2",
+"44",
+"55",
+"66"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+]
+],
+"effects": [
+{
+"n": "Curse Weaver",
+"en": "[Commander] 40% chance for Focus Damage dealt +**2 → 12**% when dealing Focus Damage. Can stack 5 time(s)",
+"fr": "[Commandant] En infligeant des dégâts de Concentration, 40% de chances d'obtenir dégâts de Concentration infligés +**2 → 12**% (cumulable 5 fois)"
+}
+]
+},
+"posokh-sindara": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army defence",
+"Défense de l'armée"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Wise Guidance",
+"en": "[Each 2 Round] [1 Allied Unit with highest Defense] Recovers **5 → 30**% HP once and Defense +**5 → 30** for 1 round(s)",
+"fr": "[Tous les 2 rounds] [1 unité alliée à la Défense la plus élevée] Récupère **5 → 30**% de PV une fois et Défense +**5 → 30** pendant 1 round"
+}
+]
+},
+"posokh-vorona": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army speed (Uruk-hai)",
+"Vitesse de l'armée (Uruk-hai)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Mysterious Ritual",
+"en": "Glasha's Poison Damage dealt +**1 → 6**% after an allied unit deals Poison DamageStacks up to 10 time(s) and lasts till the end of combat",
+"fr": "Dégâts de poison infligés par Glasha +**1 → 6**% après qu'une unité alliée a infligé des dégâts de poison (jusqu'à 10 cumuls, jusqu'à la fin du combat)"
+}
+]
+},
+"potroshitel": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Orcs)",
+"Attaque de l'armée (Orques)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Exploit",
+"en": "[Reaper] Damage dealt +**2 → 12**%. [Random Melee Unit] Takes normal attack damage on Reaper's behalf (no effect if no allied units remain)",
+"fr": "[Faucheur] Dégâts infligés +**2 → 12**%. [Unité de mêlée au hasard] Subit les dégâts des attaques normales à la place du Faucheur (sans effet s'il ne reste aucune autre unité alliée)"
+}
+]
+},
+"pride-of-erebor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP (Dwarves)",
+"PV de l'armée (Nains)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Second Wind",
+"en": "[Round 4] [All Allies] Removes all debuffs and recover **11.6 → 70**% HP (effect modified by Focus stat)",
+"fr": "[Round 4] [Tous les alliés] Retire tous les affaiblissements et récupère **11,6 → 70**% de PV (effet modifié par la Concentration)"
+},
+{
+"n": "Iron Guard",
+"en": "[Allied Melee Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités de mêlée alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Might of Dwarves",
+"en": "[Dwarves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Nains] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Evil Men",
+"en": "[Against Enemy Evil Men Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Hommes mauvais] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Ered Luin Formation",
+"en": "[Dwarven units] Damage dealt +**2 → 12**% (affected by Might)",
+"fr": "[Unités naines] Dégâts infligés +**2 → 12**% (selon la Puissance)"
+}
+]
+},
+"prizrachnaya-kozha": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"17",
+"22.1",
+"27.2",
+"34",
+"42.5",
+"51"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+],
+[
+[
+"Army attack (Orcs)",
+"Attaque de l'armée (Orques)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army attack (Trolls)",
+"Attaque de l'armée (Trolls)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Troll Wall",
+"en": "[When Each Round Begins] [When Allied Trolls are present] [All Allied Units Except Trolls] Next Damage received -**6 → 36**%",
+"fr": "[Chaque round] [Si des Trolls alliés sont présents] [Toutes les unités alliées sauf les Trolls] Prochains dégâts reçus -**6 → 36**%"
+}
+]
+},
+"pustynnye-perchatki": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army attack (Orcs, Beasts)",
+"Attaque de l'armée (Orques, Bêtes)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+],
+[
+[
+"Army HP (Evil Men)",
+"PV de l'armée (Hommes mauvais)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Comprehensive Tactics",
+"en": "[Allied Orcs] Physical Damage dealt +**4 → 24**%. [Allied Evil Men] Physical Damage received -**4 → 24**%. [All Allies] [When Allied Beasts are present] Poison Damage dealt +**10 → 60**%",
+"fr": "[Alliés : Orques] Dégâts physiques infligés +**4 → 24**%. [Alliés : Hommes mauvais] Dégâts physiques reçus -**4 → 24**%. [Tous les alliés] [Si des Bêtes alliées sont présentes] Dégâts de poison infligés +**10 → 60**%"
+}
+]
+},
+"ranger-mantle": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Improved Shroud",
+"en": "[First 1 Round(s)] [3 Allied Unit(s)] **5 → 30**% chance of avoiding damage",
+"fr": "[1er round] [3 unités alliées] **5 → 30**% de chances d'éviter les dégâts"
+},
+{
+"n": "Resistance",
+"en": "[All Allies] Burn, Poison and Focus Damage received −**5 → 30**%",
+"fr": "[Tous les alliés] Dégâts de brûlure, de poison et de Concentration reçus −**5 → 30**%"
+},
+{
+"n": "Resilience of Archers",
+"en": "[Army] Defence (Ranged) +**4 → 24**",
+"fr": "[Armée] Défense (distance) +**4 → 24**"
+},
+{
+"n": "Contemplate",
+"en": "[Each Round] [Commander] Focus +**2 → 12** (up to 5 stacks)",
+"fr": "[Chaque round] [Commandant] Concentration +**2 → 12** (jusqu'à 5 cumuls)"
+},
+{
+"n": "Strength from Dexterity",
+"en": "[Commander] Might +**2 → 12** during combat (effect modified by Commander's Speed stat)",
+"fr": "[Commandant] Puissance +**2 → 12** pendant le combat (effet modifié par la Vitesse)"
+}
+]
+},
+"reckoning": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Orcs, Uruk-hai, Evil Men)",
+"Attaque de l'armée (Orques, Uruk-hai, Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Accelerate",
+"en": "[First 3 Round(s)] [Allied Commander] Has a **15 → 90**% chance of performing an additional attack each round",
+"fr": "[3 premiers rounds] [Commandant allié] **15 → 90**% de chances d'effectuer une attaque supplémentaire chaque round"
+},
+{
+"n": "Retaliate",
+"en": "[Allied Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **35 → 60**% damage. However, your Normal attack damage will be reduced by 70%",
+"fr": "[Unités de mêlée alliées] Touchées par une attaque normale ennemie à portée, elles ripostent pour **35 → 60**% de dégâts. En contrepartie, leurs attaques normales infligent 70% de dégâts en moins"
+},
+{
+"n": "Might of Soldiers",
+"en": "[Allied Melee Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités de mêlée alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Fury",
+"en": "[First 4 Round(s)] [Allied Commander] Physical Damage dealt +**4 → 24**%",
+"fr": "[4 premiers rounds] [Commandant allié] Dégâts physiques infligés +**4 → 24**%"
+},
+{
+"n": "Reckoning",
+"en": "[Every 5 Round(s)] [Against Target with the Lowest Defence] Deals **100 → 600**% Physical Damage",
+"fr": "[Tous les 5 rounds] [Contre la cible à la Défense la plus basse] Inflige **100 → 600**% de dégâts physiques"
+}
+]
+},
+"rider-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Mounted units)",
+"Défense de l'armée (unités montées)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Resolve",
+"en": "[First 3 Round(s)] [All Allies] **16.7 → 100**% chance to gain Madness Immunity",
+"fr": "[3 premiers rounds] [Tous les alliés] **16,7 → 100**% de chances d'obtenir l'immunité à la Folie"
+},
+{
+"n": "Warding",
+"en": "[First 2 Round(s)] [All Allies] **16.7 → 100**% chance to gain Stun Immunity each round",
+"fr": "[2 premiers rounds] [Tous les alliés] **16,7 → 100**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Mounted Vigour",
+"en": "[Allied Mounted Units] Damage received −**1 → 6**%",
+"fr": "[Unités montées alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Grinding Assault",
+"en": "[Light Cavalry] Damage dealt on second attack +**10 → 60**%",
+"fr": "[Cavalerie légère] Dégâts infligés à la deuxième attaque +**10 → 60**%"
+}
+]
+},
+"rivendell-silver-harp": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army defence (Elves)",
+"Défense de l'armée (Elfes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Wound Treatment",
+"en": "[All Allied Units] Recovery received +**2 → 12**%",
+"fr": "[Toutes les unités alliées] Soins reçus +**2 → 12**%"
+},
+{
+"n": "Iron Guard",
+"en": "[Allied Melee Units] Recover **6 → 36**% HP each round",
+"fr": "[Unités de mêlée alliées] Récupère **6 → 36**% de PV chaque round"
+},
+{
+"n": "Might of Elves",
+"en": "[Elves Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Elfes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Orcs",
+"en": "[Against Enemy Orcs Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Orques] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Lindon's Inheritance",
+"en": "[Elves] 25% chance of damage received −**5 → 30**%",
+"fr": "[Elfes] 25% de chances de dégâts reçus −**5 → 30**%"
+}
+]
+},
+"rog-chernogo-zmeya": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Evil Men)",
+"Attaque de l'armée (Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army speed (Evil Men)",
+"Vitesse de l'armée (Hommes mauvais)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Unstoppable Assault",
+"en": "[6 Round Onwards] Activates Lv.**1 → 6** Horn of Harad again",
+"fr": "[À partir du round **1 → 6**] Déclenche à nouveau Horn of Harad niv. 6"
+}
+]
+},
+"rog-gondora": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"11",
+"14.3",
+"17.6",
+"22",
+"27.5",
+"33"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Gondor's Inspiration",
+"en": "[Round 6 and Onwards] [Allied Men] Damage dealt +**10 → 60**%",
+"fr": "[À partir du round 6] [Alliés : Hommes] Dégâts infligés +**10 → 60**%"
+}
+]
+},
+"rohan-partisan": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army speed (Mounted units)",
+"Vitesse de l'armée (unités montées)"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+]
+],
+"effects": [
+{
+"n": "Cleave",
+"en": "[Commander] Normal attacks have a 50% chance of dealing an additional **40 → 240**% Physical Damage",
+"fr": "[Commandant] Les attaques normales ont 50% de chances d'infliger **40 → 240**% de dégâts physiques supplémentaires"
+},
+{
+"n": "Accelerate",
+"en": "[First 3 Round(s)] [Allied Commander] Has a **15 → 90**% chance of performing an additional attack each round",
+"fr": "[3 premiers rounds] [Commandant allié] **15 → 90**% de chances d'effectuer une attaque supplémentaire chaque round"
+},
+{
+"n": "Might of Cavalry",
+"en": "[Allied Mounted Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités montées alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Sharp Point",
+"en": "[Allied Commander] Physical Damage ignores **5 → 30**% of target's Defence",
+"fr": "[Commandant allié] Les dégâts physiques ignorent **5 → 30**% de la Défense de la cible"
+},
+{
+"n": "Battered",
+"en": "[After Commander Attacks] [Against Target] 50% chance of next damage dealt −**10 → 60**%",
+"fr": "[Après l'attaque du commandant] [Contre la cible] 50% de chances que les prochains dégâts infligés soient de −**10 → 60**%"
+}
+]
+},
+"rokhan-zashchita": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Shieldmaiden's Cover",
+"en": "[First 4 Round(s)] [Melee Units] Ranged Damage received -**5 → 30**%",
+"fr": "[4 premiers rounds] [Unités de mêlée] Dégâts à distance reçus -**5 → 30**%"
+}
+]
+},
+"sand-claw": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Army attack (Evil Men)",
+"Attaque de l'armée (Hommes mauvais)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Blight",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de poison supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Poison Coating",
+"en": "[First 5 Round(s)] [Allied Commander] Poison Damage dealt +**5 → 30**%",
+"fr": "[5 premiers rounds] [Commandant allié] Dégâts de poison infligés +**5 → 30**%"
+},
+{
+"n": "Might of Evil Men",
+"en": "[Evil Men Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Hommes mauvais] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Rend",
+"en": "[Allied Army] Physical Damage ignores **3 → 18**% of target's Defence",
+"fr": "[Armée alliée] Les dégâts physiques ignorent **3 → 18**% de la Défense de la cible"
+},
+{
+"n": "Specialist",
+"en": "[Commander] Skill Damage +**2.5 → 15**%, normal attack damage −**5 → 30**%",
+"fr": "[Commandant] Dégâts de compétence +**2,5 → 15**%, dégâts des attaques normales −**5 → 30**%"
+}
+]
+},
+"scout-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+]
+],
+"effects": [
+{
+"n": "Deftness",
+"en": "[Commander] Speed +**3 → 18**",
+"fr": "[Commandant] Vitesse +**3 → 18**"
+},
+{
+"n": "Shroud",
+"en": "[3 Allied Unit(s)] **10 → 60**% chance of avoiding the first instance of damage",
+"fr": "[3 unités alliées] **10 → 60**% de chances d'éviter la première instance de dégâts"
+},
+{
+"n": "Ranged Vigour",
+"en": "[Allied Ranged Units] Damage received −**1 → 6**%",
+"fr": "[Unités à distance alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Tame",
+"en": "[Each Round] [Trackers] **15 → 90**% chance of gaining Madness Immune",
+"fr": "[Chaque round] [Pisteurs] **15 → 90**% de chances d'obtenir l'immunité à la Folie"
+}
+]
+},
+"serpent-dunkharrou": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army attack (Undead)",
+"Attaque de l'armée (Morts-vivants)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "The Way is Shut",
+"en": "[First Round] [Against All Enemies] Deals **70 → 420**% Focus Damage once (Effect modified by Focus stat) and inflicts Madness for 1 round(s)",
+"fr": "[1er round] [Contre tous les ennemis] Inflige **70 → 420**% de dégâts de Concentration (effet modifié par la Concentration) et provoque la Folie pendant 1 round"
+}
+]
+},
+"shlem-gor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"18",
+"23.4",
+"28.8",
+"36",
+"45",
+"54"
+]
+],
+[
+[
+"Army defence (Dwarves)",
+"Défense de l'armée (Nains)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Relentless Vigor",
+"en": "[This Commander] Physical Damage dealt +**1 → 6**% when the allied unit with the highest defence takes damage (up to 10 stacks)",
+"fr": "[Ce commandant] Dégâts physiques infligés +**1 → 6**% quand l'unité alliée à la Défense la plus élevée subit des dégâts (jusqu'à 10 cumuls)"
+}
+]
+},
+"shlyapa-burogo-volshebnika": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army speed (Beasts)",
+"Vitesse de l'armée (Bêtes)"
+],
+[
+"7",
+"9.1",
+"11.2",
+"14",
+"17.5",
+"21"
+]
+]
+],
+"effects": [
+{
+"n": "Tender of Beasts",
+"en": "[Allied Beasts] Recover **5 → 30**% HP once when allied Beasts units perform an action",
+"fr": "[Alliés : Bêtes] Récupère **5 → 30**% de PV une fois quand une unité de Bêtes alliée agit"
+}
+]
+},
+"skull-belt": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army defence (Orcs)",
+"Défense de l'armée (Orques)"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+]
+],
+"effects": [
+{
+"n": "Bane of Men",
+"en": "[Against Enemy Men Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Hommes] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Might of Orcs",
+"en": "[Orcs Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Orques] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Defensive Tactics",
+"en": "[Melee Units] Damage received −**2 → 12**%, damage dealt −**2 → 12**%",
+"fr": "[Unités de mêlée] Dégâts reçus −**2 → 12**%, dégâts infligés −**2 → 12**%"
+},
+{
+"n": "Angmar's Occultism",
+"en": "[1 Allied Target] [Each Round] Recovers **10 → 60**% HP once when army includes only Orcs and Trolls. Unaffected by HP recovery debuffs",
+"fr": "[1 cible alliée] [Chaque round] Récupère **10 → 60**% de PV une fois si l'armée ne contient que : Orques et Trolls. Insensible aux effets qui réduisent les soins"
+},
+{
+"n": "Effective Protection",
+"en": "[First 3 round(s)] [Orcs and Trolls] Damage Received −**3.3 → 20**%. 35% chance to recover **10 → 60**% HP when damage is sustained",
+"fr": "[3 premiers rounds] [Orques et Trolls] Dégâts reçus −**3,3 → 20**%. 35% de chances de récupérer **10 → 60**% de PV en subissant des dégâts"
+}
+]
+},
+"star-of-elendil": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Army HP (Men)",
+"PV de l'armée (Hommes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+]
+],
+"effects": [
+{
+"n": "Second Wind",
+"en": "[Round 4] [All Allies] Removes all debuffs and recover **11.6 → 70**% HP (effect modified by Focus stat)",
+"fr": "[Round 4] [Tous les alliés] Retire tous les affaiblissements et récupère **11,6 → 70**% de PV (effet modifié par la Concentration)"
+},
+{
+"n": "Defensive Tactics",
+"en": "[Melee Units] Damage received −**2 → 12**%, damage dealt −**2 → 12**%",
+"fr": "[Unités de mêlée] Dégâts reçus −**2 → 12**%, dégâts infligés −**2 → 12**%"
+},
+{
+"n": "Might of Men",
+"en": "[Men Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Hommes] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Bane of Evil Men",
+"en": "[Against Enemy Evil Men Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : Hommes mauvais] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Heroism",
+"en": "[Commander] Damage +**3 → 18**%. [Allied Units] Damage −**1 → 6**%",
+"fr": "[Commandant] Dégâts +**3 → 18**%. [Unités alliées] Dégâts −**1 → 6**%"
+}
+]
+},
+"stitched-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+]
+],
+"effects": [
+{
+"n": "Attunement",
+"en": "[Commander] Focus +**3 → 18**",
+"fr": "[Commandant] Concentration +**3 → 18**"
+},
+{
+"n": "Focus Protection",
+"en": "[All Allies] Focus Damage received −**10 → 60**%",
+"fr": "[Tous les alliés] Dégâts de Concentration reçus −**10 → 60**%"
+},
+{
+"n": "Melee Vigour",
+"en": "[Allied Melee Units] Damage received −**1 → 6**%",
+"fr": "[Unités de mêlée alliées] Dégâts reçus −**1 → 6**%"
+},
+{
+"n": "Mounted Superiority",
+"en": "[Army] Siege (Marauder) +**2 → 12**",
+"fr": "[Armée] Siège (Maraudeur) +**2 → 12**"
+}
+]
+},
+"stoykiy-shchit": {
+"stats": [
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army defence",
+"Défense de l'armée"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army HP (Dwarves)",
+"PV de l'armée (Nains)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+],
+[
+[
+"Army defence (Dwarves)",
+"Défense de l'armée (Nains)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Adventurer's Determination",
+"en": "[All Melee Units] Damage received -**0.5 → 3**%. [All Ranged Units] Damage dealt +**0.5 → 3**%The above effects gain +**0.5 → 3**% for each allied Dwarves unit type present",
+"fr": "[Toutes les unités de mêlée] Dégâts reçus -**0,5 → 3**%. [Toutes les unités à distance] Dégâts infligés +**0,5 → 3**%. Ces effets gagnent +**0,5 → 3**% par type d'unité naine alliée présent"
+}
+]
+},
+"sunken-isle-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"4",
+"5",
+"6",
+"8",
+"10",
+"12"
+]
+]
+],
+"effects": [
+{
+"n": "Determination",
+"en": "[Allied Commander] [Each round] **15 → 90**% chance to gain Madness Immunity",
+"fr": "[Commandant allié] [Chaque round] **15 → 90**% de chances d'obtenir l'immunité à la Folie"
+},
+{
+"n": "Last Resort",
+"en": "[Round 6 Onwards] [Allied Commander] Damage dealt +**5 → 30**%",
+"fr": "[À partir du round 6] [Commandant allié] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Formation Break",
+"en": "[First 4 Round(s)] [This Commander] Damage against melee units +**4 → 24**%",
+"fr": "[4 premiers rounds] [Ce commandant] Dégâts contre les unités de mêlée +**4 → 24**%"
+},
+{
+"n": "Aegis",
+"en": "[First 4 Round(s)] [All Allies] **16.7 → 100**% chance to gain Immunity to Stuns and Madness each round",
+"fr": "[4 premiers rounds] [Tous les alliés] **16,7 → 100**% de chances d'être immunisé à l'étourdissement et à la Folie chaque round"
+},
+{
+"n": "Intimidation",
+"en": "[First 3 Round(s)] [Enemy Commander] **8.3 → 50**% chance to inflict Silence each round",
+"fr": "[3 premiers rounds] [Commandant ennemi] **8,3 → 50**% de chances de réduire au Silence chaque round"
+}
+]
+},
+"swan-helm": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army defence (Men)",
+"Défense de l'armée (Hommes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Courage",
+"en": "[First 3 Round(s)] [Allied Commander] Damage dealt +**5 → 30**%",
+"fr": "[3 premiers rounds] [Commandant allié] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Unwavering",
+"en": "[Allied Commander] **15 → 90**% chance to gain Stun Immunity each round",
+"fr": "[Commandant allié] **15 → 90**% de chances d'obtenir l'immunité à l'étourdissement chaque round"
+},
+{
+"n": "Fortitude of Men",
+"en": "[Men Allied Unit(s)] Damage received −**1.5 → 9**%",
+"fr": "[Alliés : Hommes] Dégâts reçus −**1,5 → 9**%"
+},
+{
+"n": "Resolve of Men",
+"en": "[Each Round] [Men Units] **50 → 100**% chance of gaining Stun Immunity",
+"fr": "[Chaque round] [Hommes] **50 → 100**% de chances d'obtenir l'immunité à l'étourdissement"
+},
+{
+"n": "Arrow Suppression",
+"en": "[First 3 Round(s)] [Against Enemy Ranged Units] Damage dealt −**5 → 30**%",
+"fr": "[3 premiers rounds] [Contre les unités ennemies : distance] Dégâts infligés −**5 → 30**%"
+}
+]
+},
+"tantsovshchitsa-chernogo-dereva": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+]
+],
+"effects": [
+{
+"n": "Pouring Rain",
+"en": "[All Enemy Units] Damage dealt -**3 → 18**%Damage dealt - additional **1 → 6**% for each allied Dwarves, Men or Elves unit type present",
+"fr": "[Toutes les unités ennemies] Dégâts infligés -**3 → 18**%, et -**1 → 6**% de plus par type d'unité alliée présent (Nains, Hommes ou Elfes)"
+}
+]
+},
+"temnaya-podveska": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"17",
+"22.1",
+"27.2",
+"34",
+"42.5",
+"51"
+]
+],
+[
+[
+"Army siege (Evil Men)",
+"Siège de l'armée (Hommes mauvais)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Primal Terror",
+"en": "[Each Round] [Against Enemy Mounted Units] **4 → 24**% chance of succumbing to Madness",
+"fr": "[Chaque round] [Contre les unités ennemies : montées] **4 → 24**% de chances de faire sombrer la cible dans la Folie"
+}
+]
+},
+"temnyy-posokh-mogushchestva": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"16",
+"20.8",
+"25.6",
+"32",
+"40",
+"48"
+]
+],
+[
+[
+"Army attack (Uruk-hai)",
+"Attaque de l'armée (Uruk-hai)"
+],
+[
+"2",
+"2.6",
+"3.2",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Unrestrained Power",
+"en": "**10 → 60**% chance of activating Lv.**1 → 6** Of Many Colours when Saruman performs an action",
+"fr": "**10 → 60**% de chances de déclencher Of Many Colours niv. **1 → 6** quand Saruman agit"
+}
+]
+},
+"tesak-ugluka": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army attack (Uruk-hai)",
+"Attaque de l'armée (Uruk-hai)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army HP (Uruk-hai)",
+"PV de l'armée (Uruk-hai)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Dual Strike",
+"en": "[Against Enemy Target] Deals **10 → 60**%~**30 → 180**% Physical Damage after hitting with each normal attack",
+"fr": "[Contre la cible ennemie] Inflige **10 → 60**%~**30 → 180**% de dégâts physiques après chaque attaque normale réussie"
+}
+]
+},
+"tiara-padshey-korolevy": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"20",
+"26",
+"32",
+"40",
+"50",
+"60"
+]
+],
+[
+[
+"Army HP (Evil Men, Men)",
+"PV de l'armée (Hommes mauvais, Hommes)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Contempt",
+"en": "[Berúthiel] Focus +**10 → 60** when enemy army includes Men. [Allied Army] Damage dealt +**4 → 24**% when enemy army includes Men",
+"fr": "[Berúthiel] Concentration +**10 → 60** si l'armée ennemie contient : Hommes. [Armée alliée] Dégâts infligés +**4 → 24**% si l'armée ennemie contient : Hommes"
+}
+]
+},
+"topor-balina": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"22",
+"28.6",
+"35.2",
+"44",
+"55",
+"66"
+]
+],
+[
+[
+"Army attack (Dwarves)",
+"Attaque de l'armée (Nains)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Durin's Focus",
+"en": "Gimli gains the following effects in sequence:Might reaches 150: Damage dealt +**2 → 12**%Might reaches 300: Damage dealt +**2 → 12**%Focus reaches 100: Gains Pursuit",
+"fr": "Gimli obtient tour à tour : à 150 de Puissance, dégâts infligés +**2 → 12**% ; à 300 de Puissance, dégâts infligés +**2 → 12**% ; à 100 de Concentration, Poursuite"
+}
+]
+},
+"tracker-armor": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army defence (Orcs, Uruk-hai)",
+"Défense de l'armée (Orques, Uruk-hai)"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+]
+],
+"effects": [
+{
+"n": "Manoeuver",
+"en": "[Commander] Speed +**5 → 30**",
+"fr": "[Commandant] Vitesse +**5 → 30**"
+},
+{
+"n": "Strength from Dexterity",
+"en": "[Commander] Might +**2 → 12** during combat (effect modified by Commander's Speed stat)",
+"fr": "[Commandant] Puissance +**2 → 12** pendant le combat (effet modifié par la Vitesse)"
+},
+{
+"n": "Riders' Rush",
+"en": "[Army] Speed (Mounted Unit) +**3 → 18**",
+"fr": "[Armée] Vitesse (unités montées) +**3 → 18**"
+},
+{
+"n": "Hunter's Strike",
+"en": "[First 2 Round(s)] [Allied Mounted Units] **5 → 30**% chance to avoid physical damage",
+"fr": "[2 premiers rounds] [Unités montées alliées] **5 → 30**% de chances d'éviter les dégâts physiques"
+},
+{
+"n": "Resilience of Orcs",
+"en": "[Army] Defence (Orcs) +**4 → 24**",
+"fr": "[Armée] Défense (Orques) +**4 → 24**"
+}
+]
+},
+"trubka-volshebnika": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"22",
+"28",
+"35",
+"44",
+"55",
+"66"
+]
+],
+[
+[
+"Army HP",
+"PV de l'armée"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Leader of the Free Folk",
+"en": "Damage received -**2.5 → 15**% when army is comprised of Units of 3 different races",
+"fr": "Dégâts reçus -**2,5 → 15**% si l'armée compte des unités de 3 races différentes"
+}
+]
+},
+"twilight": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"14",
+"18.2",
+"22.4",
+"28",
+"35",
+"42"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Army speed (Uruk-hai)",
+"Vitesse de l'armée (Uruk-hai)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Retaliate",
+"en": "[Allied Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **35 → 60**% damage. However, your Normal attack damage will be reduced by 70%",
+"fr": "[Unités de mêlée alliées] Touchées par une attaque normale ennemie à portée, elles ripostent pour **35 → 60**% de dégâts. En contrepartie, leurs attaques normales infligent 70% de dégâts en moins"
+},
+{
+"n": "Venom",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals an additional **5.6 → 34**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **5,6 → 34**% de dégâts de poison supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Might of Uruk-hai",
+"en": "[Uruk-hai Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Uruk-hai] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "An Eye for an Eye",
+"en": "[Round 7 Onwards] [All Allies] Damage dealt +**5 → 30**%",
+"fr": "[À partir du round 7] [Tous les alliés] Dégâts infligés +**5 → 30**%"
+},
+{
+"n": "Battered",
+"en": "[After Commander Attacks] [Against Target] 50% chance of next damage dealt −**10 → 60**%",
+"fr": "[Après l'attaque du commandant] [Contre la cible] 50% de chances que les prochains dégâts infligés soient de −**10 → 60**%"
+}
+]
+},
+"udun-spear": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army speed (Orcs, Trolls, Beasts)",
+"Vitesse de l'armée (Orques, Trolls, Bêtes)"
+],
+[
+"5",
+"6.5",
+"8",
+"10",
+"12.5",
+"15"
+]
+]
+],
+"effects": [
+{
+"n": "Blight",
+"en": "[After the Commander Performs a Normal Attack] 50% chance of dealing an additional **26.6 → 160**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque normale du commandant] 50% de chances d'infliger **26,6 → 160**% de dégâts de poison supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Trauma",
+"en": "[After the Commander Attacks] [Against Enemy Target] **5 → 30**% chance to inflict Stun for 1 round(s)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] **5 → 30**% de chances d'étourdir pendant 1 round"
+},
+{
+"n": "Might of Cavalry",
+"en": "[Allied Mounted Units] Damage dealt +**2 → 12**%",
+"fr": "[Unités montées alliées] Dégâts infligés +**2 → 12**%"
+},
+{
+"n": "Sharp Point",
+"en": "[Allied Commander] Physical Damage ignores **5 → 30**% of target's Defence",
+"fr": "[Commandant allié] Les dégâts physiques ignorent **5 → 30**% de la Défense de la cible"
+},
+{
+"n": "Might of Orcs",
+"en": "[Orcs Allied Unit(s)] Damage dealt +**2 → 12**%",
+"fr": "[Alliés : Orques] Dégâts infligés +**2 → 12**%"
+}
+]
+},
+"uruk-broadsword": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army HP (Uruk-hai, Orcs)",
+"PV de l'armée (Uruk-hai, Orques)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Blaze",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals an additional **5.6 → 34**% Burn Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **5,6 → 34**% de dégâts de brûlure supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Pierce",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals **13.3 → 80**% Physical Damage",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **13,3 → 80**% de dégâts physiques"
+},
+{
+"n": "Orcs Strength",
+"en": "[Orcs Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Orques] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Blood Rush",
+"en": "[Brawlers] **15 → 90**% chance of removing one debuff",
+"fr": "[Bagarreurs] **15 → 90**% de chances de retirer un affaiblissement"
+}
+]
+},
+"uruk-crossbow": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Venom",
+"en": "[After the Commander Attacks] [Against Enemy Target] Deals an additional **5.6 → 34**% Poison Damage (effect modified by Focus stat)",
+"fr": "[Après l'attaque du commandant] [Contre la cible ennemie] Inflige **5,6 → 34**% de dégâts de poison supplémentaires (effet modifié par la Concentration)"
+},
+{
+"n": "Shatter",
+"en": "[After the Commander's Normal Attack] [Against Target] 50% chance of inflicting Defence −**5 → 30**% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] 50% de chances d'infliger un malus : Défense −**5 → 30**% pendant 1 round"
+},
+{
+"n": "Uruk-Hai Strength",
+"en": "[Uruk-hai Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Uruk-hai] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Uruk Pride",
+"en": "[Army] Speed (Uruk Archer) +**3 → 18**",
+"fr": "[Armée] Vitesse (Archer uruk) +**3 → 18**"
+}
+]
+},
+"vechernyaya-zvezda": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"9",
+"11.7",
+"14.4",
+"18",
+"22.5",
+"27"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"13",
+"16.9",
+"20.8",
+"26",
+"32.5",
+"39"
+]
+],
+[
+[
+"Army attack (Men, Elves)",
+"Attaque de l'armée (Hommes, Elfes)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Undómiel",
+"en": "[Each Round] [All Allies] Recover **5 → 30**% HP [Allied Men with Highest Defense] Absorbs normal attacks directed at Elves",
+"fr": "[Chaque round] [Tous les alliés] Récupère **5 → 30**% de PV [Hommes alliés à la Défense la plus élevée] Absorbs normal attacks directed at Elves"
+}
+]
+},
+"venets-uzhasa": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"8",
+"10.4",
+"12.8",
+"16",
+"20",
+"24"
+]
+],
+[
+[
+"Army attack (Mounted units)",
+"Attaque de l'armée (unités montées)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+],
+[
+[
+"Army HP (Mounted units)",
+"PV de l'armée (unités montées)"
+],
+[
+"1",
+"1",
+"1",
+"2",
+"2",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Fallen Pioneer",
+"en": "[Mounted Units] Damage received -**2 → 12**%.[Fallen Knight] [First 5 Round(s)] [Each Round] **16.7 → 100**% chance to protect all allies. Damage received - additional **1 → 6**%",
+"fr": "[Unités montées] Dégâts reçus -**2 → 12**%. [Chevalier déchu] [5 premiers rounds] [Chaque round] **16,7 → 100**% de chances de protéger tous les alliés, avec dégâts reçus -**1 → 6**% supplémentaires"
+}
+]
+},
+"war-hammer": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army defence (Dwarves)",
+"Défense de l'armée (Nains)"
+],
+[
+"7",
+"9.1",
+"11.2",
+"14",
+"17.5",
+"21"
+]
+]
+],
+"effects": [
+{
+"n": "Concussion",
+"en": "[After the Commander's Normal Attack] [Against Target] 50% chance of inflicting Damage −**6 → 36**% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] 50% de chances d'infliger un malus : Dégâts −**6 → 36**% pendant 1 round"
+},
+{
+"n": "Shatter",
+"en": "[After the Commander's Normal Attack] [Against Target] 50% chance of inflicting Defence −**5 → 30**% for 1 round(s)",
+"fr": "[Après l'attaque normale du commandant] [Contre la cible] 50% de chances d'infliger un malus : Défense −**5 → 30**% pendant 1 round"
+},
+{
+"n": "Dwarves Strength",
+"en": "[Dwarves Allied Unit(s)] Damage dealt +**1.5 → 9**%",
+"fr": "[Alliés : Nains] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Dwarven Training",
+"en": "[Army] Siege (Dwarven Footman) +**2 → 12**",
+"fr": "[Armée] Siège (Fantassin nain) +**2 → 12**"
+}
+]
+},
+"white-hand-shield": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"10",
+"13",
+"16",
+"20",
+"25",
+"30"
+]
+],
+[
+[
+"Army defence (Orcs, Uruk-hai)",
+"Défense de l'armée (Orques, Uruk-hai)"
+],
+[
+"4",
+"5.2",
+"6.4",
+"8",
+"10",
+"12"
+]
+]
+],
+"effects": [
+{
+"n": "Haste of Uruk-hai",
+"en": "[Army] Speed (Uruk-hai) +**2 → 12**",
+"fr": "[Armée] Vitesse (Uruk-hai) +**2 → 12**"
+},
+{
+"n": "Siege of Uruk-Hai",
+"en": "[Army] Siege (Uruk-hai) +**3 → 18**",
+"fr": "[Armée] Siège (Uruk-hai) +**3 → 18**"
+},
+{
+"n": "Manoeuver",
+"en": "[Army] March Speed +**2 → 12**%",
+"fr": "[Armée] Vitesse de marche +**2 → 12**%"
+},
+{
+"n": "Blood Rush",
+"en": "[Brawlers] **15 → 90**% chance of removing one debuff",
+"fr": "[Bagarreurs] **15 → 90**% de chances de retirer un affaiblissement"
+}
+]
+},
+"wizard-fireworks": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"12",
+"15.6",
+"19.2",
+"24",
+"30",
+"36"
+]
+],
+[
+[
+"Army attack (Ranged)",
+"Attaque de l'armée (distance)"
+],
+[
+"1",
+"1.3",
+"1.6",
+"2",
+"2.5",
+"3"
+]
+]
+],
+"effects": [
+{
+"n": "Hunter's Mark",
+"en": "[First 3 Round(s)] [All Allies] **15 → 90**% chance to gain Pursuit status",
+"fr": "[3 premiers rounds] [Tous les alliés] **15 → 90**% de chances d'obtenir Poursuite"
+},
+{
+"n": "Bane of Mounted Units",
+"en": "[Against Enemy Mounted Units] Damage received +**3 → 18**%",
+"fr": "[Contre les unités ennemies : montées] Dégâts reçus +**3 → 18**%"
+},
+{
+"n": "Ranged Might",
+"en": "[Allied Ranged Units] Damage dealt +**1.5 → 9**%",
+"fr": "[Unités à distance alliées] Dégâts infligés +**1,5 → 9**%"
+},
+{
+"n": "Mend",
+"en": "[Every 2 Round(s)] [1 Allied Unit(s)] Recover **20 → 120**% HP",
+"fr": "[Tous les 2 rounds] [1 unité alliée] Récupère **20 → 120**% de PV"
+}
+]
+},
+"worn-pipe": {
+"stats": [
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"15",
+"19.5",
+"24",
+"30",
+"37.5",
+"45"
+]
+]
+],
+"effects": [
+{
+"n": "Husbandry",
+"en": "Resources gathered +**2 → 12**%",
+"fr": "Ressources récoltées +**2 → 12**%"
+},
+{
+"n": "Sustain",
+"en": "[Every 2 Round(s)] [All Allies] Recover **6.3 → 38**% HP (effect modified by Focus stat)",
+"fr": "[Tous les 2 rounds] [Tous les alliés] Récupère **6,3 → 38**% de PV (effet modifié par la Concentration)"
+},
+{
+"n": "Haste of Dwarves",
+"en": "[Army] Speed (Dwarves) +**2 → 12**",
+"fr": "[Armée] Vitesse (Nains) +**2 → 12**"
+},
+{
+"n": "Dragon Slaying",
+"en": "[Goat Rider] Damage against Large units +**5 → 30**%",
+"fr": "[Chevaucheur de bouc] Dégâts contre les grandes unités +**5 → 30**%"
+}
+]
+},
+"zhalo": {
+"stats": [
+[
+[
+"Might",
+"Puissance"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Focus",
+"Concentration"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Speed",
+"Vitesse"
+],
+[
+"6",
+"7.8",
+"9.6",
+"12",
+"15",
+"18"
+]
+],
+[
+[
+"Army HP (Hobbits, Men, Elves)",
+"PV de l'armée (Hobbits, Hommes, Elfes)"
+],
+[
+"2",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+]
+],
+"effects": [
+{
+"n": "Sting is my Name",
+"en": "[First 2 Round(s)] [Allied Units] **11.7 → 70**% chance to Avoid all damage when the enemy units include Orcs",
+"fr": "[2 premiers rounds] [Unités alliées] **11,7 → 70**% de chances d'éviter les dégâts si l'ennemi a des unités orques"
+}
+]
+}
+}

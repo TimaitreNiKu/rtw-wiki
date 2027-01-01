@@ -1,0 +1,504 @@
+{
+ "slug": "kirdan",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 160.95,
+   "base": 85,
+   "per_level": 1.55
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 238.38,
+   "base": 110,
+   "per_level": 2.62
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 224.13,
+   "base": 108,
+   "per_level": 2.37
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "White Council",
+    "fr": "Conseil Blanc"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] First 3 instance(s) of damage received -**1.2 → 19**% (effect modified by Focus stat)",
+    "fr": "[Toutes les unités alliées] Les 3 premières instances de dégâts reçus -**1,2 → 19**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.2",
+      "2.5",
+      "3.8",
+      "5",
+      "6.3",
+      "7.6",
+      "8.8",
+      "10.1",
+      "11.4",
+      "12.6",
+      "13.9",
+      "15.2",
+      "16.4",
+      "17.7",
+      "19"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage reduction effect triggers an additional time"
+    ],
+    "fr": [
+     "L'effet de réduction des dégâts se déclenche une fois de plus"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Damage against Orcs, Uruk-hai Units and Trolls +**4 → 28**%",
+      "fr": "[Tous les alliés] Dégâts contre les Orques, les Uruk-hai et les Trolls +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Teleri",
+    "fr": "Teleri"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Elves] **30**% chance of gaining damage +**3.8 → 58**% (Effect modified by Commander's Speed stat)",
+    "fr": "[Elfes] **30**% de chances d'obtenir dégâts +**3,8 → 58**% (effet modifié par la Vitesse du commandant)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "3.8",
+      "7.7",
+      "11.6",
+      "15.4",
+      "19.3",
+      "23.2",
+      "27",
+      "30.9",
+      "34.8",
+      "38.6",
+      "42.5",
+      "46.4",
+      "50.2",
+      "54.1",
+      "58"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Sea-elves",
+      "fr": "Elfes de la mer"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[From Round 7] [Allied Army] **14.3 → 100**% chance of removing one debuff each round [Against Enemy Army] **14.3 → 100**% chance of losing one buff each round",
+      "fr": "[À partir du round 7] [Armée alliée] **14,3 → 100**% de chances de retirer un affaiblissement chaque round. [Contre l'armée ennemie] **14,3 → 100**% de chances de lui faire perdre un bonus chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Outflank",
+      "fr": "Débordement"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Ranged Units] Damage dealt +**2 → 14**%",
+      "fr": "[Contre les unités à distance ennemies] Dégâts infligés +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of the Havens",
+    "fr": "Seigneur des Havres"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": "1, 4, 7, 10",
+   "desc": {
+    "en": "[Ñoldor Longshot] [On turns when Volley isn't activated] Damage received -**2 → 30**%",
+    "fr": "[Archers d'élite ñoldor] [Aux tours où Volée ne se déclenche pas] Dégâts reçus -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Fortify",
+      "fr": "Fortification"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Defending] Physical damage received by allied units -**2.5 → 18**%",
+      "fr": "[En défense] Dégâts physiques reçus par les unités alliées -**2,5 → 18**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "2.5",
+        "5.1",
+        "7.7",
+        "10.2",
+        "12.8",
+        "15.4",
+        "18"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Firing Formation",
+      "fr": "Formation de tir"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee units] Damage received -**1.4 → 10**% [Ranged units] Damage dealt +**1.4 → 10**%",
+      "fr": "[Unités de mêlée] Dégâts reçus -**1,4 → 10**%. [Unités à distance] Dégâts infligés +**1,4 → 10**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      },
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The Shipwright",
+    "fr": "Le Charpentier naval"
+   },
+   "icon": "icons/titles/ship.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 5 Round(s)] [Allied Units] [Each Round] **5 → 75**% chance to gain one of the following effects: Follow-up/Avoid one instance of damage/Clear one debuff/Pursuit",
+    "fr": "[5 premiers rounds] [Unités alliées] [Chaque round] **5 → 75**% de chances d'obtenir un de ces effets : Attaque supplémentaire / Éviter une instance de dégâts / Retirer un affaiblissement / Poursuite"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55",
+      "60",
+      "65",
+      "70",
+      "75"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Círdan] Ignores the race restrictions of all equipment"
+    ],
+    "fr": [
+     "[Círdan] Ignore les restrictions de race de tout l'équipement"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "River's Wrath",
+      "fr": "Colère de la rivière"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "6",
+     "desc": {
+      "en": "[Against All Enemies] Deals **15.1 → 106**% Focus Damage once (Effect modified by Focus stat) and imposes a **57.1 → 100**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre tous les ennemis] Inflige **15,1 → 106**% de dégâts de Concentration une fois (effet modifié par la Concentration), avec **57,1 → 100**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "15.1",
+        "30.2",
+        "45.4",
+        "60.5",
+        "75.7",
+        "90.8",
+        "106"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "57.1",
+        "64.3",
+        "71.4",
+        "78.6",
+        "85.7",
+        "92.9",
+        "100"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Parting Gift",
+      "fr": "Cadeau d'adieu"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "8",
+     "desc": {
+      "en": "[Round 8] [All Allied Units] Recover **54.2 → 380**% HP (effect modified by Focus stat)",
+      "fr": "[Round 8] [Toutes les unités alliées] Récupèrent **54,2 → 380**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "54.2",
+        "108.5",
+        "162.8",
+        "217.1",
+        "271.4",
+        "325.7",
+        "380"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  }
+ ]
+}

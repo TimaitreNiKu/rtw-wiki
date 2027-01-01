@@ -1,0 +1,489 @@
+{
+ "slug": "gendalf-seryy",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 129,
+   "base": 80,
+   "per_level": 1
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 218.6,
+   "base": 101,
+   "per_level": 2.4
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 85.18,
+   "base": 45,
+   "per_level": 0.82
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "The Grey",
+    "fr": "Le Gris"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[After the Commander Deals Damage] [1 Allied Unit(s)] **50**% chance of recovering **6.6 → 100**% HP",
+    "fr": "[Après que le commandant a infligé des dégâts] [1 unité alliée] **50**% de chances de récupérer **6,6 → 100**% de PV"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "50"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Fleeting Movements",
+      "fr": "Mouvements furtifs"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[2 Allied Unit(s)] **10.7 → 75**% chance to Avoid the next instance of damage",
+      "fr": "[2 unités alliées] **10,7 → 75**% de chances d'éviter la prochaine instance de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Blindside",
+      "fr": "Attaque surprise"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **16.2 → 114**% Focus Damage once and stuns for 1 round(s) (effect modified by Focus stat)",
+      "fr": "[Contre 1 unité ennemie] Inflige **16,2 → 114**% de dégâts de Concentration une fois et étourdit pendant 1 round (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "16.2",
+        "32.5",
+        "48.8",
+        "65.1",
+        "81.4",
+        "97.7",
+        "114"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Mithrandir",
+    "fr": "Mithrandir"
+   },
+   "icon": "icons/titles/grey-staff.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 4 Round(s)] [Against All Enemies] Damage -**0.7 → 11**% (effect modified by Focus stat)",
+    "fr": "[4 premiers rounds] [Contre tous les ennemis] Dégâts -**0,7 → 11**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage reduction, %",
+      "fr": "Réduction des dégâts, %"
+     },
+     "values": [
+      "0.7",
+      "1.4",
+      "2.2",
+      "2.9",
+      "3.6",
+      "4.4",
+      "5.1",
+      "5.8",
+      "6.6",
+      "7.3",
+      "8",
+      "8.8",
+      "9.5",
+      "10.2",
+      "11"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[3 Allied Units] Avoid the first instance of damage in battle"
+    ],
+    "fr": [
+     "[3 unités alliées] Évitent la première instance de dégâts du combat"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Free Peoples",
+      "fr": "Peuples libres"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Men, Elves, Dwarves, Hobbits] Damage received -**2 → 14**%",
+      "fr": "[Hommes, Elfes, Nains, Hobbits] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Convener",
+      "fr": "Rassembleur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [All Allied Units] Gains Initiative. **10.7 → 75**% chance to gain Follow-up each round",
+      "fr": "[2 premiers rounds] [Toutes les unités alliées] Obtiennent l'Initiative. **10,7 → 75**% de chances d'obtenir une attaque supplémentaire chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Wizard",
+    "fr": "Magicien"
+   },
+   "icon": "icons/titles/wizard-hat.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Round 1] [Against 2 Enemy Unit(s)] Inflicts Stun and Defence -**3.3 → 50** for 3 round(s)",
+    "fr": "[Round 1] [Contre 2 unités ennemies] Étourdit et réduit la Défense de **3,3 → 50** pendant 3 rounds"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence reduction",
+      "fr": "Réduction de défense"
+     },
+     "values": [
+      "3.3",
+      "6.6",
+      "10",
+      "13.3",
+      "16.6",
+      "20",
+      "23.3",
+      "26.6",
+      "30",
+      "33.3",
+      "36.6",
+      "40",
+      "43.3",
+      "46.6",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Pipe-weed Connoisseur",
+      "fr": "Connaisseur d'herbe à pipe"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**2 → 14**% and Might -**1 → 7**%",
+      "fr": "[Commandant] Concentration +**2 → 14**% et Puissance -**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stat change, %",
+        "fr": "Variation de stat, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Might reduction, %",
+        "fr": "Réduction de Puissance, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Surge",
+      "fr": "Déferlement"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "Deals Focus Damage twice, **21.4 → 150**% each. Each hit picks a different target",
+      "fr": "Inflige deux fois des dégâts de Concentration de **21,4 → 150**%. Chaque coup choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "21.4",
+        "42.8",
+        "64.2",
+        "85.7",
+        "107.1",
+        "128.5",
+        "150"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "White Council",
+    "fr": "Conseil Blanc"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] First 3 instance(s) of damage received -**1.2 → 19**% (effect modified by Focus stat)",
+    "fr": "[Toutes les unités alliées] Les 3 premières instances de dégâts reçus -**1,2 → 19**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.2",
+      "2.5",
+      "3.8",
+      "5",
+      "6.3",
+      "7.6",
+      "8.8",
+      "10.1",
+      "11.4",
+      "12.6",
+      "13.9",
+      "15.2",
+      "16.4",
+      "17.7",
+      "19"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage reduction effect triggers an additional time"
+    ],
+    "fr": [
+     "L'effet de réduction des dégâts se déclenche une fois de plus"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Damage against Orcs, Uruk-hai Units and Trolls +**4 → 28**%",
+      "fr": "[Tous les alliés] Dégâts contre les Orques, les Uruk-hai et les Trolls +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

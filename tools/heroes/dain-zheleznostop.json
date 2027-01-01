@@ -1,0 +1,371 @@
+{
+ "slug": "dain-zheleznostop",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 262.3,
+   "base": 105,
+   "per_level": 2.7
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 72.93,
+   "base": 45,
+   "per_level": 0.57
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 73.26,
+   "base": 37,
+   "per_level": 0.74
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Ironfoot",
+    "fr": "Pied d'acier"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": "1, 4, 7, 10",
+   "desc": {
+    "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **20 → 300**% Physical Damage, **35**% chance to Stun target(s) for 1 round(s)",
+    "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **20 → 300**% de dégâts physiques, **35**% de chances d'étourdir la cible pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 300,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Stun chance, %",
+      "fr": "Chance d'étourdissement, %"
+     },
+     "const": 35
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Heavily Wounded",
+      "fr": "Grièvement blessé"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **70 → 490**% Physical Damage. The target cannot recover HP for 2 round(s)",
+      "fr": "Inflige **70 → 490**% de dégâts physiques. La cible ne peut pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 490,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Vengeance",
+      "fr": "Vengeance"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Round 5 Onwards] Deals **42.8 → 300**% Physical Damage once per round",
+      "fr": "[À partir du round 5] Inflige **42,8 → 300**% de dégâts physiques une fois par round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 300,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Lord of the Iron Hills",
+    "fr": "Seigneur des Monts de Fer"
+   },
+   "icon": "icons/titles/zigzag-sword.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Dwarves Melee Units] Normal attack damage +**2 → 30**%",
+    "fr": "[Unités de mêlée naines] Dégâts d'attaque normale +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "max": 30,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Applies to all Dwarven units"
+    ],
+    "fr": [
+     "S'applique à toutes les unités naines"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Fortify",
+      "fr": "Fortification"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Defending] Physical damage received by allied units -**2.5 → 18**%",
+      "fr": "[En défense] Dégâts physiques reçus par les unités alliées -**2,5 → 18**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "max": 18,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Dwarven Leader",
+      "fr": "Chef nain"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Dwarves] Damage received -**1 → 7**% and damage dealt +**1 → 7**%",
+      "fr": "[Nains] Dégâts reçus -**1 → 7**% et dégâts infligés +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage modifier, %",
+        "fr": "Modificateur de dégâts, %"
+       },
+       "max": 7,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "Durin's Blood",
+    "fr": "Sang de Durin"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Skill damage +**2.3 → 35**% during combat",
+    "fr": "Dégâts de compétence +**2,3 → 35**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Skill damage bonus, %",
+      "fr": "Bonus de dégâts de compétence, %"
+     },
+     "max": 35,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Whirlwind",
+      "fr": "Tourbillon"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage, prioritising melee units",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts physiques, en priorité aux unités de mêlée"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 300,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "All-In",
+      "fr": "Tout pour le tout"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "Deals **107.1 → 750**% Physical Damage. The next damage dealt by the hero is reduced by **7.1 → 50**%",
+      "fr": "Inflige **107,1 → 750**% de dégâts physiques. Les prochains dégâts infligés par le héros sont réduits de **7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 750,
+       "n": 7
+      },
+      {
+       "label": {
+        "en": "Next damage reduction, %",
+        "fr": "Réduction des prochains dégâts, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "King Under the Mountain",
+    "fr": "Roi sous la Montagne"
+   },
+   "icon": "icons/titles/dwarf-helm.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 1 Enemy Target(s)] Deals **14 → 210**% Physical Damage; [Dwarves] Defense +**1 → 15** (stacks up to 5 times)",
+    "fr": "[Contre 1 cible ennemie] Inflige **14 → 210**% de dégâts physiques ; [Nains] Défense +**1 → 15** (cumulable jusqu'à 5 fois)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 210,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Defense bonus",
+      "fr": "Bonus de défense"
+     },
+     "max": 15,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Dwarves HP +2"
+    ],
+    "fr": [
+     "PV des Nains +2"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Longbeard",
+      "fr": "Barbe-Longue"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "Physical damage ignores **7.1 → 50**% of the target's Defence",
+      "fr": "Les dégâts physiques ignorent **7,1 → 50**% de la défense de la cible"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence ignored, %",
+        "fr": "Défense ignorée, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Dwarven Grit",
+      "fr": "Cran nain"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "The first 4 skill damage instances in each battle deal +**7.1 → 50**%",
+      "fr": "Les 4 premières instances de dégâts de compétence de chaque combat infligent +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "slug": "isildur",
+ "ability": {
+  "en": "Leader",
+  "icon": "icons/abilities/leader.webp"
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 199.31,
+   "base": 92,
+   "per_level": 2.19
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 138.6,
+   "base": 70,
+   "per_level": 1.4
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 176.14,
+   "base": 85,
+   "per_level": 1.86
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Ringbearers",
+    "fr": "Porteurs des Anneaux"
+   },
+   "icon": "icons/titles/one-ring.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Each round, **1.3 → 20**% chance to avoid Physical Damage. [Commander] **25**% chance of self-inflicting Madness",
+    "fr": "[Toutes les unités alliées] Chaque round, **1,3 → 20**% de chances d'éviter les dégâts physiques. [Commandant] **25**% de chances de s'infliger la Folie"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "max": 20,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Self Madness chance, %",
+      "fr": "Chance d'auto-Folie, %"
+     },
+     "const": 25
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Ring of Terror",
+      "fr": "Anneau de terreur"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": null,
+     "rounds": "First 2 Round(s)",
+     "desc": {
+      "en": "[Against Enemy Commander and Units] Each round, **10 → 70**% chance to inflict Madness",
+      "fr": "[Contre le commandant et les unités ennemis] Chaque round, **10 → 70**% de chances d'infliger la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "max": 70,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Elven Rope",
+      "fr": "Corde elfique"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": null,
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] **12.9 → 90**% chance to inflict Stun for 3 rounds",
+      "fr": "[Contre 1 unité ennemie] **12,9 → 90**% de chances d'infliger Étourdissement pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "max": 90,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Great King",
+    "fr": "Grand Roi"
+   },
+   "icon": "icons/titles/crowned-king.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Round 1] Enemy units deal minimum damage. [From Round 2] [All Allied Units] Damage +**1.4 → 21**% (effect modified by Might stat) for 3 rounds",
+    "fr": "[Round 1] Les unités ennemies infligent des dégâts minimaux. [À partir du round 2] [Toutes les unités alliées] Dégâts +**1,4 → 21**% (effet modifié par la Puissance) pendant 3 rounds"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage dealt bonus, %",
+      "fr": "Bonus de dégâts infligés, %"
+     },
+     "max": 21,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +20"
+    ],
+    "fr": [
+     "Puissance +20"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Consequence of Greed",
+      "fr": "Conséquence de la cupidité"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": null,
+     "rounds": "First 1 Round(s)",
+     "desc": {
+      "en": "[Against Enemy Units] **14.3 → 100**% chance to inflict Madness",
+      "fr": "[Contre les unités ennemies] **14,3 → 100**% de chances d'infliger la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "max": 100,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Enfeeble",
+      "fr": "Affaiblissement"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemies affected by Madness] Damage received +**5.7 → 40**%",
+      "fr": "[Contre les ennemis sous l'effet de la Folie] Dégâts reçus +**5,7 → 40**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received increase, %",
+        "fr": "Augmentation des dégâts reçus, %"
+       },
+       "max": 40,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "King of all the Dúnedain",
+    "fr": "Roi de tous les Dúnedain"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Ranger, Dúnedain, Ranger of the North] Each round, **3 → 45**% chance of Follow-up",
+    "fr": "[Rôdeur, Dúnedain, Rôdeur du Nord] Chaque round, **3 → 45**% de chances de Poursuite"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Follow-up chance, %",
+      "fr": "Chance de poursuite, %"
+     },
+     "max": 45,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Ranger/Dúnedain/Ranger of the North's HP +3"
+    ],
+    "fr": [
+     "PV des Rôdeurs/Dúnedain/Rôdeurs du Nord +3"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Dúnedain Bloodline",
+      "fr": "Sang des Dúnedain"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Attack +**2** and Defense +**5 → 35** during combat",
+      "fr": "[Hommes] Attaque +**2** et Défense +**5 → 35** pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Attack bonus",
+        "fr": "Bonus d'attaque"
+       },
+       "const": 2
+      },
+      {
+       "label": {
+        "en": "Defense bonus",
+        "fr": "Bonus de défense"
+       },
+       "max": 35,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Damage +**4 → 28**% against Orcs, Uruk-hai and Trolls",
+      "fr": "[Toutes les unités alliées] Dégâts +**4 → 28**% contre les Orques, les Uruk-hai et les Trolls"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 28,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "Last Alliance",
+    "fr": "Dernière Alliance"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army of only Men and Elves] The next 7 instances of damage received are reduced by **6 → 90**%, decreasing after each hit",
+    "fr": "[Armée composée uniquement d'Hommes et d'Elfes] Les 7 prochaines instances de dégâts reçus sont réduites de **6 → 90**%, diminuant après chaque coup"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "max": 90,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Elven Attack +1",
+     "Men's HP +2"
+    ],
+    "fr": [
+     "Attaque des Elfes +1",
+     "PV des Hommes +2"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Coalition",
+      "fr": "Coalition"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] **10.7 → 75**% chance to deal highest damage. [Elves] **10.7 → 75**% chance to gain Initiative",
+      "fr": "[Hommes] **10,7 → 75**% de chances d'infliger des dégâts maximaux. [Elfes] **10,7 → 75**% de chances d'obtenir l'Initiative"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "max": 75,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Free Peoples",
+      "fr": "Peuples libres"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men, Elves, Dwarves, Hobbits] Damage received -**2 → 14**%",
+      "fr": "[Hommes, Elfes, Nains, Hobbits] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "max": 14,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

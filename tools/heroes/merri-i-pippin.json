@@ -1,0 +1,504 @@
+{
+ "slug": "merri-i-pippin",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 60.42,
+   "base": 32,
+   "per_level": 0.58
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 160.95,
+   "base": 85,
+   "per_level": 1.55
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 153.11,
+   "base": 85,
+   "per_level": 1.39
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "War Chant",
+    "fr": "Chant de guerre"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Damage +**2 → 30**% [Each Round] Effect reduces by 1/3",
+    "fr": "[Toutes les unités alliées] Dégâts +**2 → 30**% [Chaque round] L'effet diminue de 1/3"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Effect reduces by 1/4 every round"
+    ],
+    "fr": [
+     "L'effet diminue de 1/4 à chaque round"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Relief",
+      "fr": "Soulagement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Unit with the Highest Defence] Recover **32.5 → 228**% HP (effect modified by Focus stat)",
+      "fr": "[Unité alliée à la défense la plus élevée] Récupère **32,5 → 228**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "32.5",
+        "65.1",
+        "97.7",
+        "130.2",
+        "162.8",
+        "195.4",
+        "228"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Level-headed",
+      "fr": "Sang-froid"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Units] Removes one random debuff, and recovers **17.1 → 120**% HP",
+      "fr": "[Unités alliées] Retire un affaiblissement aléatoire et récupère **17,1 → 120**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Harfoots",
+    "fr": "Pieds-velus"
+   },
+   "icon": "icons/titles/charging-warrior.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Time needed to complete tips -**2 → 30**%",
+    "fr": "Temps nécessaire pour accomplir les conseils -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Tips time reduction, %",
+      "fr": "Réduction du temps des conseils, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Acts as 2 commanders when completing tips"
+    ],
+    "fr": [
+     "Compte comme 2 commandants pour accomplir les conseils"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Pipe-weed Connoisseur",
+      "fr": "Connaisseur d'herbe à pipe"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**2 → 14**% and Might -**1 → 7**%",
+      "fr": "[Commandant] Concentration +**2 → 14**% et Puissance -**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stat change, %",
+        "fr": "Variation de stat, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Might reduction, %",
+        "fr": "Réduction de Puissance, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Inquisitive",
+      "fr": "Curieux"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Tips experience +**5 → 35**%",
+      "fr": "Expérience des conseils +**5 → 35**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Tips experience bonus, %",
+        "fr": "Bonus d'expérience des conseils, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hobbit Adventurer",
+    "fr": "Hobbit aventurier"
+   },
+   "icon": "icons/titles/traveller.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Hobbits and Men] Damage received -**1 → 15**%",
+    "fr": "[Hobbits et Hommes] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Hobbits] HP +5"
+    ],
+    "fr": [
+     "[Hobbits] PV +5"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Ent-friend",
+      "fr": "Ami des Ents"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Speed (Ents) +**5 → 35**",
+      "fr": "[Armée] Vitesse (Ents) +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Giant Slayer",
+      "fr": "Tueur de géants"
+     },
+     "icon": "icons/skills/mumak.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Large Units +**7.1 → 50**%",
+      "fr": "[Commandant] Dégâts contre les grandes unités +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Palantír Scryer",
+    "fr": "Voyant du Palantír"
+   },
+   "icon": "icons/titles/sorcery-hands.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Self] **25**% chance of succumbing to Madness for 2 round(s) [2 Allied Units] Damage received -**1.8 → 28**% for the next 2 hit(s) (Effect modified by Focus stat)",
+    "fr": "[Soi-même] **25**% de chances de sombrer dans la Folie pendant 2 rounds. [2 unités alliées] Dégâts reçus -**1,8 → 28**% pour les 2 prochains coups (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.8",
+      "3.7",
+      "5.6",
+      "7.4",
+      "9.3",
+      "11.2",
+      "13",
+      "14.9",
+      "16.8",
+      "18.6",
+      "20.5",
+      "22.4",
+      "24.2",
+      "26.1",
+      "28"
+     ]
+    },
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "25"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Chance of succumbing to Madness reduced to 15%"
+    ],
+    "fr": [
+     "Chance de sombrer dans la Folie réduite à 15%"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Wild Magic",
+      "fr": "Magie sauvage"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **54.8 → 384**% Focus Damage (effect modified by Focus stat) [1 Allied Unit(s)] Inflicts an additional **22.8 → 160**% Focus Damage (effect modified by Focus stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **54,8 → 384**% de dégâts de Concentration (effet modifié par la Concentration). [1 unité alliée] Inflige **22,8 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Allied unit additional damage, %",
+        "fr": "Dégâts supplémentaires de l'unité alliée, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "54.8",
+        "109.7",
+        "164.5",
+        "219.4",
+        "274.2",
+        "329.1",
+        "384"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Fanaticism",
+      "fr": "Fanatisme"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Melee Units] Damage +**0.7 → 5**% each round",
+      "fr": "[Toutes les unités de mêlée] Dégâts +**0,7 → 5**% chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "0.7",
+        "1.4",
+        "2.1",
+        "2.8",
+        "3.5",
+        "4.2",
+        "5"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

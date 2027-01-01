@@ -1,0 +1,362 @@
+{
+ "slug": "gendalf-belyy",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 136.35,
+   "base": 80,
+   "per_level": 1.15
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 271.2,
+   "base": 109,
+   "per_level": 2.8
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 145.68,
+   "base": 81,
+   "per_level": 1.32
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "The White",
+    "fr": "Le Blanc"
+   },
+   "icon": "icons/titles/wizard-staff.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against 1 Enemy Target(s)] After the commander deals damage, **50**% chance of an additional Focus Damage hit of **6.6 → 100**%",
+    "fr": "[Contre 1 cible ennemie] Après que le commandant a infligé des dégâts, **50**% de chances d'une frappe supplémentaire de dégâts de Concentration de **6,6 → 100**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "const": 50
+    },
+    {
+     "label": {
+      "en": "Additional Focus Damage, %",
+      "fr": "Dégâts de Concentration supplémentaires, %"
+     },
+     "max": 100,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Magical Barrier",
+      "fr": "Barrière magique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": "Focus",
+     "rounds": null,
+     "desc": {
+      "en": "Army Defence +**3.2 → 23** during combat (effect modified by Focus stat)",
+      "fr": "Défense de l'armée +**3,2 → 23** pendant le combat (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Army Defence bonus",
+        "fr": "Bonus de défense de l'armée"
+       },
+       "max": 23,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Blindside",
+      "fr": "Attaque surprise"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": "Focus",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **16.2 → 114**% Focus Damage once and stuns for 1 round(s) (effect modified by Focus stat)",
+      "fr": "[Contre 1 unité ennemie] Inflige **16,2 → 114**% de dégâts de Concentration une fois et étourdit pendant 1 round (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "max": 114,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Wizard",
+    "fr": "Magicien"
+   },
+   "icon": "icons/titles/wizard-hat.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Round 1] [Against 2 Enemy Unit(s)] Inflicts Stun and Defence -**3.3 → 50** for 3 round(s)",
+    "fr": "[Round 1] [Contre 2 unités ennemies] Étourdit et réduit la Défense de **3,3 → 50** pendant 3 rounds"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence reduction",
+      "fr": "Réduction de défense"
+     },
+     "max": 50,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Pipe-weed Connoisseur",
+      "fr": "Connaisseur d'herbe à pipe"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**2 → 14**% and Might -**1 → 7**%",
+      "fr": "[Commandant] Concentration +**2 → 14**% et Puissance -**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stat change, %",
+        "fr": "Variation de stat, %"
+       },
+       "max": 14,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Surge",
+      "fr": "Déferlement"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "tag": "Focus",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "Deals Focus Damage twice, **21.4 → 150**% each. Each hit picks a different target",
+      "fr": "Inflige deux fois des dégâts de Concentration de **21,4 → 150**%. Chaque coup choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "max": 150,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "White Council",
+    "fr": "Conseil Blanc"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] First 3 instance(s) of damage received -**1.2 → 19**% (effect modified by Focus stat)",
+    "fr": "[Toutes les unités alliées] Les 3 premières instances de dégâts reçus -**1,2 → 19**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "max": 19,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage reduction effect triggers an additional time"
+    ],
+    "fr": [
+     "L'effet de réduction des dégâts se déclenche une fois de plus"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Champion of the Light",
+      "fr": "Champion de la Lumière"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Damage against Orcs, Uruk-hai Units and Trolls +**4 → 28**%",
+      "fr": "[Tous les alliés] Dégâts contre les Orques, les Uruk-hai et les Trolls +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 28,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "White Rider",
+    "fr": "Cavalier blanc"
+   },
+   "icon": "icons/titles/smashing-blow.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against Enemy Army] Damage received +**0.5 → 8**%, stacking each round up to **4** stacks",
+    "fr": "[Contre l'armée ennemie] Dégâts reçus +**0,5 → 8**%, cumulable à chaque round jusqu'à **4** fois"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received increase, %",
+      "fr": "Hausse des dégâts reçus, %"
+     },
+     "max": 8,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Max stacks",
+      "fr": "Cumuls max"
+     },
+     "const": 4
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Army Speed +20"
+    ],
+    "fr": [
+     "Vitesse de l'armée +20"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Horsemanship",
+      "fr": "Art de la monte"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Mounted Units] Damage dealt +**3 → 21**%",
+      "fr": "[Unités montées alliées] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renforts"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": null,
+     "rounds": "7+",
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "max": 120,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

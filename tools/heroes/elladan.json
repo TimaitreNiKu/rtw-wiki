@@ -1,0 +1,510 @@
+{
+ "slug": "elladan",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 198.9,
+   "base": 96,
+   "per_level": 2.1
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 138.6,
+   "base": 70,
+   "per_level": 1.4
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 168.38,
+   "base": 89,
+   "per_level": 1.62
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Grey Company",
+    "fr": "Compagnie grise"
+   },
+   "icon": "icons/titles/ranger.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[2 Target(s)] Deal **6.6 → 100**%-**23.3 → 350**% Physical Damage",
+    "fr": "[2 cibles] Inflige **6,6 → 100**%-**23,3 → 350**% de dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Maximum Physical Damage, %",
+      "fr": "Dégâts physiques maximum, %"
+     },
+     "values": [
+      "23.3",
+      "46.6",
+      "70",
+      "93.3",
+      "116.6",
+      "140",
+      "163.3",
+      "186.6",
+      "210",
+      "233.3",
+      "256.6",
+      "280",
+      "303.3",
+      "326.6",
+      "350"
+     ]
+    },
+    {
+     "label": {
+      "en": "Minimum Physical Damage, %",
+      "fr": "Dégâts physiques minimum, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Minimum damage increased to 150% of base"
+    ],
+    "fr": [
+     "Dégâts minimum portés à 150% de la base"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Reinforcement",
+      "fr": "Renfort"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 7 Onwards] [2 Allied Unit(s)] Recover **17.1 → 120**% HP each round",
+      "fr": "[À partir du round 7] [2 unités alliées] Récupèrent **17,1 → 120**% de PV à chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Flanking",
+      "fr": "Prise de flanc"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **68.5 → 480**% Physical Damage (prioritises Ranged units)",
+      "fr": "[Contre 1 cible ennemie] Inflige **68,5 → 480**% de dégâts physiques (vise en priorité les unités à distance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "68.5",
+        "137.1",
+        "205.7",
+        "274.2",
+        "342.8",
+        "411.4",
+        "480"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Hero",
+    "fr": "Héros"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Might +**1 → 15**% during combat",
+    "fr": "Puissance +**1 → 15**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Might bonus, %",
+      "fr": "Bonus de Puissance, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Self] Gain Stun Immunity"
+    ],
+    "fr": [
+     "[Soi-même] Immunité à l'étourdissement"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "March",
+      "fr": "Marche"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] March Speed +**3 → 21**%",
+      "fr": "[Armée] Vitesse de marche +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "March Speed bonus, %",
+        "fr": "Bonus de vitesse de marche, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Leader",
+      "fr": "Meneur"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Battle experience +**3 → 21**%",
+      "fr": "Expérience de combat +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Battle experience bonus, %",
+        "fr": "Bonus d'expérience de combat, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Half-elven",
+    "fr": "Semi-elfe"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allies] Defense and Speed +**0.6 → 10** for each allied Men present [All Allies] Damage dealt +**0.6 → 10**% for each allied Elves unit type present",
+    "fr": "[Tous les alliés] Défense et Vitesse +**0,6 → 10** pour chaque unité d'Hommes alliée présente [Tous les alliés] Dégâts infligés +**0,6 → 10**% pour chaque type d'unité d'Elfes allié présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage dealt bonus per Elves type, %",
+      "fr": "Bonus de dégâts infligés par type d'Elfes, %"
+     },
+     "values": [
+      "0.6",
+      "1.3",
+      "2",
+      "2.6",
+      "3.3",
+      "4",
+      "4.6",
+      "5.3",
+      "6",
+      "6.6",
+      "7.3",
+      "8",
+      "8.6",
+      "9.3",
+      "10"
+     ]
+    },
+    {
+     "label": {
+      "en": "Damage dealt bonus per Elves type, %",
+      "fr": "Bonus de dégâts infligés par type d'Elfes, %"
+     },
+     "values": [
+      "0.6",
+      "1.3",
+      "2",
+      "2.6",
+      "3.3",
+      "4",
+      "4.6",
+      "5.3",
+      "6",
+      "6.6",
+      "7.3",
+      "8",
+      "8.6",
+      "9.3",
+      "10"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might and Focus +10"
+    ],
+    "fr": [
+     "Puissance et Concentration +10"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Boon",
+      "fr": "Faveur"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Randomly receive one of the following buffs in battle: Physical Damage received -**2.8 → 20**% / Physical Damage +**2.8 → 20**%",
+      "fr": "[Toutes les unités alliées] Reçoivent aléatoirement l'un des bonus suivants au combat : dégâts physiques reçus -**2,8 → 20**% / dégâts physiques +**2,8 → 20**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Buff strength, %",
+        "fr": "Puissance du bonus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Coalition",
+      "fr": "Coalition"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Men] **10.7 → 75**% chance to deal highest damage [Elves] **10.7 → 75**% chance to gain Initiative",
+      "fr": "[Hommes] **10,7 → 75**% de chances d'infliger les dégâts les plus élevés [Elfes] **10,7 → 75**% de chances d'obtenir l'initiative"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Elven Rider",
+    "fr": "Cavalier elfe"
+   },
+   "icon": "icons/titles/horse.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander and all mounted units] When the allied army includes elven mounted units, Damage +**1 → 15**%",
+    "fr": "[Commandant et toutes les unités montées] Si l'armée alliée a des unités montées elfes, dégâts +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Horsemanship",
+      "fr": "Art de la monte"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Mounted Units] Damage dealt +**3 → 21**%",
+      "fr": "[Unités montées alliées] Dégâts infligés +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Vow of Protection",
+      "fr": "Serment de protection"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Speed +**4.2 → 30**, gain Initiative during combat",
+      "fr": "[Commandant] Vitesse +**4,2 → 30**, obtient l'Initiative pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

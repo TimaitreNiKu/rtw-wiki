@@ -1,0 +1,514 @@
+{
+ "slug": "aragorn-ii-korol-lyudey",
+ "ability": {
+  "en": "Leader",
+  "icon": "icons/abilities/leader.webp"
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 205.33,
+   "base": 99,
+   "per_level": 2.17
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 164.34,
+   "base": 83,
+   "per_level": 1.66
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 189,
+   "base": 91,
+   "per_level": 2
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Andúril",
+    "fr": "Andúril"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Against 2 Enemy Target(s)] Deals **20 → 300**% Physical Damage",
+    "fr": "[Contre 2 cibles ennemies] Inflige **20 → 300**% de dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "values": [
+      "20",
+      "40",
+      "60",
+      "80",
+      "100",
+      "120",
+      "140",
+      "160",
+      "180",
+      "200",
+      "220",
+      "240",
+      "260",
+      "280",
+      "300"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Cull the Weak",
+      "fr": "Éliminer les faibles"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against Enemy Target with the Lowest Defence] Deals **30 → 210**% Physical Damage",
+      "fr": "[Contre l'ennemi à la défense la plus basse] Inflige **30 → 210**% de dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "30",
+        "60",
+        "90",
+        "120",
+        "150",
+        "180",
+        "210"
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Weapons Expertise",
+      "fr": "Maîtrise des armes"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] **50**% chance of gaining Damage +**7.1 → 50**%",
+      "fr": "[Commandant] **50**% de chances d'obtenir Dégâts +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Elessar",
+    "fr": "Elessar"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[2 Allied Unit(s)] Recover **10.6 → 160**% HP and gains a **30**% chance of reactivating effect once",
+    "fr": "[2 unités alliées] Récupèrent **10,6 → 160**% de PV et ont **30**% de chances de réactiver l'effet une fois"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "10.6",
+      "21.3",
+      "32",
+      "42.6",
+      "53.3",
+      "64",
+      "74.6",
+      "85.3",
+      "96",
+      "106.6",
+      "117.3",
+      "128",
+      "138.6",
+      "149.3",
+      "160"
+     ]
+    },
+    {
+     "label": {
+      "en": "Reactivation chance, %",
+      "fr": "Chance de réactivation, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "40% chance of receiving an additional Recovery effect"
+    ],
+    "fr": [
+     "40% de chances de recevoir un effet de récupération supplémentaire"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Exorbitance",
+      "fr": "Prodigalité"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Damage +**2 → 14**%",
+      "fr": "[Toutes les unités alliées] Dégâts +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Elven Blessing",
+      "fr": "Bénédiction elfique"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "tag": "Focus",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[2 Allied Unit(s)] Recover **8.5 → 60**% HP (effect modified by Focus stat) and gain a **50**% chance of reactivating effect once",
+      "fr": "[2 unités alliées] Récupèrent **8,5 → 60**% de PV (effet modifié par la Concentration) et ont **50**% de chances de réactiver l'effet une fois"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "Reactivation chance, %",
+        "fr": "Chance de réactivation, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "Strider",
+    "fr": "Grand-Pas"
+   },
+   "icon": "icons/titles/boot.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Base stats from equipment +**2 → 30**%",
+    "fr": "Stats de base de l'équipement +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Equipment base stats bonus, %",
+      "fr": "Bonus aux stats de base de l'équipement, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Aragorn II] Ignores the race restrictions of all equipment"
+    ],
+    "fr": [
+     "[Aragorn II] Ignore les restrictions de race de tout l'équipement"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Precise Blow",
+      "fr": "Coup précis"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **40 → 280**% Physical Damage once. This damage carries the Pursuit effect",
+      "fr": "[Contre 1 unité ennemie] Inflige **40 → 280**% de dégâts physiques une fois. Ces dégâts portent l'effet de poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Raid",
+      "fr": "Raid"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Might",
+     "rounds": "1, 4, 7, 10",
+     "desc": {
+      "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **34.2 → 240**% Physical Damage once. **50**% chance to deal an additional **34.2 → 240**% damage",
+      "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **34,2 → 240**% de dégâts physiques une fois. **50**% de chances d'infliger **34,2 → 240**% de dégâts supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "34.2",
+        "68.5",
+        "102.8",
+        "137.1",
+        "171.4",
+        "205.7",
+        "240"
+       ]
+      },
+      {
+       "label": {
+        "en": "Additional damage chance, %",
+        "fr": "Chance de dégâts supplémentaires, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "King of Men",
+    "fr": "Roi des Hommes"
+   },
+   "icon": "icons/titles/crowned-king.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 5 round(s)] [Men] When affected by Stun or Madness, damage received -**6 → 90**%",
+    "fr": "[5 premiers rounds] [Hommes] Sous l'effet d'Étourdissement ou de Folie, dégâts reçus -**6 → 90**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "30",
+      "36",
+      "42",
+      "48",
+      "54",
+      "60",
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Buff persists for entire battle"
+    ],
+    "fr": [
+     "Le bonus dure tout le combat"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Return of the King",
+      "fr": "Le Retour du Roi"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Round 5 Onwards] [Aragorn II] Damage +**10 → 70**%",
+      "fr": "[À partir du round 5] [Aragorn II] Dégâts +**10 → 70**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Dúnedain Bloodline",
+      "fr": "Sang des Dúnedain"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[Men] Attack +**2** and Defense +**5 → 35** during combat",
+      "fr": "[Hommes] Attaque +**2** et Défense +**5 → 35** pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Attack bonus",
+        "fr": "Bonus d'attaque"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Defense bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

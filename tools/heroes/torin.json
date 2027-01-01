@@ -1,0 +1,393 @@
+{
+ "slug": "torin",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 223.05,
+   "base": 103,
+   "per_level": 2.45
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 141.64,
+   "base": 75,
+   "per_level": 1.36
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 140.23,
+   "base": 78,
+   "per_level": 1.27
+  }
+ ],
+ "titles": [
+  {
+   "number": 1,
+   "name": {
+    "en": "Oakenshield",
+    "fr": "Écu-de-Chêne"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 1 Enemy Target(s)] Deals **26 → 390**% damage once. Damage received by allied army units -**5**% per stack, lasting until the end of battle",
+    "fr": "[Contre 1 cible ennemie] Inflige **26 → 390**% de dégâts une fois. Dégâts reçus par l'armée alliée -**5**% par cumul, jusqu'à la fin du combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "max": 390,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Damage received reduction per stack, %",
+      "fr": "Réduction des dégâts reçus par cumul, %"
+     },
+     "const": 5
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Deliberate Strike",
+      "fr": "Frappe délibérée"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": null,
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals Physical Damage between **42.8 → 300**% (minimum) and **100 → 700**% (maximum)",
+      "fr": "[Contre 1 cible ennemie] Inflige des dégâts physiques entre **42,8 → 300**% (minimum) et **100 → 700**% (maximum)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Minimum Physical Damage, %",
+        "fr": "Dégâts physiques minimum, %"
+       },
+       "max": 300,
+       "n": 7
+      },
+      {
+       "label": {
+        "en": "Maximum Physical Damage, %",
+        "fr": "Dégâts physiques maximum, %"
+       },
+       "max": 700,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Topple",
+      "fr": "Renversement"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": "Might",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **50 → 350**% Physical Damage once. **50**% chance to Stun for 1 round(s)",
+      "fr": "[Contre 1 unité ennemie] Inflige **50 → 350**% de dégâts physiques une fois. **50**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "max": 350,
+       "n": 7
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "const": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": {
+    "en": "Revivalist",
+    "fr": "Ravivateur"
+   },
+   "icon": "icons/titles/sword-slash.webp",
+   "rounds": "1, 4, 7, 10",
+   "desc": {
+    "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **13.3 → 200**% Physical Damage and restores **6.6 → 100**% HP to 1 allied unit",
+    "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **13,3 → 200**% de dégâts physiques et rend **6,6 → 100**% de PV à 1 unité alliée"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 200,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "max": 100,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Two allied targets recover HP"
+    ],
+    "fr": [
+     "Deux cibles alliées récupèrent des PV"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Frightened",
+      "fr": "Effroi"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "tag": null,
+     "rounds": null,
+     "desc": {
+      "en": "[First 4 Round(s)] [Against 2 Enemy Unit(s)] Each round, **7.1 → 50**% chance to Stun",
+      "fr": "[4 premiers rounds] [Contre 2 unités ennemies] Chaque round, **7,1 → 50**% de chances d'étourdir"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Inspiration",
+      "fr": "Inspiration"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": "Focus",
+     "rounds": null,
+     "desc": {
+      "en": "[First 3 Round(s)] [All Allied Units] Damage +**3.2 → 23**% (effect modified by Focus stat)",
+      "fr": "[3 premiers rounds] [Toutes les unités alliées] Dégâts +**3,2 → 23**% (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "max": 23,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": {
+    "en": "King Under the Mountain",
+    "fr": "Roi sous la Montagne"
+   },
+   "icon": "icons/titles/dwarf-helm.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 1 Enemy Target(s)] Deals **14 → 210**% Physical Damage; [Dwarves] Defense +**1 → 15** (stacks up to **5** times)",
+    "fr": "[Contre 1 cible ennemie] Inflige **14 → 210**% de dégâts physiques ; [Nains] Défense +**1 → 15** (cumulable jusqu'à **5** fois)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage, %",
+      "fr": "Dégâts physiques, %"
+     },
+     "max": 210,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Defense bonus",
+      "fr": "Bonus de défense"
+     },
+     "max": 15,
+     "n": 15
+    },
+    {
+     "label": {
+      "en": "Max stacks",
+      "fr": "Cumuls max"
+     },
+     "const": 5
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Dwarves HP +2"
+    ],
+    "fr": [
+     "PV des Nains +2"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Longbeard",
+      "fr": "Barbe-Longue"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Commander",
+     "rounds": null,
+     "desc": {
+      "en": "Physical damage ignores **7.1 → 50**% of the target's Defence",
+      "fr": "Les dégâts physiques ignorent **7,1 → 50**% de la défense de la cible"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence ignored, %",
+        "fr": "Défense ignorée, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Dwarven Grit",
+      "fr": "Cran nain"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "tag": "Commander",
+     "rounds": null,
+     "desc": {
+      "en": "The first 4 skill damage instances in each battle deal +**7.1 → 50**%",
+      "fr": "Les 4 premières instances de dégâts de compétence de chaque combat infligent +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Skill damage bonus, %",
+        "fr": "Bonus de dégâts de compétence, %"
+       },
+       "max": 50,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": {
+    "en": "Kings of Durin's Folk",
+    "fr": "Rois du peuple de Durin"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Dwarves] Damage received -**1 → 15**%",
+    "fr": "[Nains alliés] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "max": 15,
+     "n": 15
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Dwarves Attack +2"
+    ],
+    "fr": [
+     "Attaque des Nains +2"
+    ]
+   },
+   "skills": [
+    {
+     "name": {
+      "en": "Well-prepared",
+      "fr": "Bien préparé"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "tag": "Melee Units",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **3 → 21**% damage",
+      "fr": "[Unités de mêlée] Touchées par une attaque normale ennemie à portée, elles ripostent pour **3 → 21**% de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Counterattack damage, %",
+        "fr": "Dégâts de riposte, %"
+       },
+       "max": 21,
+       "n": 7
+      }
+     ]
+    },
+    {
+     "name": {
+      "en": "Parry",
+      "fr": "Parade"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "tag": "Army",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Damage from melee units -**2 → 14**%",
+      "fr": "[Armée] Dégâts des unités de mêlée -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Melee damage reduction, %",
+        "fr": "Réduction des dégâts de mêlée, %"
+       },
+       "max": 14,
+       "n": 7
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

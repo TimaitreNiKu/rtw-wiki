@@ -1,0 +1,532 @@
+{
+ "slug": "falgin",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 173.83,
+   "base": 92,
+   "per_level": 1.67
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 105.98,
+   "base": 56,
+   "per_level": 1.02
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 96.75,
+   "base": 60,
+   "per_level": 0.75
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Ered Luin Expedition",
+    "fr": "Expédition des Ered Luin"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allies] Physical Damage received -**0.4 → 6**% for each allied Dwarves unit type present",
+    "fr": "[Tous les alliés] Dégâts physiques reçus -**0,4 → 6**% par type d'unité naine alliée présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "0.4",
+      "0.8",
+      "1.2",
+      "1.6",
+      "2",
+      "2.4",
+      "2.8",
+      "3.2",
+      "3.6",
+      "4",
+      "4.4",
+      "4.8",
+      "5.2",
+      "5.6",
+      "6"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Well-prepared",
+      "fr": "Bien préparé"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] When hit by enemies' normal attacks within range, perform a Counterattack that deals **3 → 21**% damage",
+      "fr": "[Unités de mêlée] Lorsqu'elles sont touchées par les attaques normales d'ennemis à portée, effectuent une contre-attaque qui inflige **3 → 21**% de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Counterattack damage, %",
+        "fr": "Dégâts de contre-attaque, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Firing Formation",
+      "fr": "Formation de tir"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee units] Damage received -**1.4 → 10**% [Ranged units] Damage dealt +**1.4 → 10**%",
+      "fr": "[Unités de mêlée] Dégâts reçus -**1,4 → 10**%. [Unités à distance] Dégâts infligés +**1,4 → 10**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      },
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Musician",
+    "fr": "Musicien"
+   },
+   "icon": "icons/titles/fiddle.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Speed +**1 → 15**% [Army] Defence +**1 → 15**%",
+    "fr": "[Armée] Vitesse +**1 → 15**%. [Armée] Défense +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats bonus",
+      "fr": "Bonus de statistiques"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Army] Attack +3"
+    ],
+    "fr": [
+     "[Armée] Attaque +3"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Relief",
+      "fr": "Soulagement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Unit with the Highest Defence] Recover **32.5 → 228**% HP (effect modified by Focus stat)",
+      "fr": "[Unité alliée à la défense la plus élevée] Récupère **32,5 → 228**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "32.5",
+        "65.1",
+        "97.7",
+        "130.2",
+        "162.8",
+        "195.4",
+        "228"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Level-headed",
+      "fr": "Sang-froid"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Allied Units] Removes one random debuff, and recovers **17.1 → 120**% HP",
+      "fr": "[Unités alliées] Retire un affaiblissement aléatoire et récupère **17,1 → 120**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "17.1",
+        "34.2",
+        "51.4",
+        "68.5",
+        "85.7",
+        "102.8",
+        "120"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Durin's Blood",
+    "fr": "Sang de Durin"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Skill damage +**2.3 → 35**% during combat",
+    "fr": "Dégâts de compétence +**2,3 → 35**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Skill damage bonus, %",
+      "fr": "Bonus de dégâts de compétence, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Whirlwind",
+      "fr": "Tourbillon"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage, prioritising melee units",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts physiques, en priorité aux unités de mêlée"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "All-In",
+      "fr": "Tout pour le tout"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **107.1 → 750**% Physical Damage. The next damage dealt by the hero is reduced by **7.1 → 50**%",
+      "fr": "Inflige **107,1 → 750**% de dégâts physiques. Les prochains dégâts infligés par le héros sont réduits de **7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "107.1",
+        "214.2",
+        "321.4",
+        "428.5",
+        "535.7",
+        "642.8",
+        "750"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage reduction, %",
+        "fr": "Réduction des prochains dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Thráin's Guards",
+    "fr": "Gardes de Thráin"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Dwarves] First 6 instance(s) of damage received -**1.3 → 20**% [Allied Dwarves] Damage dealt +**1.6 → 24**% after the previous effect expires (Effect modified by Might stat)",
+    "fr": "[Nains alliés] Les 6 premières instances de dégâts reçus -**1,3 → 20**%. [Nains alliés] Dégâts infligés +**1,6 → 24**% une fois cet effet terminé (effet modifié par la Puissance)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.6",
+      "3.2",
+      "4.8",
+      "6.4",
+      "8",
+      "9.6",
+      "11.2",
+      "12.8",
+      "14.4",
+      "16",
+      "17.6",
+      "19.2",
+      "20.8",
+      "22.4",
+      "24"
+     ]
+    },
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Defensive Stance",
+      "fr": "Posture défensive"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **40 → 280**% Physical Damage [1 Allied Melee Unit(s)] Next Damage Received -**2 → 14**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **40 → 280**% de dégâts physiques. [1 unité de mêlée alliée] Prochains dégâts reçus -**2 → 14**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received reduction, %",
+        "fr": "Réduction des prochains dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Parry",
+      "fr": "Parade"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Damage from melee units -**2 → 14**%",
+      "fr": "[Armée] Dégâts des unités de mêlée -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Melee damage reduction, %",
+        "fr": "Réduction des dégâts de mêlée, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Army"
+    }
+   ]
+  }
+ ]
+}

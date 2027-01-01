@@ -1,0 +1,474 @@
+{
+ "slug": "tranduil",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 182.16,
+   "base": 92,
+   "per_level": 1.84
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 145.68,
+   "base": 81,
+   "per_level": 1.32
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 174.24,
+   "base": 88,
+   "per_level": 1.76
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Mirkwood's Vigour",
+    "fr": "Vigueur de la Forêt Noire"
+   },
+   "icon": "icons/titles/spear-thrust.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [Against All Enemies] Deals **2.6 → 40**% Poison Damage (Continuous)",
+    "fr": "[Chaque round] [Contre tous les ennemis] Inflige **2,6 → 40**% de dégâts de poison (continus)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Poison Damage, %",
+      "fr": "Dégâts de poison, %"
+     },
+     "values": [
+      "2.6",
+      "5.3",
+      "8",
+      "10.6",
+      "13.3",
+      "16",
+      "18.6",
+      "21.3",
+      "24",
+      "26.6",
+      "29.3",
+      "32",
+      "34.6",
+      "37.3",
+      "40"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Round 5 onwards] [Against All Enemies] Receive an additional Focus Damage"
+    ],
+    "fr": [
+     "[À partir du round 5] [Contre tous les ennemis] Subissent des dégâts de Concentration supplémentaires"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Whirlwind",
+      "fr": "Tourbillon"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage, prioritising melee units",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts physiques, en priorité aux unités de mêlée"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Swing",
+      "fr": "Balayage"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.8 → 160**% Physical Damage",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,8 → 160**% de dégâts physiques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Grey Elf",
+    "fr": "Elfe gris"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Elves] **1 → 15**% chance to Avoid damage",
+    "fr": "[Elfes alliés] **1 → 15**% de chances d'éviter les dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Avoid chance, %",
+      "fr": "Chance d'esquive, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Shield Training",
+      "fr": "Entraînement au bouclier"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Ranged Units] Damage received -**2 → 14**%",
+      "fr": "[Unités à distance] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Deadeye",
+      "fr": "Œil infaillible"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Ranged Units] Damage +**3 → 21**%",
+      "fr": "[Unités à distance] Dégâts +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Heir of Greenwood the Great",
+    "fr": "Héritier de Vert-Bois-le-Grand"
+   },
+   "icon": "icons/titles/healing-crosses.webp",
+   "rounds": null,
+   "desc": {
+    "en": "After each instance of causing Physical damage, there is a **50**% chance to heal 1 allied targets (recovery rate: **4 → 60**%)",
+    "fr": "Après chaque instance de dégâts physiques infligée, **50**% de chances de soigner 1 cible alliée (taux de soin : **4 → 60**%)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "50"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Commander] Normal attack damage +10%"
+    ],
+    "fr": [
+     "[Commandant] Dégâts des attaques normales +10%"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Wrath of Mirkwood",
+      "fr": "Courroux de la Forêt Noire"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] [Each Round] First damage dealt +**5 → 35**%",
+      "fr": "[Commandant] [Chaque round] Premiers dégâts infligés +**5 → 35**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Mirkwood Ambush",
+      "fr": "Embuscade de la Forêt Noire"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "1, 4, 7, 10",
+     "desc": {
+      "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **50 → 350**% Physical Damage once or Poison Damage once",
+      "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **50 → 350**% de dégâts physiques ou de poison, une fois"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "50",
+        "100",
+        "150",
+        "200",
+        "250",
+        "300",
+        "350"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "King of the Woodland Realm",
+    "fr": "Roi du Royaume sylvestre"
+   },
+   "icon": "icons/titles/elf-king.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Elves] Damage received -**1 → 15**%",
+    "fr": "[Elfes] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[While Defending] [Elves] Damage received -22%"
+    ],
+    "fr": [
+     "[En défense] [Elfes] Dégâts reçus -22%"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Elven Leader",
+      "fr": "Chef elfe"
+     },
+     "icon": "icons/skills/ent.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] [Elves] **3.6 → 25**% chance to gain Follow-up",
+      "fr": "[Chaque round] [Elfes] **3,6 → 25**% de chances d'obtenir Poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Follow-up chance, %",
+        "fr": "Chance de poursuite, %"
+       },
+       "values": [
+        "3.6",
+        "7.1",
+        "10.7",
+        "14.3",
+        "17.9",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

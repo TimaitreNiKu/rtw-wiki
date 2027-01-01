@@ -1,0 +1,512 @@
+{
+ "slug": "drevoborod",
+ "ability": {
+  "en": "Balanced",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 338.65,
+   "base": 150,
+   "per_level": 3.85
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 174.24,
+   "base": 88,
+   "per_level": 1.76
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 16.37,
+   "base": 10,
+   "per_level": 0.13
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Eldest",
+    "fr": "L'Ancien"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Treebeard] [Every 2 Rounds] Initiates 1 normal attack that deals **160 → 300**% damage. [Target] **3.3 → 50**% chance to be stunned",
+    "fr": "[Sylvebarbe] [Tous les 2 rounds] Lance 1 attaque normale à **160 → 300**% de dégâts. [Cible] **3,3 → 50**% de chances d'être étourdie"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "160",
+      "170",
+      "180",
+      "190",
+      "200",
+      "210",
+      "220",
+      "230",
+      "240",
+      "250",
+      "260",
+      "270",
+      "280",
+      "290",
+      "300"
+     ]
+    },
+    {
+     "label": {
+      "en": "Stun chance, %",
+      "fr": "Chance d'étourdissement, %"
+     },
+     "values": [
+      "3.3",
+      "6.7",
+      "10",
+      "13.3",
+      "16.7",
+      "20",
+      "23.3",
+      "26.7",
+      "30",
+      "33.3",
+      "36.7",
+      "40",
+      "43.3",
+      "46.7",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +20"
+    ],
+    "fr": [
+     "Puissance +20"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Vengeance",
+      "fr": "Vengeance"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 5 Onwards] Deals **42.8 → 300**% Physical Damage once per round",
+      "fr": "[À partir du round 5] Inflige **42,8 → 300**% de dégâts physiques une fois par round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Contemplation",
+      "fr": "Contemplation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [Treebeard and his Units] Perform no action [Allied Units] Damage received -**12.8 → 90**%",
+      "fr": "[2 premiers rounds] [Sylvebarbe et ses unités] N'agissent pas. [Unités alliées] Dégâts reçus -**12,8 → 90**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "12.8",
+        "25.7",
+        "38.5",
+        "51.4",
+        "64.2",
+        "77.1",
+        "90"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Fangorn",
+    "fr": "Fangorn"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Treebeard] Focus +**1 → 15** (Stacks each round)",
+    "fr": "[Sylvebarbe] Concentration +**1 → 15** (cumulable chaque round)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Nature's Bounty",
+      "fr": "Générosité de la nature"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[2 Allied Unit(s)] **50**% chance of recovering **4 → 28**% HP when damage is sustained (effect modified by Focus stat)",
+      "fr": "[2 unités alliées] **50**% de chances de récupérer **4 → 28**% de PV en subissant des dégâts (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "River's Wrath",
+      "fr": "Colère de la rivière"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "6",
+     "desc": {
+      "en": "[Against All Enemies] Deals **15.1 → 106**% Focus Damage once (Effect modified by Focus stat) and imposes a **57.1 → 100**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre tous les ennemis] Inflige **15,1 → 106**% de dégâts de Concentration une fois (effet modifié par la Concentration), avec **57,1 → 100**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "15.1",
+        "30.2",
+        "45.4",
+        "60.5",
+        "75.7",
+        "90.8",
+        "106"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "57.1",
+        "64.3",
+        "71.4",
+        "78.6",
+        "85.7",
+        "92.9",
+        "100"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Shepherds of the Trees",
+    "fr": "Bergers des arbres"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Ents] Damage dealt +**2 → 30**% when battling in forests",
+    "fr": "[Tous les Ents] Dégâts infligés +**2 → 30**% en combattant en forêt"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Treebeard's damage dealt is increased"
+    ],
+    "fr": [
+     "Les dégâts infligés par Sylvebarbe augmentent"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Purity",
+      "fr": "Pureté"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] [All Allies] **14.3 → 100**% chance of removing one random debuff",
+      "fr": "[Chaque round] [Tous les alliés] **14,3 → 100**% de chances de retirer un affaiblissement au hasard"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Pacifism",
+      "fr": "Pacifisme"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied and Enemy Units] Damage -**4 → 28**%",
+      "fr": "[Unités alliées et ennemies] Dégâts -**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Wizard's Bane",
+    "fr": "Fléau du Magicien"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 2 Round(s)] Damage dealt +**2.1 → 32**% (Effect modified by Focus stat) Deals double damage when the enemy units include Uruk-hai Units",
+    "fr": "[2 premiers rounds] Dégâts infligés +**2,1 → 32**% (effet modifié par la Concentration). Dégâts doublés si l'ennemi a des unités uruk-hai"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2.1",
+      "4.2",
+      "6.4",
+      "8.5",
+      "10.6",
+      "12.8",
+      "14.9",
+      "17",
+      "19.2",
+      "21.3",
+      "23.4",
+      "25.6",
+      "27.7",
+      "29.8",
+      "32"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Ents] Siege +300"
+    ],
+    "fr": [
+     "[Ents] Siège +300"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Hobbit-friend",
+      "fr": "Ami des Hobbits"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Hobbits] Attack, Defence and Speed +**4.2 → 30**%. Gain Initiative during combat",
+      "fr": "[Hobbits] Attaque, Défense et Vitesse +**4,2 → 30**%. Obtiennent l'Initiative pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats bonus",
+        "fr": "Bonus de statistiques"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Forest Agility",
+      "fr": "Agilité forestière"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Ranged Units] **2.9 → 20**% chance to gain Follow-up each round",
+      "fr": "[Unités à distance alliées] **2,9 → 20**% de chances d'obtenir une attaque supplémentaire chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "2.9",
+        "5.7",
+        "8.6",
+        "11.4",
+        "14.3",
+        "17.1",
+        "20"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}
