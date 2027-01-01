@@ -14,8 +14,8 @@
       selects.forEach(function (s) {
         if (!ok || !s.value) return;
         var v = c.dataset[s.dataset.filter] || '';
-        if (s.dataset.filter === 'tier' || s.dataset.filter === 'rank' || s.dataset.filter === 'slot' || s.dataset.filter === 'rarity' || s.dataset.filter === 'role') ok = v === s.value;
-        else if (s.dataset.filter === 'type') ok = v.split(',').indexOf(s.value) !== -1;
+        if (s.dataset.filter === 'tier' || s.dataset.filter === 'rank' || s.dataset.filter === 'slot' || s.dataset.filter === 'rarity' || s.dataset.filter === 'role' || s.dataset.filter === 'side') ok = v === s.value;
+        else if (s.dataset.filter === 'type' || (s.dataset.filter === 'race' && s.value.length > 1)) ok = v.split(',').indexOf(s.value) !== -1;
         else ok = v.indexOf(s.value) !== -1;
       });
       c.hidden = !ok;

@@ -1,0 +1,547 @@
+{
+ "slug": "lurtts",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 259.83,
+   "base": 104,
+   "per_level": 2.67
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 50.11,
+   "base": 31,
+   "per_level": 0.39
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 141.64,
+   "base": 75,
+   "per_level": 1.36
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Pursuer",
+    "fr": "Poursuivant"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Damage dealt +**1.3 → 20**% while attacking",
+    "fr": "[Commandant] Dégâts infligés +**1,3 → 20**% en attaque"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Deepen Wounds",
+      "fr": "Plaies profondes"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage and next damage received +**3 → 21**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **42,8 → 300**% de dégâts physiques, prochains dégâts reçus +**3 → 21**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received bonus, %",
+        "fr": "Bonus de prochains dégâts reçus, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Overwhelm",
+      "fr": "Submersion"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Unit with the Lowest Defence] Deals **28.5 → 200**% Physical Damage and an additional **42.8 → 300**% Physical Damage after 1 round",
+      "fr": "[Contre l'unité à la Défense la plus basse] Inflige **28,5 → 200**% de dégâts physiques, puis **42,8 → 300**% de dégâts physiques supplémentaires après 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "28.5",
+        "57.1",
+        "85.7",
+        "114.2",
+        "142.8",
+        "171.4",
+        "200"
+       ]
+      },
+      {
+       "label": {
+        "en": "Additional damage, %",
+        "fr": "Dégâts supplémentaires, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Uruk-hai Elite",
+    "fr": "Élite uruk-hai"
+   },
+   "icon": "icons/titles/flexed-arm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Might +**0.8 → 12**% [Allied Uruk-hai and Orcs] Defense +**2 → 30** in combat",
+    "fr": "[Commandant] Puissance +**0,8 → 12**%. [Uruk-hai et Orques alliés] Défense +**2 → 30** en combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence bonus",
+      "fr": "Bonus de défense"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Might bonus, %",
+      "fr": "Bonus de Puissance, %"
+     },
+     "values": [
+      "0.8",
+      "1.6",
+      "2.4",
+      "3.2",
+      "4",
+      "4.8",
+      "5.6",
+      "6.4",
+      "7.2",
+      "8",
+      "8.8",
+      "9.6",
+      "10.4",
+      "11.2",
+      "12"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Uruk-hai Captain",
+      "fr": "Capitaine uruk-hai"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Uruk-hai] **35**% chance of recovering **14.2 → 100**% HP after dealing damage",
+      "fr": "[Uruk-hai] **35**% de chances de récupérer **14,2 → 100**% de PV après avoir infligé des dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "35"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "14.2",
+        "28.5",
+        "42.8",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Dangerous Trade",
+      "fr": "Échange dangereux"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Damage Received +**5**%, damage dealt +**4 → 28**%",
+      "fr": "[Unités alliées] Dégâts reçus +**5**%, dégâts infligés +**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "5"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Uruk-hai First-born",
+    "fr": "Premier-né des Uruk-hai"
+   },
+   "icon": "icons/titles/uruk-face.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "Deals **12 → 180**% Physical Damage three times. Each separate attack chooses a different target and causes slightly more damage",
+    "fr": "Inflige **12 → 180**% de dégâts physiques trois fois. Chaque attaque choisit une cible différente et inflige un peu plus de dégâts"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "12",
+      "24",
+      "36",
+      "48",
+      "60",
+      "72",
+      "84",
+      "96",
+      "108",
+      "120",
+      "132",
+      "144",
+      "156",
+      "168",
+      "180"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage increases with each attack"
+    ],
+    "fr": [
+     "Les dégâts augmentent à chaque attaque"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Raid",
+      "fr": "Raid"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "1, 4, 7, 10",
+     "desc": {
+      "en": "[Rush] [Against 1 Enemy Unit(s)] Deals **34.2 → 240**% Physical Damage once. **50**% chance to deal an additional **34.2 → 240**% damage",
+      "fr": "[Ruée] [Contre 1 unité ennemie] Inflige **34,2 → 240**% de dégâts physiques une fois. **50**% de chances d'infliger **34,2 → 240**% de dégâts supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Additional damage chance, %",
+        "fr": "Chance de dégâts supplémentaires, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "34.2",
+        "68.5",
+        "102.8",
+        "137.1",
+        "171.4",
+        "205.7",
+        "240"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Rush",
+      "fr": "Ruée"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "1, 3, 5, 7, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **34.2 → 240**% Physical Damage once",
+      "fr": "[Contre 1 unité ennemie] Inflige **34,2 → 240**% de dégâts physiques une fois"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "34.2",
+        "68.5",
+        "102.8",
+        "137.1",
+        "171.4",
+        "205.7",
+        "240"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The White Hand",
+    "fr": "La Main Blanche"
+   },
+   "icon": "icons/titles/white-hand.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[While Attacking] [Allied Uruk-hai] [Each Round] Physical Damage +**0.3 → 5**%",
+    "fr": "[En attaque] [Uruk-hai alliés] [Chaque round] Dégâts physiques +**0,3 → 5**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage bonus, %",
+      "fr": "Bonus de dégâts physiques, %"
+     },
+     "values": [
+      "0.3",
+      "0.6",
+      "1",
+      "1.3",
+      "1.6",
+      "2",
+      "2.3",
+      "2.6",
+      "3",
+      "3.3",
+      "3.6",
+      "4",
+      "4.3",
+      "4.6",
+      "5"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Untiring",
+      "fr": "Infatigable"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Uruk-hai] Damage received -**3 → 21**%, gain Stun Immunity",
+      "fr": "[Uruk-hai] Dégâts reçus -**3 → 21**%, immunité à l'étourdissement"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Survival Barrier",
+      "fr": "Barrière de survie"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 6] [Uruk-hai Units] Recover **64.2 → 450**% HP, but cannot recover HP again afterwards",
+      "fr": "[Round 6] [Unités uruk-hai] Récupèrent **64,2 → 450**% de PV, mais ne peuvent plus en récupérer ensuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "64.2",
+        "128.5",
+        "192.8",
+        "257.1",
+        "321.4",
+        "385.7",
+        "450"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

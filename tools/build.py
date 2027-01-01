@@ -11,7 +11,7 @@ LANGS = ["fr", "en"]
 
 T = {
  "fr": {
-  "site": "Chroniques de la Terre du Milieu", "sub": "Base de connaissances — LOTR: Rise to War · Côté du Bien",
+  "site": "Chroniques de la Terre du Milieu", "sub": "Base de connaissances — LOTR: Rise to War · Bien et Mal",
   "home": "Accueil", "heroes": "Héros", "items": "Objets", "units": "Unités",
   "tier": "Rang", "race": "Race", "role": "Rôle", "slot": "Emplacement", "rarity": "Rareté", "rank": "Grade", "type": "Type",
   "all": "Tous", "search": "Rechercher…", "results": "résultats", "none": "Aucun résultat.",
@@ -20,9 +20,9 @@ T = {
   "same_race_heroes": "Héros de la même race", "exclusive": "Exclusif à", "compat_races": "Races compatibles",
   "all_races": "Toutes les races", "stats": "Caractéristiques", "damage": "Dégâts", "hp": "Points de vie", "defense": "Défense",
   "speed": "Vitesse", "siege": "Siège", "squad": "Escouade", "unknown": "Inconnu", "faction": "Camp",
-  "good": "Bien", "neutral": "Neutre", "featured": "Héros de rang 3", "explore": "Explorer",
-  "heroes_d": "Les champions de la Lumière, du rang 1 au rang 3.", "items_d": "Armes, armures, casques et reliques.",
-  "units_d": "Troupes des peuples libres et créatures neutres.", "lang": "Langue",
+  "good": "Bien", "evil": "Mal", "featured_evil": "Héros du Mal de rang 3", "neutral": "Neutre", "featured": "Héros du Bien de rang 3", "explore": "Explorer",
+  "heroes_d": "Les champions de la Lumière et de l'Ombre, du rang 1 au rang 3.", "items_d": "Armes, armures, casques et reliques.",
+  "units_d": "Troupes des peuples libres, armées de l'Ombre et créatures neutres.", "lang": "Langue",
   "footer": "Site de fan non officiel. Images © leurs ayants droit, chargées depuis le wiki d'origine.",
   "hero_note": "Fiche en construction : statistiques détaillées et compétences à venir.",
   "tier_n": "Rang {n}", "unit_rank": "Rang {r}", "legendary": "Légendaire", "epic": "Épique", "no_role": "—",
@@ -36,7 +36,7 @@ T = {
   "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
  },
  "en": {
-  "site": "Chronicles of Middle-earth", "sub": "Knowledge base — LOTR: Rise to War · Side of the Good",
+  "site": "Chronicles of Middle-earth", "sub": "Knowledge base — LOTR: Rise to War · Good and Evil",
   "home": "Home", "heroes": "Heroes", "items": "Items", "units": "Units",
   "tier": "Tier", "race": "Race", "role": "Role", "slot": "Slot", "rarity": "Rarity", "rank": "Rank", "type": "Type",
   "all": "All", "search": "Search…", "results": "results", "none": "No results.",
@@ -45,9 +45,9 @@ T = {
   "same_race_heroes": "Heroes of the same race", "exclusive": "Exclusive to", "compat_races": "Compatible races",
   "all_races": "All races", "stats": "Statistics", "damage": "Damage", "hp": "Hit points", "defense": "Defense",
   "speed": "Speed", "siege": "Siege", "squad": "Squad", "unknown": "Unknown", "faction": "Side",
-  "good": "Good", "neutral": "Neutral", "featured": "Tier 3 heroes", "explore": "Explore",
-  "heroes_d": "The champions of the Light, from tier 1 to tier 3.", "items_d": "Weapons, armour, helms and relics.",
-  "units_d": "Troops of the free peoples and neutral creatures.", "lang": "Language",
+  "good": "Good", "evil": "Evil", "featured_evil": "Evil tier 3 heroes", "neutral": "Neutral", "featured": "Good tier 3 heroes", "explore": "Explore",
+  "heroes_d": "The champions of Light and Shadow, from tier 1 to tier 3.", "items_d": "Weapons, armour, helms and relics.",
+  "units_d": "Troops of the free peoples, armies of the Shadow and neutral creatures.", "lang": "Language",
   "footer": "Unofficial fan site. Images © their owners, loaded from the original wiki.",
   "hero_note": "Page in progress: detailed stats and skills coming soon.",
   "tier_n": "Tier {n}", "unit_rank": "Rank {r}", "legendary": "Legendary", "epic": "Epic", "no_role": "—",
@@ -64,7 +64,7 @@ T = {
 RACE_L = {
  "fr": {"Maiar": "Maiar", "Men": "Hommes", "Elves": "Elfes", "Dwarves": "Nains", "Hobbits": "Hobbits", "Orcs": "Orques",
         "Uruk-hai": "Uruk-hai", "Undead": "Morts-vivants", "Evil Men": "Hommes mauvais", "Ents": "Ents",
-        "Beasts": "Bêtes", "Dragons": "Dragons", "Ancient Spirits": "Esprits anciens"},
+        "Beasts": "Bêtes", "Dragons": "Dragons", "Ancient Spirits": "Esprits anciens", "Trolls": "Trolls"},
  "en": {},
 }
 ROLE_L = {"fr": {"Leader": "Meneur", "Support": "Soutien", "Strategist": "Stratège", "Warrior": "Guerrier", "Balanced": "Polyvalent"}, "en": {}}
@@ -80,6 +80,7 @@ def himg(slug): return f"{IMG_BASE}/heroes/{slug}.webp"
 def iimg(img): return f"{IMG_BASE}/icons/items/{img}.png"
 def uimg(slug): return f"{IMG_BASE}/icons/units/{slug}.png"
 
+def side_of(slug): return "evil" if slug in EVIL_HEROES else "good"
 def races_of(code): return [RACES[c] for c in code]
 def item_is_hero(it): return it[5].startswith("@")
 def item_heroslug(it): return it[5][1:]
@@ -161,7 +162,7 @@ def shell(ctx, title, body, desc="", active=""):
 </div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">{esc(t['footer'])}</div></footer>
-<script src="{ctx.root}assets/app.js" defer></script>
+<script src="{ctx.root}assets/app.js?v=2" defer></script>
 </body></html>"""
 
 def _fix_href(m):
@@ -187,7 +188,7 @@ def hero_card(ctx, h):
     t = T[ctx.lang]
     rl = tr(RACE_L, ctx.lang, RACES[race]); rol = tr(ROLE_L, ctx.lang, role) if role else t["no_role"]
     name = hero_name(slug, ctx.lang)
-    return f'''<a class="card hero" href="{ctx.lp}heroes/{slug}/" data-name="{esc((name + " " + h[1]).lower())}" data-tier="{tier}" data-race="{race}" data-role="{role or ''}">
+    return f'''<a class="card hero" href="{ctx.lp}heroes/{slug}/" data-name="{esc((name + " " + h[1]).lower())}" data-tier="{tier}" data-race="{race}" data-role="{role or ''}" data-side="{side_of(slug)}">
  <div class="ph">{img_tag(himg(slug), name)}{tier_badge(ctx.lang, tier)}</div>
  <div class="meta"><h3>{esc(name)}</h3><p>{esc(rl)} · {esc(rol)}</p></div></a>'''
 
@@ -213,11 +214,11 @@ def item_card(ctx, it):
 def unit_races(u): return u[3].split(",")
 RACE_TO_CODE = {v: k for k, v in RACES.items()}
 def unit_card(ctx, u):
-    name, slug, rank, race, types, *_rest = u
+    name, slug, rank, race, types, *_rest = u; camp = u[-1]
     codes = "".join(RACE_TO_CODE.get(r, "") for r in unit_races(u))
     rl = ", ".join(tr(RACE_L, ctx.lang, r) for r in unit_races(u))
     tl = ", ".join(tr(TYPE_L, ctx.lang, x) for x in types.split(","))
-    return f'''<a class="card unit" href="{ctx.lp}units/{slug}/" data-name="{esc(name.lower())}" data-rank="{rank}" data-race="{"".join(unit_races(u))}" data-type="{types}">
+    return f'''<a class="card unit" href="{ctx.lp}units/{slug}/" data-name="{esc(name.lower())}" data-rank="{rank}" data-race="{race}" data-type="{types}" data-side="{camp}">
  <div class="ico">{img_tag(uimg(slug), name)}</div>
  <div class="meta"><h3>{esc(name)}</h3><p>{T[ctx.lang]["unit_rank"].format(r=rank)} · {esc(rl)}</p><p class="s">{esc(tl)}</p></div></a>'''
 
@@ -232,20 +233,21 @@ def toolbar(ctx, selects):
 # ---- pages
 def page_home(lang):
     ctx = Ctx(lang, 1, ""); t = T[lang]
-    top = [h for h in HEROES if h[2] == 3]
-    cards = "".join(hero_card(ctx, h) for h in top)
+    cards, cards_e = ("".join(hero_card(ctx, h) for h in HEROES if h[2] == 3 and side_of(h[0]) == s) for s in ("good", "evil"))
     sec = lambda p, k, n, d, ico: f'<a class="panel" href="{ctx.lp}{p}/"><div class="big">{n}</div><h3>{t[k]}</h3><p>{d}</p><span class="go">{t["explore"]} →</span></a>'
     body = f'''<section class="hero-banner"><p class="kick">{esc(t['sub'])}</p><h1>{esc(t['site'])}</h1><p class="lead">{t['lead']}</p>{divider()}</section>
 <section class="panels">{sec("heroes","heroes",len(HEROES),t["heroes_d"],"")}{sec("items","items",len(ITEMS),t["items_d"],"")}{sec("units","units",len(UNITS),t["units_d"],"")}</section>
-<h2 class="sh">{t['featured']}</h2><div class="grid heroes">{cards}</div>'''
+<h2 class="sh">{t['featured']}</h2><div class="grid heroes">{cards}</div>
+<h2 class="sh">{t['featured_evil']}</h2><div class="grid heroes">{cards_e}</div>'''
     write(f"{lang}", shell(ctx, t["home"], body, active="home"))
 
 def page_heroes(lang):
     ctx = Ctx(lang, 2, "heroes/"); t = T[lang]
     cards = "".join(hero_card(ctx, h) for h in HEROES)
-    races = [(c, tr(RACE_L, lang, RACES[c])) for c in "MEDHAT N".replace(" ", "")]
+    races = [(c, tr(RACE_L, lang, RACES[c])) for c in "MEDHATNVOU"]
     roles = [(r, tr(ROLE_L, lang, r)) for r in ["Balanced", "Leader", "Strategist", "Support", "Warrior"]]
-    tools = toolbar(ctx, [select(t["tier"], "tier", [("3", "3"), ("2", "2"), ("1", "1")]),
+    sides = [("good", t["good"]), ("evil", t["evil"])]
+    tools = toolbar(ctx, [select(t["faction"], "side", sides), select(t["tier"], "tier", [("3", "3"), ("2", "2"), ("1", "1")]),
                           select(t["race"], "race", races), select(t["role"], "role", roles)])
     body = f'<h1 class="pt">{t["heroes"]}</h1><p class="pd">{t["heroes_d"]}</p>{tools}<div class="grid heroes" id="list">{cards}</div><p class="none" id="none" hidden>{t["none"]}</p>'
     write(f"{lang}/heroes", shell(ctx, t["heroes"], body, t["heroes_d"], "heroes"))
@@ -256,16 +258,17 @@ def page_items(lang):
     tools = toolbar(ctx, [
         select(t["slot"], "slot", [(s, tr(SLOT_L, lang, s)) for s in ["Head", "Armour", "Hand", "Accessory"]]),
         select(t["rarity"], "rarity", [("Legendary", t["legendary"]), ("Epic", t["epic"])]),
-        select(t["race"], "race", [(c, tr(RACE_L, lang, RACES[c])) for c in "AMEDHT" + "N"])])
+        select(t["race"], "race", [(c, tr(RACE_L, lang, RACES[c])) for c in "AMEDHTNVOU"])])
     body = f'<h1 class="pt">{t["items"]}</h1><p class="pd">{t["items_d"]}</p>{tools}<div class="grid items" id="list">{cards}</div><p class="none" id="none" hidden>{t["none"]}</p>'
     write(f"{lang}/items", shell(ctx, t["items"], body, t["items_d"], "items"))
 
 def page_units(lang):
     ctx = Ctx(lang, 2, "units/"); t = T[lang]
     cards = "".join(unit_card(ctx, u) for u in UNITS)
-    rng = ["Men", "Elves", "Dwarves", "Hobbits", "Ents", "Undead", "Beasts", "Dragons", "Ancient Spirits"]
+    rng = ["Men", "Elves", "Dwarves", "Hobbits", "Ents", "Evil Men", "Orcs", "Uruk-hai", "Trolls", "Undead", "Beasts", "Dragons", "Ancient Spirits"]
     types = ["Melee", "Ranged", "Cavalry", "Anti-cavalry", "Anti-ranged", "Large unit"]
-    tools = toolbar(ctx, [select(t["rank"], "rank", [(r, r) for r in ["I", "II", "III", "IV"]]),
+    sides = [("good", t["good"]), ("evil", t["evil"]), ("neutral", t["neutral"])]
+    tools = toolbar(ctx, [select(t["faction"], "side", sides), select(t["rank"], "rank", [(r, r) for r in ["I", "II", "III", "IV"]]),
                           select(t["race"], "race", [(r, tr(RACE_L, lang, r)) for r in rng]),
                           select(t["type"], "type", [(x, tr(TYPE_L, lang, x)) for x in types])])
     body = f'<h1 class="pt">{t["units"]}</h1><p class="pd">{t["units_d"]}</p>{tools}<div class="grid units" id="list">{cards}</div><p class="none" id="none" hidden>{t["none"]}</p>'
@@ -373,7 +376,7 @@ def page_hero(lang, h):
     body = f'''<a class="back" href="{ctx.lp}heroes/">{t['back_h']}</a>
 <article class="detail"><div class="portrait">{img_tag(himg(slug), name)}</div>
 <div class="info"><p class="kick">{t['tier_n'].format(n=tier)}</p><h1>{esc(name)}</h1>
-<ul class="facts"><li><span>{t['race']}</span><b>{esc(rl)}</b></li><li><span>{t['role']}</span><b>{esc(rol)}</b></li><li><span>{t['faction']}</span><b>{t['good']}</b></li></ul>
+<ul class="facts"><li><span>{t['race']}</span><b>{esc(rl)}</b></li><li><span>{t['role']}</span><b>{esc(rol)}</b></li><li><span>{t['faction']}</span><b>{t[side_of(slug)]}</b></li></ul>
 {stats_html(ctx, slug)}{'' if slug in HERO_JSON else f'<p class="note">{t["hero_note"]}</p>'}
 {f'<h2 class="sh sm">{t["signature"]}</h2><div class="sigs">{sig_html}</div>' if sig else ''}</div></article>
 {sim_html(ctx, slug)}{titles_html(ctx, slug)}{divider()}<h2 class="sh">{t['compat']}</h2>{groups}
@@ -420,7 +423,7 @@ def page_item(lang, it):
     write(f"{lang}/items/{slug}", shell(ctx, name, body, name, "items"))
 
 STATMAX = {
- "hp": max(u[7] for u in UNITS), "def": max((u[8] or 0) for u in UNITS), "spd": max(u[9] for u in UNITS), "siege": max(u[10] for u in UNITS),
+ "hp": max(u[7] for u in UNITS), "def": max((u[8] or 0) for u in UNITS), "spd": max((u[9] or 0) for u in UNITS), "siege": max((u[10] or 0) for u in UNITS),
 }
 def bar(label, val, mx):
     if val is None: return f'<div class="stat"><span>{label}</span><i class="b"><em style="width:0"></em></i><b>?</b></div>'
@@ -447,7 +450,7 @@ def page_unit(lang, u):
 
 def build():
     assert len(ITEMS) == 169, len(ITEMS)
-    assert len(HEROES) == 36 and len(UNITS) == 54, (len(HEROES), len(UNITS))
+    assert len(HEROES) == 68 and len(UNITS) == 101, (len(HEROES), len(UNITS))
     for lang in LANGS:
         shutil.rmtree(os.path.join(ROOT, lang), ignore_errors=True)
         page_home(lang); page_heroes(lang); page_items(lang); page_units(lang)

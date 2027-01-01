@@ -1,0 +1,497 @@
+{
+ "slug": "grishnak",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 72.93,
+   "base": 45,
+   "per_level": 0.57
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 199.24,
+   "base": 88,
+   "per_level": 1.76
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 164.34,
+   "base": 83,
+   "per_level": 1.66
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Assassin",
+    "fr": "Assassin"
+   },
+   "icon": "icons/titles/potion.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Poison Damage +**2 → 30**%, Physical Damage -**1.3 → 20**%",
+    "fr": "[Commandant] Dégâts de poison +**2 → 30**%, dégâts physiques -**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage reduction, %",
+      "fr": "Réduction des dégâts physiques, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Poison Damage bonus, %",
+      "fr": "Bonus de dégâts de poison, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Physical Damage cannot be decreased further."
+    ],
+    "fr": [
+     "Les dégâts physiques ne peuvent plus être réduits davantage"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Plague",
+      "fr": "Peste"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **37.1 → 260**% Poison Damage, cannot recover HP for 2 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **37,1 → 260**% de dégâts de poison ; elles ne peuvent pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Corrupting Curse",
+      "fr": "Malédiction corruptrice"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Each Round] [Against 1 Enemy Unit(s)] Deals **38 → 266**% Poison Damage (Continuous) once for 2 round(s). **30**% chance to inflict Madness",
+      "fr": "[Chaque round] [Contre 1 unité ennemie] Inflige **38 → 266**% de dégâts de poison (continus) pendant 2 rounds. **30**% de chances de provoquer la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "38",
+        "76",
+        "114",
+        "152",
+        "190",
+        "228",
+        "266"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warband Leader",
+    "fr": "Chef de bande"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] March Speed +**1 → 15**%",
+    "fr": "[Armée] Vitesse de marche +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "March Speed bonus, %",
+      "fr": "Bonus de vitesse de marche, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Acts as 2 commanders when completing tips"
+    ],
+    "fr": [
+     "Compte comme 2 commandants pour accomplir les conseils"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Logistics",
+      "fr": "Logistique"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Siege +**1 → 7**",
+      "fr": "[Armée] Siège +**1 → 7**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Siege bonus",
+        "fr": "Bonus de siège"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Collector",
+      "fr": "Collecteur"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Resources gathered +**3 → 21**%",
+      "fr": "Ressources récoltées +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Resources bonus, %",
+        "fr": "Bonus de ressources, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Survivor",
+    "fr": "Survivant"
+   },
+   "icon": "icons/titles/arrow-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Round 5 Onwards] [Allied Units] Damage received -**2 → 30**%",
+    "fr": "[À partir du round 5] [Unités alliées] Dégâts reçus -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Takes effect in round 4"
+    ],
+    "fr": [
+     "Prend effet dès le round 4"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Deftness",
+      "fr": "Adresse"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**1 → 7**% [Commander] Speed +**1 → 7**%",
+      "fr": "[Commandant] Concentration +**1 → 7**%. [Commandant] Vitesse +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats bonus",
+        "fr": "Bonus de statistiques"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Prudence",
+      "fr": "Prudence"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [All Allied Units] **7.1 → 50**% chance to Avoid damage, damage -30%",
+      "fr": "[2 premiers rounds] [Toutes les unités alliées] **7,1 → 50**% de chances d'éviter les dégâts, dégâts -30%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Interrogator",
+    "fr": "Interrogateur"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Enemies Stunned or Subject to Madness] Damage received +**6.6 → 100**% for 1 round(s)",
+    "fr": "[Ennemis étourdis ou pris de Folie] Dégâts reçus +**6,6 → 100**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Laceration",
+      "fr": "Lacération"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Target(s)] Inflicts Bleed and deals **10 → 70**% damage for 3 round(s)",
+      "fr": "[Contre 1 cible] Provoque un saignement et inflige **10 → 70**% de dégâts pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Restrain",
+      "fr": "Entrave"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] **14.3 → 100**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

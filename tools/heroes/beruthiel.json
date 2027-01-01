@@ -1,0 +1,479 @@
+{
+ "slug": "beruthiel",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 32.25,
+   "base": 20,
+   "per_level": 0.25
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 222.33,
+   "base": 91,
+   "per_level": 2.17
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 48.09,
+   "base": 28,
+   "per_level": 0.41
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Queen of Gondor",
+    "fr": "Reine du Gondor"
+   },
+   "icon": "icons/titles/woman-profile.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Men and Evil Men] Damage received -**1 → 15**%",
+    "fr": "[Hommes et Hommes mauvais] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Exile",
+      "fr": "Exil"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [Against 2 Enemy Target(s)] **14.3 → 100**% chance to inflict Stun [Allied Units] **2.9 → 20**% chance to inflict Madness",
+      "fr": "[2 premiers rounds] [Contre 2 cibles ennemies] **14,3 → 100**% de chances d'étourdir. [Unités alliées] **2,9 → 20**% de chances de sombrer dans la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "2.9",
+        "5.7",
+        "8.6",
+        "11.4",
+        "14.3",
+        "17.1",
+        "20"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Boon",
+      "fr": "Faveur"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allied Units] Randomly receive one of the following buffs in battle: Physical Damage received -**2.8 → 20**% / Physical Damage +**2.8 → 20**%",
+      "fr": "[Toutes les unités alliées] Reçoivent aléatoirement l'un des bonus suivants au combat : dégâts physiques reçus -**2,8 → 20**% / dégâts physiques +**2,8 → 20**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Buff strength, %",
+        "fr": "Puissance du bonus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Watcher",
+    "fr": "Guetteuse"
+   },
+   "icon": "icons/titles/sorcery-hands.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against All Enemies] Defence -**1.5 → 23**% (effect modified by Focus stat)",
+    "fr": "[Contre tous les ennemis] Défense -**1,5 → 23**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence reduction",
+      "fr": "Réduction de défense"
+     },
+     "values": [
+      "1.5",
+      "3",
+      "4.6",
+      "6.1",
+      "7.6",
+      "9.2",
+      "10.7",
+      "12.2",
+      "13.8",
+      "15.3",
+      "16.8",
+      "18.4",
+      "19.9",
+      "21.4",
+      "23"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Espionage",
+      "fr": "Espionnage"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Enemy Unit with the Highest Attack] Deals the lowest possible damage [Against Enemy Unit with the Highest Defence] Defence -**4.2 → 30** for 2 round(s)",
+      "fr": "[Contre l'unité ennemie à l'Attaque la plus élevée] Elle inflige les dégâts les plus faibles possibles. [Contre l'unité ennemie à la Défense la plus élevée] Défense -**4,2 → 30** pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Astonish",
+      "fr": "Stupeur"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Enemy Commander] **7.1 → 50**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre le commandant ennemi] **7,1 → 50**% de chances de l'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "7.1",
+        "14.3",
+        "21.4",
+        "28.6",
+        "35.7",
+        "42.9",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Black Númenórean",
+    "fr": "Númenóréen noir"
+   },
+   "icon": "icons/titles/dark-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks inflict an additional **10 → 150**% Focus Damage",
+    "fr": "[Commandant] Les attaques normales infligent **10 → 150**% de dégâts de Concentration supplémentaires"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] HP +2"
+    ],
+    "fr": [
+     "[Hommes mauvais] PV +2"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Dark Mantle",
+      "fr": "Manteau sombre"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against All Enemies] Physical Damage received +**2 → 14**%",
+      "fr": "[Contre tous les ennemis] Dégâts physiques reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Black Arts",
+      "fr": "Magie noire"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.2 → 156**% Focus Damage (effect modified by Focus stat), cannot recover HP for 1 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,2 → 156**% de dégâts de Concentration (effet modifié par la Concentration) ; elles ne peuvent pas récupérer de PV pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "22.2",
+        "44.5",
+        "66.8",
+        "89.1",
+        "111.4",
+        "133.7",
+        "156"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Queen of Hatred",
+    "fr": "Reine de la haine"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied and Enemy Men] Damage received +**0.9 → 14**% (Effect modified by Focus stat)",
+    "fr": "[Hommes alliés et ennemis] Dégâts reçus +**0,9 → 14**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "0.9",
+      "1.8",
+      "2.8",
+      "3.7",
+      "4.6",
+      "5.6",
+      "6.5",
+      "7.4",
+      "8.4",
+      "9.3",
+      "10.2",
+      "11.2",
+      "12.1",
+      "13",
+      "14"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Affects Evil Men"
+    ],
+    "fr": [
+     "Affecte aussi les Hommes mauvais"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Plague",
+      "fr": "Peste"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **37.1 → 260**% Poison Damage, cannot recover HP for 2 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **37,1 → 260**% de dégâts de poison ; elles ne peuvent pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Master of Mischief",
+      "fr": "Maître des méfaits"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Inflicts Madness, Defense -**5 → 35** for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] Provoque la Folie, Défense -**5 → 35** pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

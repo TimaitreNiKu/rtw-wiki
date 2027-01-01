@@ -1,0 +1,537 @@
+{
+ "slug": "khaldun",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 202.55,
+   "base": 82,
+   "per_level": 1.95
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 115.39,
+   "base": 61,
+   "per_level": 1.11
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 133.37,
+   "base": 78,
+   "per_level": 1.13
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Experienced Warrior",
+    "fr": "Guerrier aguerri"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal Attack Damage +**4 → 60**%",
+    "fr": "[Commandant] Dégâts des attaques normales +**4 → 60**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Self] Damage against Melee units +10%"
+    ],
+    "fr": [
+     "[Soi-même] Dégâts contre les unités de mêlée +10%"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Hunt Down",
+      "fr": "Traque"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "2, 2, 2, 2, 2, 2, 2",
+     "desc": {
+      "en": "[After the Commander Attacks] [Against Enemy Target] Damage dealt +**1.6 → 11.2**% (effect modified by Might stat) for **2** round(s), up to **2** stack(s)",
+      "fr": "[Après l'attaque du commandant] [Contre la cible] Dégâts infligés +**1,6 → 11,2**% (effet modifié par la Puissance) pendant **2** rounds, jusqu'à **2** cumuls"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.6",
+        "3.2",
+        "4.8",
+        "6.4",
+        "8",
+        "9.6",
+        "11.2"
+       ]
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Collaboration",
+      "fr": "Collaboration"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **17.8 → 125**% Physical Damage",
+      "fr": "[Commandant] Les attaques normales infligent **17,8 → 125**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "17.8",
+        "35.7",
+        "53.5",
+        "71.4",
+        "89.2",
+        "107.1",
+        "125"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Easterling",
+    "fr": "Oriental"
+   },
+   "icon": "icons/titles/helm-profile.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks cause enemy stats -**1.3 → 20**% for 1 round(s)",
+    "fr": "[Commandant] Les attaques normales réduisent les statistiques ennemies de **1,3 → 20**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats reduction",
+      "fr": "Réduction de statistiques"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Evil Alliance",
+      "fr": "Alliance maléfique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men and Orcs] Damage received -**2 → 14**%",
+      "fr": "[Hommes mauvais et Orques] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Iron Guard",
+      "fr": "Garde de fer"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "**50**% chance of reducing Physical Damage received by **4.2 → 30**%",
+      "fr": "**50**% de chances de réduire les dégâts physiques reçus de **4,2 → 30**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Physical Damage reduction, %",
+        "fr": "Réduction des dégâts physiques, %"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Speardancer",
+    "fr": "Danseur à la lance"
+   },
+   "icon": "icons/titles/spear-swirl.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 1 Enemy Target(s)] Deals **10 → 150**% Physical Damage, then inflicts **10 → 150**% Poison Damage (Continuous) every round for 1 round(s)",
+    "fr": "[Contre 1 cible ennemie] Inflige **10 → 150**% de dégâts physiques, puis **10 → 150**% de dégâts de poison (continus) chaque round pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    },
+    {
+     "label": {
+      "en": "Poison Damage, %",
+      "fr": "Dégâts de poison, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Poison effect extends by 1 round"
+    ],
+    "fr": [
+     "Poison prolongé de 1 round"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Envenom",
+      "fr": "Envenimer"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **10.7 → 75**% Poison Damage",
+      "fr": "[Commandant] Les attaques normales infligent **10,7 → 75**% de dégâts de poison supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Brawler",
+      "fr": "Bagarreur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Melee units +**3.5 → 25**%",
+      "fr": "[Commandant] Dégâts contre les unités de mêlée +**3,5 → 25**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3.5",
+        "7.1",
+        "10.7",
+        "14.2",
+        "17.8",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Marshal of the East-Mark",
+    "fr": "Maréchal de la Marche de l'Est"
+   },
+   "icon": "icons/titles/arrow-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Melee Units] **50**% chance of reducing Damage Received by **2 → 30**%",
+    "fr": "[Unités de mêlée] **50**% de chances de réduire les dégâts reçus de **2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "50"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Tribal Tactics",
+      "fr": "Tactiques tribales"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men] **3.6 → 25**% chance to gain Follow-up",
+      "fr": "[Hommes mauvais] **3,6 → 25**% de chances d'obtenir une attaque supplémentaire"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "3.6",
+        "7.1",
+        "10.7",
+        "14.3",
+        "17.9",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Quicksand",
+      "fr": "Sables mouvants"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Damage received +**2.8 → 20**%, **10**% chance to inflict Stun each round",
+      "fr": "[Contre 2 unités ennemies] Dégâts reçus +**2,8 → 20**%, **10**% de chances de les étourdir chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "10"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "slug": "gotmog",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 154.44,
+   "base": 78,
+   "per_level": 1.56
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 201.29,
+   "base": 93,
+   "per_level": 2.21
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 82.36,
+   "base": 51,
+   "per_level": 0.64
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Overlord",
+    "fr": "Suzerain"
+   },
+   "icon": "icons/titles/charging-warrior.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[1 Allied Targets] Deal one instance of Physical Damage (**30**%). [Targets' next instance of damage] +**2.6 → 40**% (modified by Focus)",
+    "fr": "[1 cible alliée] Inflige une instance de dégâts physiques (**30**%). [Prochaine instance de dégâts de la cible] +**2,6 → 40**% (modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Next damage bonus, %",
+      "fr": "Bonus de prochains dégâts, %"
+     },
+     "values": [
+      "2.6",
+      "5.3",
+      "8",
+      "10.6",
+      "13.3",
+      "16",
+      "18.6",
+      "21.3",
+      "24",
+      "26.6",
+      "29.3",
+      "32",
+      "34.6",
+      "37.3",
+      "40"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Phalanx",
+      "fr": "Phalange"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] Physical Damage received -**2 → 14**%",
+      "fr": "[Unités de mêlée] Dégâts physiques reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Fortify",
+      "fr": "Fortification"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Defending] Physical damage received by allied units -**2.5 → 18**%",
+      "fr": "[En défense] Dégâts physiques reçus par les unités alliées -**2,5 → 18**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "2.5",
+        "5.1",
+        "7.7",
+        "10.2",
+        "12.8",
+        "15.4",
+        "18"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Second-in-Command",
+    "fr": "Second"
+   },
+   "icon": "icons/titles/smashing-blow.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**1 → 15** [Allied Melee Units] Damage dealt +**1 → 15**% during combat",
+    "fr": "[Commandant] Concentration +**1 → 15**. [Unités de mêlée alliées] Dégâts infligés +**1 → 15**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Defence +**5 → 35**",
+      "fr": "[Armée] Défense +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Anticipation",
+      "fr": "Anticipation"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Unit with the Lowest Defense] **10.7 → 75**% chance to Avoid all damage from the next **4** attack(s)",
+      "fr": "[Unité alliée à la Défense la plus basse] **10,7 → 75**% de chances d'éviter tous les dégâts des **4** prochaines attaques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Attacks",
+        "fr": "Attaques"
+       },
+       "values": [
+        "4"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The Crippled",
+    "fr": "L'Estropié"
+   },
+   "icon": "icons/titles/scarred-orc.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Each attack has a **4 → 60**% chance to cause maximum damage [Commander] Normal attack damage -**6 → 90**%",
+    "fr": "[Toutes les unités alliées] Chaque attaque a **4 → 60**% de chances d'infliger les dégâts maximaux. [Commandant] Dégâts des attaques normales -**6 → 90**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    },
+    {
+     "label": {
+      "en": "Normal attack damage reduction, %",
+      "fr": "Réduction des dégâts des attaques normales, %"
+     },
+     "values": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "30",
+      "36",
+      "42",
+      "48",
+      "54",
+      "60",
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Reduces Debuff Effects"
+    ],
+    "fr": [
+     "Réduit le malus"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Heavily Wounded",
+      "fr": "Grièvement blessé"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **70 → 490**% Physical Damage. The target cannot recover HP for 2 round(s)",
+      "fr": "Inflige **70 → 490**% de dégâts physiques. La cible ne peut pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "70",
+        "140",
+        "210",
+        "280",
+        "350",
+        "420",
+        "490"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Resupply",
+      "fr": "Ravitaillement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[2 Allied Unit(s)] Recover **4 → 28**% HP each round (effect modified by Focus stat)",
+      "fr": "[2 unités alliées] Récupèrent **4 → 28**% de PV chaque round (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Morgul Lieutenant",
+    "fr": "Lieutenant de Morgul"
+   },
+   "icon": "icons/titles/bloody-fangs.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 3 Round(s)] [Orcs and Trolls] Damage dealt +**4 → 60**%",
+    "fr": "[3 premiers rounds] [Orques et Trolls] Dégâts infligés +**4 → 60**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Effect extends by 1 round"
+    ],
+    "fr": [
+     "Effet prolongé de 1 round"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Grond",
+      "fr": "Grond"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Siege +**4 → 28**",
+      "fr": "[Armée] Siège +**4 → 28**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Siege bonus",
+        "fr": "Bonus de siège"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Orcish Warlord",
+      "fr": "Seigneur de guerre orque"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Orcs] Speed +**2 → 14** and damage received -**2 → 14**%",
+      "fr": "[Orques] Vitesse +**2 → 14** et dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

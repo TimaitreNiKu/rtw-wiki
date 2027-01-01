@@ -1,0 +1,522 @@
+{
+ "slug": "khamul",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 183.24,
+   "base": 97,
+   "per_level": 1.76
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 207.16,
+   "base": 92,
+   "per_level": 1.84
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 170.95,
+   "base": 95,
+   "per_level": 1.55
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Shadow of the East",
+    "fr": "Ombre de l'Est"
+   },
+   "icon": "icons/titles/target-hit.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 1 Enemy Target(s)] Deals **20 → 300**% Focus Damage once",
+    "fr": "[Contre 1 cible ennemie] Inflige **20 → 300**% de dégâts de Concentration une fois"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "20",
+      "40",
+      "60",
+      "80",
+      "100",
+      "120",
+      "140",
+      "160",
+      "180",
+      "200",
+      "220",
+      "240",
+      "260",
+      "280",
+      "300"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Prioritises enemy unit with the highest Defence"
+    ],
+    "fr": [
+     "Vise en priorité l'unité ennemie à la Défense la plus élevée"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Poison Damage",
+      "fr": "Dégâts de poison"
+     },
+     "icon": "icons/skills/skeleton-warrior.webp",
+     "rounds": "1",
+     "desc": {
+      "en": "[Rush] [Against 1 Enemy Unit(s)] Causes the target(s) to suffer **21.4 → 150**% Poison Damage (Continuous) once each round. This damage carries the Pursuit effect",
+      "fr": "[Ruée] [Contre 1 unité ennemie] La cible subit **21,4 → 150**% de dégâts de poison (continus) chaque round. Ces dégâts portent l'effet de poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "21.4",
+        "42.8",
+        "64.2",
+        "85.7",
+        "107.1",
+        "128.5",
+        "150"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Dreadful Presence",
+      "fr": "Présence terrifiante"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 3 Enemy Target(s)] Deals **13.7 → 96**% Focus Damage (effect modified by Focus stat) and can only cause minimum damage for the next 1 round(s)",
+      "fr": "[Contre 3 cibles ennemies] Inflige **13,7 → 96**% de dégâts de Concentration (effet modifié par la Concentration) ; elles n'infligent que des dégâts minimaux pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "13.7",
+        "27.4",
+        "41.1",
+        "54.8",
+        "68.5",
+        "82.2",
+        "96"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Second-in-Command",
+    "fr": "Second"
+   },
+   "icon": "icons/titles/smashing-blow.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**1 → 15** [Allied Melee Units] Damage dealt +**1 → 15**% during combat",
+    "fr": "[Commandant] Concentration +**1 → 15**. [Unités de mêlée alliées] Dégâts infligés +**1 → 15**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Defence +**5 → 35**",
+      "fr": "[Armée] Défense +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Anticipation",
+      "fr": "Anticipation"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Unit with the Lowest Defense] **10.7 → 75**% chance to Avoid all damage from the next **4** attack(s)",
+      "fr": "[Unité alliée à la Défense la plus basse] **10,7 → 75**% de chances d'éviter tous les dégâts des **4** prochaines attaques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Attacks",
+        "fr": "Attaques"
+       },
+       "values": [
+        "4"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ringwraith",
+    "fr": "Spectre de l'Anneau"
+   },
+   "icon": "icons/titles/hooded-wraith.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against All Enemies] Burn, Poison and Focus Damage received +**2 → 30**%",
+    "fr": "[Contre tous les ennemis] Dégâts de brûlure, de poison et de Concentration reçus +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Morgul Poison",
+      "fr": "Poison de Morgul"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] Normal attacks inflict **10 → 70**% Poison Damage (Continuous) for 2 round(s) (stacks up to 2 times)",
+      "fr": "[Chaque round] Les attaques normales infligent **10 → 70**% de dégâts de poison (continus) pendant 2 rounds (jusqu'à 2 cumuls)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Nazgûl Screech",
+      "fr": "Cri du Nazgûl"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 1] [Against 2 Enemy Unit(s)] **14.3 → 100**% chance of inflicting Stun and inflicts **23.4 → 164**% Focus Damage (Continuous) once after the Stun effect ends (Effect modified by Focus stat)",
+      "fr": "[1er round] [Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir, puis **23,4 → 164**% de dégâts de Concentration (continus) une fois l'étourdissement terminé (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "23.4",
+        "46.8",
+        "70.2",
+        "93.7",
+        "117.1",
+        "140.5",
+        "164"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The Black Easterling",
+    "fr": "L'Oriental noir"
+   },
+   "icon": "icons/titles/longsword.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Against 2 Enemy Target(s)] Defence and Speed -**2 → 30** [2 Allied Unit(s)] Defence and Speed +**2 → 30** for 1 round(s)",
+    "fr": "[Contre 2 cibles ennemies] Défense et Vitesse -**2 → 30**. [2 unités alliées] Défense et Vitesse +**2 → 30** pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Defence and Speed",
+      "fr": "Défense et Vitesse"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Hamstring",
+      "fr": "Coup au jarret"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Defence and Speed -**1 → 7**% every round",
+      "fr": "[Contre 2 cibles ennemies] Défense et Vitesse -**1 → 7**% chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats reduction",
+        "fr": "Réduction de statistiques"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Black Rider",
+      "fr": "Cavalier noir"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Mounted Units] Immune to Madness, Physical Damage +**0.9 → 6.5**% upon inflicting Physical damage (Can stack up to **3** times)",
+      "fr": "[Unités montées] Immunité à la Folie, dégâts physiques +**0,9 → 6,5**% après avoir infligé des dégâts physiques (jusqu'à **3** cumuls)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "0.9",
+        "1.8",
+        "2.7",
+        "3.7",
+        "4.6",
+        "5.5",
+        "6.5"
+       ]
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "3"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "slug": "cestaro",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 76.16,
+   "base": 35,
+   "per_level": 0.84
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 259.75,
+   "base": 100,
+   "per_level": 2.75
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 109.94,
+   "base": 58,
+   "per_level": 1.06
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Spell Seeker",
+    "fr": "Chercheur de sorts"
+   },
+   "icon": "icons/titles/flame.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**4 → 60** [Commander] Might -**2 → 30**",
+    "fr": "[Commandant] Concentration +**4 → 60**. [Commandant] Puissance -**2 → 30**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    },
+    {
+     "label": {
+      "en": "Might reduction, %",
+      "fr": "Réduction de Puissance, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Soul Siphon",
+      "fr": "Siphon d'âme"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Deals **8.5 → 60**% Focus Damage (Effect modified by Focus stat) [2 Allied Unit(s)] Recover **8.5 → 60**% HP (Effect modified by Focus stat)",
+      "fr": "[Contre 2 unités ennemies] Inflige **8,5 → 60**% de dégâts de Concentration (effet modifié par la Concentration). [2 unités alliées] Récupèrent **8,5 → 60**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Plague",
+      "fr": "Peste"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **37.1 → 260**% Poison Damage, cannot recover HP for 2 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **37,1 → 260**% de dégâts de poison ; elles ne peuvent pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The Evocator",
+    "fr": "L'Évocateur"
+   },
+   "icon": "icons/titles/skeleton-warrior.webp",
+   "rounds": "7",
+   "desc": {
+    "en": "[Round 7] [All Allied Undead] Recovers **25.3 → 380**% HP (Effect modified by Focus stat). Unaffected by HP recovery debuffs",
+    "fr": "[Round 7] [Tous les morts-vivants alliés] Récupèrent **25,3 → 380**% de PV (effet modifié par la Concentration). Insensible aux effets qui réduisent les soins"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "25.3",
+      "50.6",
+      "76",
+      "101.3",
+      "126.6",
+      "152",
+      "177.3",
+      "202.6",
+      "228",
+      "253.3",
+      "278.6",
+      "304",
+      "329.3",
+      "354.6",
+      "380"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Necromancy",
+      "fr": "Nécromancie"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Commanders] Focus Damage dealt and Healing Effects +**1 → 7**% for each allied Undead unit type present",
+      "fr": "[Commandants alliés] Dégâts de Concentration infligés et soins +**1 → 7**% par type d'unité de morts-vivants alliée présent"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bonus, %",
+        "fr": "Bonus, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Chilling Edge",
+      "fr": "Tranchant glacial"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Drains **20 → 140** Focus from the enemy Commander. This effect decays each round",
+      "fr": "Draine **20 → 140** de Concentration au commandant ennemi. Cet effet s'atténue chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus drained",
+        "fr": "Concentration drainée"
+       },
+       "values": [
+        "20",
+        "40",
+        "60",
+        "80",
+        "100",
+        "120",
+        "140"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ringwraith",
+    "fr": "Spectre de l'Anneau"
+   },
+   "icon": "icons/titles/hooded-wraith.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against All Enemies] Burn, Poison and Focus Damage received +**2 → 30**%",
+    "fr": "[Contre tous les ennemis] Dégâts de brûlure, de poison et de Concentration reçus +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Morgul Poison",
+      "fr": "Poison de Morgul"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] Normal attacks inflict **10 → 70**% Poison Damage (Continuous) for 2 round(s) (stacks up to 2 times)",
+      "fr": "[Chaque round] Les attaques normales infligent **10 → 70**% de dégâts de poison (continus) pendant 2 rounds (jusqu'à 2 cumuls)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Nazgûl Screech",
+      "fr": "Cri du Nazgûl"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 1] [Against 2 Enemy Unit(s)] **14.3 → 100**% chance of inflicting Stun and inflicts **23.4 → 164**% Focus Damage (Continuous) once after the Stun effect ends (Effect modified by Focus stat)",
+      "fr": "[1er round] [Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir, puis **23,4 → 164**% de dégâts de Concentration (continus) une fois l'étourdissement terminé (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "23.4",
+        "46.8",
+        "70.2",
+        "93.7",
+        "117.1",
+        "140.5",
+        "164"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of the West",
+    "fr": "Seigneur de l'Ouest"
+   },
+   "icon": "icons/titles/dark-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Commander] [Each Round] Deals **12.6 → 190**% Focus Damage once, but will no longer launch normal attacks (Effect modified by Focus stat)",
+    "fr": "[Commandant allié] [Chaque round] Inflige **12,6 → 190**% de dégâts de Concentration une fois, mais ne lance plus d'attaques normales (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "12.6",
+      "25.3",
+      "38",
+      "50.6",
+      "63.3",
+      "76",
+      "88.6",
+      "101.3",
+      "114",
+      "126.6",
+      "139.3",
+      "152",
+      "164.6",
+      "177.3",
+      "190"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Boggle",
+      "fr": "Effarement"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **18.2 → 128**% Focus Damage (effect modified by Focus stat), next Damage Received +**2.4 → 16.8**% (effect modified by Focus stat)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **18,2 → 128**% de dégâts de Concentration (effet modifié par la Concentration), prochains dégâts reçus +**2,4 → 16,8**% (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Next damage received bonus, %",
+        "fr": "Bonus de prochains dégâts reçus, %"
+       },
+       "values": [
+        "2.4",
+        "4.8",
+        "7.2",
+        "9.6",
+        "12",
+        "14.4",
+        "16.8"
+       ]
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "18.2",
+        "36.5",
+        "54.8",
+        "73.1",
+        "91.4",
+        "109.7",
+        "128"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Dreadful Presence",
+      "fr": "Présence terrifiante"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 3 Enemy Target(s)] Deals **13.7 → 96**% Focus Damage (effect modified by Focus stat) and can only cause minimum damage for the next 1 round(s)",
+      "fr": "[Contre 3 cibles ennemies] Inflige **13,7 → 96**% de dégâts de Concentration (effet modifié par la Concentration) ; elles n'infligent que des dégâts minimaux pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "13.7",
+        "27.4",
+        "41.1",
+        "54.8",
+        "68.5",
+        "82.2",
+        "96"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  }
+ ]
+}

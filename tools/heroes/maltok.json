@@ -1,0 +1,504 @@
+{
+ "slug": "maltok",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 128.7,
+   "base": 65,
+   "per_level": 1.3
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 147.44,
+   "base": 71,
+   "per_level": 1.56
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 182.16,
+   "base": 92,
+   "per_level": 1.84
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Pursuer",
+    "fr": "Poursuivant"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Damage dealt +**1.3 → 20**% while attacking",
+    "fr": "[Commandant] Dégâts infligés +**1,3 → 20**% en attaque"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Deepen Wounds",
+      "fr": "Plaies profondes"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage and next damage received +**3 → 21**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **42,8 → 300**% de dégâts physiques, prochains dégâts reçus +**3 → 21**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received bonus, %",
+        "fr": "Bonus de prochains dégâts reçus, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Overwhelm",
+      "fr": "Submersion"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Unit with the Lowest Defence] Deals **28.5 → 200**% Physical Damage and an additional **42.8 → 300**% Physical Damage after 1 round",
+      "fr": "[Contre l'unité à la Défense la plus basse] Inflige **28,5 → 200**% de dégâts physiques, puis **42,8 → 300**% de dégâts physiques supplémentaires après 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "28.5",
+        "57.1",
+        "85.7",
+        "114.2",
+        "142.8",
+        "171.4",
+        "200"
+       ]
+      },
+      {
+       "label": {
+        "en": "Additional damage, %",
+        "fr": "Dégâts supplémentaires, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Easterling",
+    "fr": "Oriental"
+   },
+   "icon": "icons/titles/helm-profile.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks cause enemy stats -**1.3 → 20**% for 1 round(s)",
+    "fr": "[Commandant] Les attaques normales réduisent les statistiques ennemies de **1,3 → 20**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats reduction",
+      "fr": "Réduction de statistiques"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Evil Alliance",
+      "fr": "Alliance maléfique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men and Orcs] Damage received -**2 → 14**%",
+      "fr": "[Hommes mauvais et Orques] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Iron Guard",
+      "fr": "Garde de fer"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "**50**% chance of reducing Physical Damage received by **4.2 → 30**%",
+      "fr": "**50**% de chances de réduire les dégâts physiques reçus de **4,2 → 30**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Physical Damage reduction, %",
+        "fr": "Réduction des dégâts physiques, %"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Interrogator",
+    "fr": "Interrogateur"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Enemies Stunned or Subject to Madness] Damage received +**6.6 → 100**% for 1 round(s)",
+    "fr": "[Ennemis étourdis ou pris de Folie] Dégâts reçus +**6,6 → 100**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Laceration",
+      "fr": "Lacération"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Target(s)] Inflicts Bleed and deals **10 → 70**% damage for 3 round(s)",
+      "fr": "[Contre 1 cible] Provoque un saignement et inflige **10 → 70**% de dégâts pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Restrain",
+      "fr": "Entrave"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] **14.3 → 100**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warg Trainer",
+    "fr": "Dresseur de wargs"
+   },
+   "icon": "icons/titles/bloody-fangs.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allies with Wargs] Damage dealt +**2 → 30**%",
+    "fr": "[Alliés avec des wargs] Dégâts infligés +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Wargs] Immune to Madness"
+    ],
+    "fr": [
+     "[Wargs] Immunité à la Folie"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Warg Healing",
+      "fr": "Soin des wargs"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 5] [Allied Units with Wargs] Recover **22.8 → 160**% HP (effect modified by Focus stat)",
+      "fr": "[Round 5] [Unités alliées avec des wargs] Récupèrent **22,8 → 160**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Beast Taming",
+      "fr": "Domptage des bêtes"
+     },
+     "icon": "icons/skills/eagle.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Units with Wargs] Defence +**5.7 → 40**",
+      "fr": "[Unités avec des wargs] Défense +**5,7 → 40**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5.7",
+        "11.4",
+        "17.1",
+        "22.8",
+        "28.5",
+        "34.2",
+        "40"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

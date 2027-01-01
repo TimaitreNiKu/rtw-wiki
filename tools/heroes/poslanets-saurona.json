@@ -1,0 +1,479 @@
+{
+ "slug": "poslanets-saurona",
+ "ability": {
+  "en": "Balanced",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 61.52,
+   "base": 38,
+   "per_level": 0.48
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 207.31,
+   "base": 100,
+   "per_level": 2.19
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 168.22,
+   "base": 81,
+   "per_level": 1.78
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Black Númenórean",
+    "fr": "Númenóréen noir"
+   },
+   "icon": "icons/titles/dark-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks inflict an additional **10 → 150**% Focus Damage",
+    "fr": "[Commandant] Les attaques normales infligent **10 → 150**% de dégâts de Concentration supplémentaires"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] HP +2"
+    ],
+    "fr": [
+     "[Hommes mauvais] PV +2"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Dark Mantle",
+      "fr": "Manteau sombre"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against All Enemies] Physical Damage received +**2 → 14**%",
+      "fr": "[Contre tous les ennemis] Dégâts physiques reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Black Arts",
+      "fr": "Magie noire"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.2 → 156**% Focus Damage (effect modified by Focus stat), cannot recover HP for 1 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,2 → 156**% de dégâts de Concentration (effet modifié par la Concentration) ; elles ne peuvent pas récupérer de PV pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "22.2",
+        "44.5",
+        "66.8",
+        "89.1",
+        "111.4",
+        "133.7",
+        "156"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Harbinger of Darkness",
+    "fr": "Messager des ténèbres"
+   },
+   "icon": "icons/titles/screaming-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 2 Round(s)] [Allied and Enemy Units] Damage -**5 → 75**%",
+    "fr": "[2 premiers rounds] [Unités alliées et ennemies] Dégâts -**5 → 75**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage reduction, %",
+      "fr": "Réduction des dégâts, %"
+     },
+     "values": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55",
+      "60",
+      "65",
+      "70",
+      "75"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Effect extended to 3 rounds"
+    ],
+    "fr": [
+     "Effet prolongé à 3 rounds"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Master of Mischief",
+      "fr": "Maître des méfaits"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Inflicts Madness, Defense -**5 → 35** for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] Provoque la Folie, Défense -**5 → 35** pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Enfeeble",
+      "fr": "Affaiblissement"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemies affected by Madness] Damage received +**5.7 → 40**%",
+      "fr": "[Contre les ennemis sous l'effet de la Folie] Dégâts reçus +**5,7 → 40**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received increase, %",
+        "fr": "Augmentation des dégâts reçus, %"
+       },
+       "values": [
+        "5.7",
+        "11.4",
+        "17.1",
+        "22.8",
+        "28.5",
+        "34.2",
+        "40"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Messenger",
+    "fr": "Émissaire"
+   },
+   "icon": "icons/titles/grinning-mouth.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 5 Round(s)] [Against Enemy Commander] Normal Attack Damage -**6 → 90**%",
+    "fr": "[5 premiers rounds] [Contre le commandant ennemi] Dégâts des attaques normales -**6 → 90**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Normal attack damage reduction, %",
+      "fr": "Réduction des dégâts des attaques normales, %"
+     },
+     "values": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "30",
+      "36",
+      "42",
+      "48",
+      "54",
+      "60",
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage- effect persists for entire battle"
+    ],
+    "fr": [
+     "La réduction de dégâts dure tout le combat"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Shutdown",
+      "fr": "Neutralisation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Commander] Might and Focus -**4.2 → 30** during combat",
+      "fr": "[Commandant ennemi] Puissance et Concentration -**4,2 → 30** pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats reduction",
+        "fr": "Réduction de statistiques"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Disruption",
+      "fr": "Perturbation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Enemy Commander] **10.7 → 75**% chance to inflict Silence for 1 round(s)",
+      "fr": "[Contre le commandant ennemi] **10,7 → 75**% de chances de le réduire au Silence pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Silence chance, %",
+        "fr": "Chance de Silence, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lieutenant of Barad-dûr",
+    "fr": "Lieutenant de Barad-dûr"
+   },
+   "icon": "icons/titles/fortress.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs and Trolls] Damage dealt +**1.6 → 25**%",
+    "fr": "[Orques et Trolls] Dégâts infligés +**1,6 → 25**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.6",
+      "3.3",
+      "5",
+      "6.6",
+      "8.3",
+      "10",
+      "11.6",
+      "13.3",
+      "15",
+      "16.6",
+      "18.3",
+      "20",
+      "21.6",
+      "23.3",
+      "25"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Orcish Warlord",
+      "fr": "Seigneur de guerre orque"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Orcs] Speed +**2 → 14** and damage received -**2 → 14**%",
+      "fr": "[Orques] Vitesse +**2 → 14** et dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Dishearten",
+      "fr": "Découragement"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Damage -**3 → 21**%",
+      "fr": "[Unités ennemies] Dégâts -**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

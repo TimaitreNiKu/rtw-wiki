@@ -1,0 +1,544 @@
+{
+ "slug": "sanind",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 168.3,
+   "base": 85,
+   "per_level": 1.7
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 221.48,
+   "base": 98,
+   "per_level": 2.52
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 147.58,
+   "base": 78,
+   "per_level": 1.42
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Dagorlad Tactics",
+    "fr": "Tactiques de Dagorlad"
+   },
+   "icon": "icons/titles/bloody-fangs.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Evil Men] Damage received -**1 → 15**% for each allied Orcs unit type present",
+    "fr": "[Hommes mauvais] Dégâts reçus -**1 → 15**% par type d'unité orque alliée présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] Defense +10",
+     "[Orcs] Defense +10"
+    ],
+    "fr": [
+     "[Hommes mauvais] Défense +10 ; [Orques] Défense +10"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Defensive Stance",
+      "fr": "Posture défensive"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **40 → 280**% Physical Damage [1 Allied Melee Unit(s)] Next Damage Received -**2 → 14**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **40 → 280**% de dégâts physiques. [1 unité de mêlée alliée] Prochains dégâts reçus -**2 → 14**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received reduction, %",
+        "fr": "Réduction des prochains dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Whip Lash",
+      "fr": "Coup de fouet"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[1 Allied Unit(s)] Deals **30**% damage and the target's next attack deals +**10 → 70**% damage",
+      "fr": "[1 unité alliée] Subit **30**% de dégâts, puis sa prochaine attaque inflige +**10 → 70**% de dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Next attack damage bonus, %",
+        "fr": "Bonus de dégâts de la prochaine attaque, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Haradric Tactics",
+    "fr": "Tactiques haradriques"
+   },
+   "icon": "icons/titles/haradrim.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs] Damage dealt +**2 → 30**% for each allied Evil Men unit type present",
+    "fr": "[Orques] Dégâts infligés +**2 → 30**% par type d'unité d'Hommes mauvais alliée présent"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] Attack +2",
+     "[Orcs] Attack +1"
+    ],
+    "fr": [
+     "[Hommes mauvais] Attaque +2 ; [Orques] Attaque +1"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Inspiration",
+      "fr": "Inspiration"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 3 Round(s)] [All Allied Units] Damage +**3.2 → 23**% (effect modified by Focus stat)",
+      "fr": "[3 premiers rounds] [Toutes les unités alliées] Dégâts +**3,2 → 23**% (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3.2",
+        "6.5",
+        "9.8",
+        "13.1",
+        "16.4",
+        "19.7",
+        "23"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Feint",
+      "fr": "Feinte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] For each 4 instances of damage dealt, all units' next damage +**5 → 35**%",
+      "fr": "[Commandant] Toutes les 4 instances de dégâts infligées, prochains dégâts de toutes les unités +**5 → 35**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Panther Leader",
+    "fr": "Meneur de panthères"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allies] **30**% chance to deal **6 → 90**% Poison Damage when the allied army includes Beasts. Target cannot recover HP. Lasts 1 round(s)",
+    "fr": "[Tous les alliés] **30**% de chances d'infliger **6 → 90**% de dégâts de poison si l'armée alliée contient des Bêtes. La cible ne peut pas récupérer de PV. Dure 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Poison Damage, %",
+      "fr": "Dégâts de poison, %"
+     },
+     "values": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "30",
+      "36",
+      "42",
+      "48",
+      "54",
+      "60",
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Beasts] HP +5%"
+    ],
+    "fr": [
+     "[Bêtes] PV +5%"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Espionage",
+      "fr": "Espionnage"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Enemy Unit with the Highest Attack] Deals the lowest possible damage [Against Enemy Unit with the Highest Defence] Defence -**4.2 → 30** for 2 round(s)",
+      "fr": "[Contre l'unité ennemie à l'Attaque la plus élevée] Elle inflige les dégâts les plus faibles possibles. [Contre l'unité ennemie à la Défense la plus élevée] Défense -**4,2 → 30** pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Great Bash",
+      "fr": "Grand fracas"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[3 Target(s)] Inflicts Bleed and takes **10 → 70**% damage for 2 round(s)",
+      "fr": "[3 cibles] Provoque un saignement qui inflige **10 → 70**% de dégâts pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sunlands Tactician",
+    "fr": "Tacticien des Terres du Soleil"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Activates different effects based on the amount of allied unit types present: There are 2 unit types: **25**% chance to deal **6 → 90**% additional Physical Damage after allied units attack. There are 3 unit types: [Each Round] [All Allies] **25**% chance to recover **4.6 → 70**% HP",
+    "fr": "Effets selon le nombre de types d'unités alliées présents. Avec 2 types : **25**% de chances d'infliger **6 → 90**% de dégâts physiques supplémentaires après l'attaque des unités alliées. Avec 3 types : [Chaque round] [Tous les alliés] **25**% de chances de récupérer **4,6 → 70**% de PV"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "25"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Additional damage, %",
+      "fr": "Dégâts supplémentaires, %"
+     },
+     "values": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "30",
+      "36",
+      "42",
+      "48",
+      "54",
+      "60",
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+     ]
+    },
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "4.6",
+      "9.3",
+      "14",
+      "18.6",
+      "23.3",
+      "28",
+      "32.6",
+      "37.3",
+      "42",
+      "46.6",
+      "51.3",
+      "56",
+      "60.6",
+      "65.3",
+      "70"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Quicksand",
+      "fr": "Sables mouvants"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Damage received +**2.8 → 20**%, **10**% chance to inflict Stun each round",
+      "fr": "[Contre 2 unités ennemies] Dégâts reçus +**2,8 → 20**%, **10**% de chances de les étourdir chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "10"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Reserves",
+      "fr": "Réserves"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Unit(s)] Recovers **8.5 → 60**% HP for the first 5 instance(s) of damage taken",
+      "fr": "[Unités alliées] Récupèrent **8,5 → 60**% de PV pour les 5 premières instances de dégâts subies"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

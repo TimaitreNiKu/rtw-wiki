@@ -1,0 +1,539 @@
+{
+ "slug": "shagrat",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 189,
+   "base": 91,
+   "per_level": 2
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 91.89,
+   "base": 37,
+   "per_level": 0.61
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 66.36,
+   "base": 35,
+   "per_level": 0.64
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "The Reckless",
+    "fr": "L'Imprudent"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [Commander] Damage dealt +**2 → 30**%, **10**% chance of succumbing to Madness",
+    "fr": "[Chaque round] [Commandant] Dégâts infligés +**2 → 30**%, **10**% de chances de sombrer dans la Folie"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "10"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Break Defences",
+      "fr": "Brise-défense"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **37.1 → 260**% Physical Damage, Defence -**4.2 → 30**% for 1 round(s)",
+      "fr": "[Contre 1 cible ennemie] Inflige **37,1 → 260**% de dégâts physiques, Défense -**4,2 → 30**% pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      },
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Topple",
+      "fr": "Renversement"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **50 → 350**% Physical Damage once. **50**% chance to Stun for 1 round(s)",
+      "fr": "[Contre 1 unité ennemie] Inflige **50 → 350**% de dégâts physiques une fois. **50**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "50",
+        "100",
+        "150",
+        "200",
+        "250",
+        "300",
+        "350"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Captor",
+    "fr": "Geôlier"
+   },
+   "icon": "icons/titles/shackles.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Against 1 Enemy Unit(s)] Inflicts Stun, damage received -**54.1 → 25**% for 1 round(s)",
+    "fr": "[Contre 1 unité ennemie] L'étourdit, dégâts reçus -**54,1 → 25**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "54.1",
+      "52",
+      "50",
+      "47.9",
+      "45.8",
+      "43.7",
+      "41.6",
+      "39.5",
+      "37.5",
+      "35.4",
+      "33.3",
+      "31.2",
+      "29.1",
+      "27",
+      "25"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Effect extended to 2 rounds"
+    ],
+    "fr": [
+     "Effet prolongé à 2 rounds"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Heavily Wounded",
+      "fr": "Grièvement blessé"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "Deals **70 → 490**% Physical Damage. The target cannot recover HP for 2 round(s)",
+      "fr": "Inflige **70 → 490**% de dégâts physiques. La cible ne peut pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "70",
+        "140",
+        "210",
+        "280",
+        "350",
+        "420",
+        "490"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Laceration",
+      "fr": "Lacération"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Target(s)] Inflicts Bleed and deals **10 → 70**% damage for 3 round(s)",
+      "fr": "[Contre 1 cible] Provoque un saignement et inflige **10 → 70**% de dégâts pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Watchman of Cirith Ungol",
+    "fr": "Sentinelle de Cirith Ungol"
+   },
+   "icon": "icons/titles/watchtower.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs] Damage +**2 → 30**%, has a **30**% chance of succumbing to Madness each round",
+    "fr": "[Orques] Dégâts +**2 → 30**%, avec **30**% de chances de sombrer dans la Folie chaque round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Orcs] Immune to Madness"
+    ],
+    "fr": [
+     "[Orques] Immunité à la Folie"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Enrage",
+      "fr": "Rage"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[All Allied Units] **30**% chance of succumbing to Madness, damage +**8.5 → 60**% for 1 round(s)",
+      "fr": "[Toutes les unités alliées] **30**% de chances de sombrer dans la Folie, dégâts +**8,5 → 60**% pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Corrupting Curse",
+      "fr": "Malédiction corruptrice"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Each Round] [Against 1 Enemy Unit(s)] Deals **38 → 266**% Poison Damage (Continuous) once for 2 round(s). **30**% chance to inflict Madness",
+      "fr": "[Chaque round] [Contre 1 unité ennemie] Inflige **38 → 266**% de dégâts de poison (continus) pendant 2 rounds. **30**% de chances de provoquer la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "38",
+        "76",
+        "114",
+        "152",
+        "190",
+        "228",
+        "266"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Cirith Ungol Garrison",
+    "fr": "Garnison de Cirith Ungol"
+   },
+   "icon": "icons/titles/arrow-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[While defending] [Allied Units] Damage Received -**1.3 → 20**%",
+    "fr": "[En défense] [Unités alliées] Dégâts reçus -**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Uruk-hai Captain",
+      "fr": "Capitaine uruk-hai"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Uruk-hai] **35**% chance of recovering **14.2 → 100**% HP after dealing damage",
+      "fr": "[Uruk-hai] **35**% de chances de récupérer **14,2 → 100**% de PV après avoir infligé des dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "35"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "14.2",
+        "28.5",
+        "42.8",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Defence +**5 → 35**",
+      "fr": "[Armée] Défense +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

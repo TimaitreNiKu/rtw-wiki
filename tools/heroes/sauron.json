@@ -1,0 +1,504 @@
+{
+ "slug": "sauron",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 134.78,
+   "base": 75,
+   "per_level": 1.22
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 284.55,
+   "base": 115,
+   "per_level": 2.95
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 110,
+   "base": 61,
+   "per_level": 1
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "The Deceiver",
+    "fr": "Le Trompeur"
+   },
+   "icon": "icons/titles/fair-face.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Enemy Units] Damage received +**0.8 → 12**% (effect modified by Focus stat)",
+    "fr": "[Unités ennemies] Dégâts reçus +**0,8 → 12**% (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "0.8",
+      "1.6",
+      "2.4",
+      "3.2",
+      "4",
+      "4.8",
+      "5.6",
+      "6.4",
+      "7.2",
+      "8",
+      "8.8",
+      "9.6",
+      "10.4",
+      "11.2",
+      "12"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Enfeeble",
+      "fr": "Affaiblissement"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemies affected by Madness] Damage received +**5.7 → 40**%",
+      "fr": "[Contre les ennemis sous l'effet de la Folie] Dégâts reçus +**5,7 → 40**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received increase, %",
+        "fr": "Augmentation des dégâts reçus, %"
+       },
+       "values": [
+        "5.7",
+        "11.4",
+        "17.1",
+        "22.8",
+        "28.5",
+        "34.2",
+        "40"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Ring of Terror",
+      "fr": "Anneau de terreur"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander and Units] Each round, **10 → 70**% chance to inflict Madness",
+      "fr": "[Contre le commandant et les unités ennemis] Chaque round, **10 → 70**% de chances d'infliger la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of Gifts",
+    "fr": "Seigneur des Dons"
+   },
+   "icon": "icons/titles/ring-hand.webp",
+   "rounds": null,
+   "desc": {
+    "en": "Base stats from equipment +**2 → 30**%",
+    "fr": "Statistiques de base de l'équipement +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Equipment stats bonus, %",
+      "fr": "Bonus de statistiques d'équipement, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Trembling Strike",
+      "fr": "Frappe tremblante"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **13.4 → 94**% Focus Damage (effect modified by Focus stat)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **13,4 → 94**% de dégâts de Concentration (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "13.4",
+        "26.8",
+        "40.2",
+        "53.7",
+        "67.1",
+        "80.5",
+        "94"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Black Arts",
+      "fr": "Magie noire"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.2 → 156**% Focus Damage (effect modified by Focus stat), cannot recover HP for 1 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,2 → 156**% de dégâts de Concentration (effet modifié par la Concentration) ; elles ne peuvent pas récupérer de PV pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "22.2",
+        "44.5",
+        "66.8",
+        "89.1",
+        "111.4",
+        "133.7",
+        "156"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Gorthaur",
+    "fr": "Gorthaur"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Enemies] Focus Damage Received +**1.6 → 25**%",
+    "fr": "[Tous les ennemis] Dégâts de Concentration reçus +**1,6 → 25**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage received bonus, %",
+      "fr": "Bonus de dégâts de Concentration reçus, %"
+     },
+     "values": [
+      "1.6",
+      "3.3",
+      "5",
+      "6.6",
+      "8.3",
+      "10",
+      "11.6",
+      "13.3",
+      "15",
+      "16.6",
+      "18.3",
+      "20",
+      "21.6",
+      "23.3",
+      "25"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +20"
+    ],
+    "fr": [
+     "Concentration +20"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Soul Siphon",
+      "fr": "Siphon d'âme"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Deals **8.5 → 60**% Focus Damage (Effect modified by Focus stat) [2 Allied Unit(s)] Recover **8.5 → 60**% HP (Effect modified by Focus stat)",
+      "fr": "[Contre 2 unités ennemies] Inflige **8,5 → 60**% de dégâts de Concentration (effet modifié par la Concentration). [2 unités alliées] Récupèrent **8,5 → 60**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Overload",
+      "fr": "Surcharge"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against 3 Enemy Unit(s)] Damage dealt +**5**%, but receives **4.8 → 34**% Focus Damage (Continuous) once each round (Effect modified by Focus stat). This damage carries the Pursuit effect",
+      "fr": "[Contre 3 unités ennemies] Dégâts infligés +**5**%, mais elles subissent **4,8 → 34**% de dégâts de Concentration (continus) chaque round (effet modifié par la Concentration). Ces dégâts portent l'effet de poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "5"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "4.8",
+        "9.7",
+        "14.5",
+        "19.4",
+        "24.2",
+        "29.1",
+        "34"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The Enemy",
+    "fr": "L'Ennemi"
+   },
+   "icon": "icons/titles/fiery-eye.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against Enemy Commander] Might, Focus and Speed -**2 → 30**%",
+    "fr": "[Contre le commandant ennemi] Puissance, Concentration et Vitesse -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats reduction",
+      "fr": "Réduction de statistiques"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Self] Stun Immune"
+    ],
+    "fr": [
+     "[Soi-même] Immunité à l'étourdissement"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Dazzle",
+      "fr": "Éblouissement"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against Enemy Commander] **14.3 → 100**% chance to inflict Stun for 2 round(s)",
+      "fr": "[Contre le commandant ennemi] **14,3 → 100**% de chances d'étourdir pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Confusion",
+      "fr": "Confusion"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander] Focus -**4 → 28** each round, **4.3 → 30**% chance to inflict Silence",
+      "fr": "[Contre le commandant ennemi] Concentration -**4 → 28** chaque round, **4,3 → 30**% de chances de le réduire au Silence"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus reduction",
+        "fr": "Réduction de Concentration"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Silence chance, %",
+        "fr": "Chance de Silence, %"
+       },
+       "values": [
+        "4.3",
+        "8.6",
+        "12.9",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

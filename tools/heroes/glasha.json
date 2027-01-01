@@ -1,0 +1,497 @@
+{
+ "slug": "glasha",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 80.87,
+   "base": 50,
+   "per_level": 0.63
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 230.74,
+   "base": 95,
+   "per_level": 2.26
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 110.88,
+   "base": 56,
+   "per_level": 1.12
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Assassin",
+    "fr": "Assassin"
+   },
+   "icon": "icons/titles/potion.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Poison Damage +**2 → 30**%, Physical Damage -**1.3 → 20**%",
+    "fr": "[Commandant] Dégâts de poison +**2 → 30**%, dégâts physiques -**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage reduction, %",
+      "fr": "Réduction des dégâts physiques, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    },
+    {
+     "label": {
+      "en": "Poison Damage bonus, %",
+      "fr": "Bonus de dégâts de poison, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Physical Damage cannot be decreased further."
+    ],
+    "fr": [
+     "Les dégâts physiques ne peuvent plus être réduits davantage"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Plague",
+      "fr": "Peste"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **37.1 → 260**% Poison Damage, cannot recover HP for 2 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **37,1 → 260**% de dégâts de poison ; elles ne peuvent pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Corrupting Curse",
+      "fr": "Malédiction corruptrice"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Each Round] [Against 1 Enemy Unit(s)] Deals **38 → 266**% Poison Damage (Continuous) once for 2 round(s). **30**% chance to inflict Madness",
+      "fr": "[Chaque round] [Contre 1 unité ennemie] Inflige **38 → 266**% de dégâts de poison (continus) pendant 2 rounds. **30**% de chances de provoquer la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "38",
+        "76",
+        "114",
+        "152",
+        "190",
+        "228",
+        "266"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Messenger",
+    "fr": "Émissaire"
+   },
+   "icon": "icons/titles/grinning-mouth.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 5 Round(s)] [Against Enemy Commander] Normal Attack Damage -**6 → 90**%",
+    "fr": "[5 premiers rounds] [Contre le commandant ennemi] Dégâts des attaques normales -**6 → 90**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Normal attack damage reduction, %",
+      "fr": "Réduction des dégâts des attaques normales, %"
+     },
+     "values": [
+      "6",
+      "12",
+      "18",
+      "24",
+      "30",
+      "36",
+      "42",
+      "48",
+      "54",
+      "60",
+      "66",
+      "72",
+      "78",
+      "84",
+      "90"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage- effect persists for entire battle"
+    ],
+    "fr": [
+     "La réduction de dégâts dure tout le combat"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Shutdown",
+      "fr": "Neutralisation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Commander] Might and Focus -**4.2 → 30** during combat",
+      "fr": "[Commandant ennemi] Puissance et Concentration -**4,2 → 30** pendant le combat"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats reduction",
+        "fr": "Réduction de statistiques"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Disruption",
+      "fr": "Perturbation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Enemy Commander] **10.7 → 75**% chance to inflict Silence for 1 round(s)",
+      "fr": "[Contre le commandant ennemi] **10,7 → 75**% de chances de le réduire au Silence pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Silence chance, %",
+        "fr": "Chance de Silence, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "The White Hand",
+    "fr": "La Main Blanche"
+   },
+   "icon": "icons/titles/white-hand.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[While Attacking] [Allied Uruk-hai] [Each Round] Physical Damage +**0.3 → 5**%",
+    "fr": "[En attaque] [Uruk-hai alliés] [Chaque round] Dégâts physiques +**0,3 → 5**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Physical Damage bonus, %",
+      "fr": "Bonus de dégâts physiques, %"
+     },
+     "values": [
+      "0.3",
+      "0.6",
+      "1",
+      "1.3",
+      "1.6",
+      "2",
+      "2.3",
+      "2.6",
+      "3",
+      "3.3",
+      "3.6",
+      "4",
+      "4.3",
+      "4.6",
+      "5"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Untiring",
+      "fr": "Infatigable"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Uruk-hai] Damage received -**3 → 21**%, gain Stun Immunity",
+      "fr": "[Uruk-hai] Dégâts reçus -**3 → 21**%, immunité à l'étourdissement"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Survival Barrier",
+      "fr": "Barrière de survie"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 6] [Uruk-hai Units] Recover **64.2 → 450**% HP, but cannot recover HP again afterwards",
+      "fr": "[Round 6] [Unités uruk-hai] Récupèrent **64,2 → 450**% de PV, mais ne peuvent plus en récupérer ensuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "64.2",
+        "128.5",
+        "192.8",
+        "257.1",
+        "321.4",
+        "385.7",
+        "450"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Crebain of Mount Fang",
+    "fr": "Crébain du Mont Croc"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[First 3 Round(s)] [All Enemies] Damage dealt -**1.8 → 28**% (Effect modified by Speed stat)",
+    "fr": "[3 premiers rounds] [Tous les ennemis] Dégâts infligés -**1,8 → 28**% (effet modifié par la Vitesse)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage reduction, %",
+      "fr": "Réduction des dégâts, %"
+     },
+     "values": [
+      "1.8",
+      "3.7",
+      "5.6",
+      "7.4",
+      "9.3",
+      "11.2",
+      "13",
+      "14.9",
+      "16.8",
+      "18.6",
+      "20.5",
+      "22.4",
+      "24.2",
+      "26.1",
+      "28"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Hamstring",
+      "fr": "Coup au jarret"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Defence and Speed -**1 → 7**% every round",
+      "fr": "[Contre 2 cibles ennemies] Défense et Vitesse -**1 → 7**% chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats reduction",
+        "fr": "Réduction de statistiques"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Ravens' Feast",
+      "fr": "Festin des corbeaux"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 3 Round(s)] [All Enemies] Damage received +**2.2 → 16**% (Effect modified by Speed stat)",
+      "fr": "[3 premiers rounds] [Tous les ennemis] Dégâts reçus +**2,2 → 16**% (effet modifié par la Vitesse)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2.2",
+        "4.5",
+        "6.8",
+        "9.1",
+        "11.4",
+        "13.7",
+        "16"
+       ]
+      }
+     ],
+     "tag": "Speed"
+    }
+   ]
+  }
+ ]
+}

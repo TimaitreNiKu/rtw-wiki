@@ -1,0 +1,497 @@
+{
+ "slug": "sharku",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 97.18,
+   "base": 57,
+   "per_level": 0.82
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 189.42,
+   "base": 87,
+   "per_level": 1.58
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 174.24,
+   "base": 88,
+   "per_level": 1.76
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Arsonist",
+    "fr": "Incendiaire"
+   },
+   "icon": "icons/titles/dark-bolt.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks inflict **106.6 → 200**% Burn Damage",
+    "fr": "[Commandant] Les attaques normales infligent **106,6 → 200**% de dégâts de brûlure"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Burn Damage, %",
+      "fr": "Dégâts de brûlure, %"
+     },
+     "values": [
+      "106.6",
+      "113.3",
+      "120",
+      "126.6",
+      "133.3",
+      "140",
+      "146.6",
+      "153.3",
+      "160",
+      "166.6",
+      "173.3",
+      "180",
+      "186.6",
+      "193.3",
+      "200"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Normal attacks inflict Burn Damage twice, dealing less damage with each successive hit"
+    ],
+    "fr": [
+     "Les attaques normales infligent deux fois des dégâts de brûlure, plus faibles à chaque coup"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Arson",
+      "fr": "Incendie"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **18.5 → 130**% Burn Damage twice. Each separate attack chooses a different target",
+      "fr": "[Contre 2 cibles ennemies] Inflige **18,5 → 130**% de dégâts de brûlure deux fois. Chaque attaque choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "18.5",
+        "37.1",
+        "55.7",
+        "74.2",
+        "92.8",
+        "111.4",
+        "130"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Fuel Oil",
+      "fr": "Huile inflammable"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against All Enemies] Burn Damage received +**2.8 → 20**%",
+      "fr": "[Contre tous les ennemis] Dégâts de brûlure reçus +**2,8 → 20**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Burn Damage received bonus, %",
+        "fr": "Bonus de dégâts de brûlure reçus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warband Leader",
+    "fr": "Chef de bande"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] March Speed +**1 → 15**%",
+    "fr": "[Armée] Vitesse de marche +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "March Speed bonus, %",
+      "fr": "Bonus de vitesse de marche, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Acts as 2 commanders when completing tips"
+    ],
+    "fr": [
+     "Compte comme 2 commandants pour accomplir les conseils"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Logistics",
+      "fr": "Logistique"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Siege +**1 → 7**",
+      "fr": "[Armée] Siège +**1 → 7**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Siege bonus",
+        "fr": "Bonus de siège"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Collector",
+      "fr": "Collecteur"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Resources gathered +**3 → 21**%",
+      "fr": "Ressources récoltées +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Resources bonus, %",
+        "fr": "Bonus de ressources, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Conspirator",
+    "fr": "Conspirateur"
+   },
+   "icon": "icons/titles/poison-skull.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Poison and Burn Damage +**2.3 → 35**%, Physical Damage -**1.3 → 20**%",
+    "fr": "[Commandant] Dégâts de poison et de brûlure +**2,3 → 35**%, dégâts physiques -**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Poison and Burn bonus, %",
+      "fr": "Bonus de poison et de brûlure, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    },
+    {
+     "label": {
+      "en": "Physical Damage reduction, %",
+      "fr": "Réduction des dégâts physiques, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Commander] Physical Damage cannot be decreased further"
+    ],
+    "fr": [
+     "[Commandant] Les dégâts physiques ne peuvent plus être réduits davantage"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Treason",
+      "fr": "Trahison"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 4 round(s)] [Against 2 Enemy Unit(s)] **14.3 → 100**% chance of succumbing to Madness each round",
+      "fr": "[4 premiers rounds] [Contre 2 unités ennemies] **14,3 → 100**% de chances de les faire sombrer dans la Folie chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Trickery",
+      "fr": "Fourberie"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **60 → 420**% Physical Damage once. **50**% chance to inflict Madness for 1 round(s)",
+      "fr": "[Contre 1 unité ennemie] Inflige **60 → 420**% de dégâts physiques une fois, avec **50**% de chances de provoquer la Folie pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "60",
+        "120",
+        "180",
+        "240",
+        "300",
+        "360",
+        "420"
+       ]
+      },
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warg Trainer",
+    "fr": "Dresseur de wargs"
+   },
+   "icon": "icons/titles/bloody-fangs.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allies with Wargs] Damage dealt +**2 → 30**%",
+    "fr": "[Alliés avec des wargs] Dégâts infligés +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Wargs] Immune to Madness"
+    ],
+    "fr": [
+     "[Wargs] Immunité à la Folie"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Warg Healing",
+      "fr": "Soin des wargs"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 5] [Allied Units with Wargs] Recover **22.8 → 160**% HP (effect modified by Focus stat)",
+      "fr": "[Round 5] [Unités alliées avec des wargs] Récupèrent **22,8 → 160**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Beast Taming",
+      "fr": "Domptage des bêtes"
+     },
+     "icon": "icons/skills/eagle.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Units with Wargs] Defence +**5.7 → 40**",
+      "fr": "[Unités avec des wargs] Défense +**5,7 → 40**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5.7",
+        "11.4",
+        "17.1",
+        "22.8",
+        "28.5",
+        "34.2",
+        "40"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

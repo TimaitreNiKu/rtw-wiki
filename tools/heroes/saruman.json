@@ -1,0 +1,514 @@
+{
+ "slug": "saruman",
+ "ability": {
+  "en": "Balanced",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 127.92,
+   "base": 75,
+   "per_level": 1.08
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 243.73,
+   "base": 108,
+   "per_level": 2.77
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 72.93,
+   "base": 45,
+   "per_level": 0.57
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Of Many Colours",
+    "fr": "Multicolore"
+   },
+   "icon": "icons/titles/dark-bolts.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "Deals **6.5 → 98**% Focus Damage (effect modified by Focus stat), **6.5 → 98**% Burn Damage (effect modified by Focus stat) and **6.5 → 98**% Poison Damage (effect modified by Focus stat). The target of each instance of damage is chosen randomly",
+    "fr": "Inflige **6,5 → 98**% de dégâts de Concentration, **6,5 → 98**% de dégâts de brûlure et **6,5 → 98**% de dégâts de poison (effets modifiés par la Concentration). La cible de chaque instance de dégâts est choisie au hasard"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "6.5",
+      "13",
+      "19.6",
+      "26.1",
+      "32.6",
+      "39.2",
+      "45.7",
+      "52.2",
+      "58.8",
+      "65.3",
+      "71.8",
+      "78.4",
+      "84.9",
+      "91.4",
+      "98"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Focus Discharge",
+      "fr": "Décharge de Concentration"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "6",
+     "desc": {
+      "en": "[Against 3 Enemy Target(s)] Deals **36 → 252**% Focus Damage (effect modified by Focus stat) [Against Enemy Commander and Their Units] Greatly reduces damage for 1 round(s)",
+      "fr": "[Contre 3 cibles ennemies] Inflige **36 → 252**% de dégâts de Concentration (effet modifié par la Concentration). [Contre le commandant ennemi et ses unités] Réduit fortement les dégâts pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "36",
+        "72",
+        "108",
+        "144",
+        "180",
+        "216",
+        "252"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Trembling Strike",
+      "fr": "Frappe tremblante"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **13.4 → 94**% Focus Damage (effect modified by Focus stat)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **13,4 → 94**% de dégâts de Concentration (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "13.4",
+        "26.8",
+        "40.2",
+        "53.7",
+        "67.1",
+        "80.5",
+        "94"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Palantír Scryer",
+    "fr": "Voyant du Palantír"
+   },
+   "icon": "icons/titles/sorcery-hands.webp",
+   "rounds": "2, 4, 6, 8, 10",
+   "desc": {
+    "en": "[Self] **25**% chance of succumbing to Madness for 2 round(s) [2 Allied Units] Damage received -**1.8 → 28**% for the next 2 hit(s) (Effect modified by Focus stat)",
+    "fr": "[Soi-même] **25**% de chances de sombrer dans la Folie pendant 2 rounds. [2 unités alliées] Dégâts reçus -**1,8 → 28**% pour les 2 prochains coups (effet modifié par la Concentration)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1.8",
+      "3.7",
+      "5.6",
+      "7.4",
+      "9.3",
+      "11.2",
+      "13",
+      "14.9",
+      "16.8",
+      "18.6",
+      "20.5",
+      "22.4",
+      "24.2",
+      "26.1",
+      "28"
+     ]
+    },
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "25"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Chance of succumbing to Madness reduced to 15%"
+    ],
+    "fr": [
+     "Chance de sombrer dans la Folie réduite à 15%"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Wild Magic",
+      "fr": "Magie sauvage"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **54.8 → 384**% Focus Damage (effect modified by Focus stat) [1 Allied Unit(s)] Inflicts an additional **22.8 → 160**% Focus Damage (effect modified by Focus stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **54,8 → 384**% de dégâts de Concentration (effet modifié par la Concentration). [1 unité alliée] Inflige **22,8 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Allied unit additional damage, %",
+        "fr": "Dégâts supplémentaires de l'unité alliée, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "54.8",
+        "109.7",
+        "164.5",
+        "219.4",
+        "274.2",
+        "329.1",
+        "384"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Fanaticism",
+      "fr": "Fanatisme"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Melee Units] Damage +**0.7 → 5**% each round",
+      "fr": "[Toutes les unités de mêlée] Dégâts +**0,7 → 5**% chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "0.7",
+        "1.4",
+        "2.1",
+        "2.8",
+        "3.5",
+        "4.2",
+        "5"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Voice of Saruman",
+    "fr": "Voix de Saruman"
+   },
+   "icon": "icons/titles/old-wizard.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [Against 2 Enemy Unit(s)] **2 → 30**% chance of succumbing to Madness",
+    "fr": "[Chaque round] [Contre 2 unités ennemies] **2 → 30**% de chances de les faire sombrer dans la Folie"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Affects all enemy units"
+    ],
+    "fr": [
+     "Affecte toutes les unités ennemies"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Astonish",
+      "fr": "Stupeur"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Enemy Commander] **7.1 → 50**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre le commandant ennemi] **7,1 → 50**% de chances de l'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "7.1",
+        "14.3",
+        "21.4",
+        "28.6",
+        "35.7",
+        "42.9",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Soul Siphon",
+      "fr": "Siphon d'âme"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Deals **8.5 → 60**% Focus Damage (Effect modified by Focus stat) [2 Allied Unit(s)] Recover **8.5 → 60**% HP (Effect modified by Focus stat)",
+      "fr": "[Contre 2 unités ennemies] Inflige **8,5 → 60**% de dégâts de Concentration (effet modifié par la Concentration). [2 unités alliées] Récupèrent **8,5 → 60**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Sharkey",
+    "fr": "Charcoux"
+   },
+   "icon": "icons/titles/fiery-rage.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs, Uruk-hai and Evil Men] Damage dealt +**2 → 30**%",
+    "fr": "[Orques, Uruk-hai et Hommes mauvais] Dégâts infligés +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Uruk-hai Captain",
+      "fr": "Capitaine uruk-hai"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Uruk-hai] **35**% chance of recovering **14.2 → 100**% HP after dealing damage",
+      "fr": "[Uruk-hai] **35**% de chances de récupérer **14,2 → 100**% de PV après avoir infligé des dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "35"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "14.2",
+        "28.5",
+        "42.8",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Morgul Commander",
+      "fr": "Commandant de Morgul"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Orcs and Uruk-hai] Damage received -**2 → 14**%",
+      "fr": "[Orques et Uruk-hai] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "slug": "kirun",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 180.18,
+   "base": 91,
+   "per_level": 1.82
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 176.14,
+   "base": 85,
+   "per_level": 1.86
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 97.18,
+   "base": 57,
+   "per_level": 0.82
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Lord of the Sand",
+    "fr": "Seigneur des sables"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [Against 2 Enemy Unit(s)] **1.3 → 20**% chance to inflict Stun",
+    "fr": "[Chaque round] [Contre 2 unités ennemies] **1,3 → 20**% de chances d'étourdir"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stun chance, %",
+      "fr": "Chance d'étourdissement, %"
+     },
+     "values": [
+      "1.3",
+      "2.7",
+      "4",
+      "5.3",
+      "6.7",
+      "8",
+      "9.3",
+      "10.7",
+      "12",
+      "13.3",
+      "14.7",
+      "16",
+      "17.3",
+      "18.7",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Affects all enemy units"
+    ],
+    "fr": [
+     "Affecte toutes les unités ennemies"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Sand Soldier",
+      "fr": "Soldat des sables"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[1 Allied Unit(s)] Recover **11.4 → 80**% HP upon dealing damage",
+      "fr": "[1 unité alliée] Récupère **11,4 → 80**% de PV en infligeant des dégâts"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "11.4",
+        "22.8",
+        "34.2",
+        "45.7",
+        "57.1",
+        "68.5",
+        "80"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Frontline Rescue",
+      "fr": "Secours en première ligne"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 3] [Allied Melee Units] Recover **42.8 → 300**% HP",
+      "fr": "[Round 3] [Unités de mêlée alliées] Récupèrent **42,8 → 300**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Easterling",
+    "fr": "Oriental"
+   },
+   "icon": "icons/titles/helm-profile.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks cause enemy stats -**1.3 → 20**% for 1 round(s)",
+    "fr": "[Commandant] Les attaques normales réduisent les statistiques ennemies de **1,3 → 20**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats reduction",
+      "fr": "Réduction de statistiques"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Evil Alliance",
+      "fr": "Alliance maléfique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men and Orcs] Damage received -**2 → 14**%",
+      "fr": "[Hommes mauvais et Orques] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Iron Guard",
+      "fr": "Garde de fer"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "**50**% chance of reducing Physical Damage received by **4.2 → 30**%",
+      "fr": "**50**% de chances de réduire les dégâts physiques reçus de **4,2 → 30**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Physical Damage reduction, %",
+        "fr": "Réduction des dégâts physiques, %"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Golden Visage",
+    "fr": "Visage d'or"
+   },
+   "icon": "icons/titles/horned-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Enemy Ranged Units] Can only cause minimum damage, Speed -**3.3 → 50**",
+    "fr": "[Unités à distance ennemies] N'infligent que des dégâts minimaux, Vitesse -**3,3 → 50**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Speed reduction",
+      "fr": "Réduction de Vitesse"
+     },
+     "values": [
+      "3.3",
+      "6.6",
+      "10",
+      "13.3",
+      "16.6",
+      "20",
+      "23.3",
+      "26.6",
+      "30",
+      "33.3",
+      "36.6",
+      "40",
+      "43.3",
+      "46.6",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy Ranged Units] Damage dealt -5%"
+    ],
+    "fr": [
+     "[Unités à distance ennemies] Dégâts infligés -5%"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Phalanx",
+      "fr": "Phalange"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Melee Units] Physical Damage received -**2 → 14**%",
+      "fr": "[Unités de mêlée] Dégâts physiques reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Sandstorm",
+      "fr": "Tempête de sable"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Randomly apply one of the following debuffs: Damage -**7.1 → 50**% / Inflict Madness for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] Applique au hasard un de ces affaiblissements : dégâts -**7,1 → 50**% / Folie pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Master of the War Chariot",
+    "fr": "Maître du char de guerre"
+   },
+   "icon": "icons/titles/target-hit.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[War Chariot] Scythes damage +**4 → 60**%\n[Dragoon] [Against Large Units] Damage +**2 → 30**%\n[Halberdier] Damage received from Mounted Units -**2 → 30**%\n",
+    "fr": "[Char de guerre] Dégâts des faux +**4 → 60**%. [Dragons de cavalerie] [Contre les grandes unités] Dégâts +**2 → 30**%. [Hallebardier] Dégâts reçus des unités montées -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Dragoon, %",
+      "fr": "Dragons de cavalerie, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Halberdier, %",
+      "fr": "Hallebardier, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "War Chariot, %",
+      "fr": "Char de guerre, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] Attack +2"
+    ],
+    "fr": [
+     "[Hommes mauvais] Attaque +2"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Absolute Leader",
+      "fr": "Chef absolu"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[All Allies] Physical Damage dealt +**1.4 → 10**% for each allied Evil Men unit type present",
+      "fr": "[Tous les alliés] Dégâts physiques infligés +**1,4 → 10**% par type d'unité d'Hommes mauvais alliée présent"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage bonus, %",
+        "fr": "Bonus de dégâts physiques, %"
+       },
+       "values": [
+        "1.4",
+        "2.8",
+        "4.2",
+        "5.7",
+        "7.1",
+        "8.5",
+        "10"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Tribal Tactics",
+      "fr": "Tactiques tribales"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men] **3.6 → 25**% chance to gain Follow-up",
+      "fr": "[Hommes mauvais] **3,6 → 25**% de chances d'obtenir une attaque supplémentaire"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "3.6",
+        "7.1",
+        "10.7",
+        "14.3",
+        "17.9",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

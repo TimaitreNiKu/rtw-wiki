@@ -1,0 +1,532 @@
+{
+ "slug": "gorbag",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 168.3,
+   "base": 85,
+   "per_level": 1.7
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 106.1,
+   "base": 62,
+   "per_level": 0.9
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 119.57,
+   "base": 74,
+   "per_level": 0.93
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Interrogator",
+    "fr": "Interrogateur"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Enemies Stunned or Subject to Madness] Damage received +**6.6 → 100**% for 1 round(s)",
+    "fr": "[Ennemis étourdis ou pris de Folie] Dégâts reçus +**6,6 → 100**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Laceration",
+      "fr": "Lacération"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Target(s)] Inflicts Bleed and deals **10 → 70**% damage for 3 round(s)",
+      "fr": "[Contre 1 cible] Provoque un saignement et inflige **10 → 70**% de dégâts pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Restrain",
+      "fr": "Entrave"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] **14.3 → 100**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Old Orc",
+    "fr": "Vieil Orque"
+   },
+   "icon": "icons/titles/spiked-armor.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**2 → 30** [Commander] Might -**1 → 15**",
+    "fr": "[Commandant] Concentration +**2 → 30**. [Commandant] Puissance -**1 → 15**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Might reduction",
+      "fr": "Réduction de Puissance"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Clear-headed",
+      "fr": "Esprit clair"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Time needed to complete tips -**3 → 21**%",
+      "fr": "Temps nécessaire pour accomplir les conseils -**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Tips time reduction, %",
+        "fr": "Réduction du temps des conseils, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Dress Wounds",
+      "fr": "Panser les plaies"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[1 Allied Unit(s)] Recover **57.1 → 400**% HP",
+      "fr": "[1 unité alliée] Récupère **57,1 → 400**% de PV"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "57.1",
+        "114.2",
+        "171.4",
+        "228.5",
+        "285.7",
+        "342.8",
+        "400"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Grey Leader",
+    "fr": "Chef gris"
+   },
+   "icon": "icons/titles/arrow-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs] Damage received -**1 → 15**%",
+    "fr": "[Orques] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Orcs] HP +1"
+    ],
+    "fr": [
+     "[Orques] PV +1"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Orcish Warlord",
+      "fr": "Seigneur de guerre orque"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Orcs] Speed +**2 → 14** and damage received -**2 → 14**%",
+      "fr": "[Orques] Vitesse +**2 → 14** et dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "label": {
+        "en": "Speed bonus",
+        "fr": "Bonus de Vitesse"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "March",
+      "fr": "Marche"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] March Speed +**3 → 21**%",
+      "fr": "[Armée] Vitesse de marche +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "March Speed bonus, %",
+        "fr": "Bonus de vitesse de marche, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Watchman of Cirith Ungol",
+    "fr": "Sentinelle de Cirith Ungol"
+   },
+   "icon": "icons/titles/watchtower.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs] Damage +**2 → 30**%, has a **30**% chance of succumbing to Madness each round",
+    "fr": "[Orques] Dégâts +**2 → 30**%, avec **30**% de chances de sombrer dans la Folie chaque round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Madness chance, %",
+      "fr": "Chance de Folie, %"
+     },
+     "values": [
+      "30"
+     ],
+     "all_levels": true
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Orcs] Immune to Madness"
+    ],
+    "fr": [
+     "[Orques] Immunité à la Folie"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Enrage",
+      "fr": "Rage"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[All Allied Units] **30**% chance of succumbing to Madness, damage +**8.5 → 60**% for 1 round(s)",
+      "fr": "[Toutes les unités alliées] **30**% de chances de sombrer dans la Folie, dégâts +**8,5 → 60**% pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Corrupting Curse",
+      "fr": "Malédiction corruptrice"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Each Round] [Against 1 Enemy Unit(s)] Deals **38 → 266**% Poison Damage (Continuous) once for 2 round(s). **30**% chance to inflict Madness",
+      "fr": "[Chaque round] [Contre 1 unité ennemie] Inflige **38 → 266**% de dégâts de poison (continus) pendant 2 rounds. **30**% de chances de provoquer la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "30"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "38",
+        "76",
+        "114",
+        "152",
+        "190",
+        "228",
+        "266"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

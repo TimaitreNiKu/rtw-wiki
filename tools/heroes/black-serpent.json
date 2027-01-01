@@ -1,0 +1,502 @@
+{
+ "slug": "black-serpent",
+ "ability": {
+  "en": "Strategist",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 137.43,
+   "base": 85,
+   "per_level": 1.07
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 214,
+   "base": 91,
+   "per_level": 2
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 170.28,
+   "base": 86,
+   "per_level": 1.72
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Fire Dancer",
+    "fr": "Danseur de feu"
+   },
+   "icon": "icons/titles/flame.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Burn Damage +**2.3 → 35**%",
+    "fr": "[Commandant] Dégâts de brûlure +**2,3 → 35**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Burn Damage bonus, %",
+      "fr": "Bonus de dégâts de brûlure, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Commander] Normal attacks inflict Burn Damage"
+    ],
+    "fr": [
+     "[Commandant] Les attaques normales infligent des dégâts de brûlure"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Arson",
+      "fr": "Incendie"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **18.5 → 130**% Burn Damage twice. Each separate attack chooses a different target",
+      "fr": "[Contre 2 cibles ennemies] Inflige **18,5 → 130**% de dégâts de brûlure deux fois. Chaque attaque choisit une cible différente"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "18.5",
+        "37.1",
+        "55.7",
+        "74.2",
+        "92.8",
+        "111.4",
+        "130"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Powder Keg",
+      "fr": "Baril de poudre"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals an additional **42.8 → 300**% Burn Damage when targets sustain Burn Damage",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts de brûlure supplémentaires quand elles subissent des dégâts de brûlure"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Burn Damage, %",
+        "fr": "Dégâts de brûlure, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Horn of Harad",
+    "fr": "Cor du Harad"
+   },
+   "icon": "icons/titles/horn.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] Damage dealt +**4 → 60**%. Effect's initial value gradually decreases over 3 round(s)",
+    "fr": "[Armée] Dégâts infligés +**4 → 60**%. La valeur initiale diminue peu à peu sur 3 rounds"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Effect extended to 4 rounds"
+    ],
+    "fr": [
+     "Effet prolongé à 4 rounds"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "High Alert",
+      "fr": "Haute alerte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Focus, Burn and Poison Damage received -**7.1 → 50**%",
+      "fr": "[Unités alliées] Dégâts de Concentration, de brûlure et de poison reçus -**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Haven",
+      "fr": "Refuge"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Physical Damage Received -**2 → 14**%",
+      "fr": "[Unités alliées] Dégâts physiques reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Haradrim",
+    "fr": "Haradrim"
+   },
+   "icon": "icons/titles/haradrim.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Might +**1 → 15** during combat [Evil Men] Damage received -**1 → 15**%",
+    "fr": "[Commandant] Puissance +**1 → 15** pendant le combat. [Hommes mauvais] Dégâts reçus -**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Might bonus, %",
+      "fr": "Bonus de Puissance, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Tribal Tactics",
+      "fr": "Tactiques tribales"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men] **3.6 → 25**% chance to gain Follow-up",
+      "fr": "[Hommes mauvais] **3,6 → 25**% de chances d'obtenir une attaque supplémentaire"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "3.6",
+        "7.1",
+        "10.7",
+        "14.3",
+        "17.9",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Evil Alliance",
+      "fr": "Alliance maléfique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men and Orcs] Damage received -**2 → 14**%",
+      "fr": "[Hommes mauvais et Orques] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of Mumakil",
+    "fr": "Seigneur des Mûmakil"
+   },
+   "icon": "icons/titles/mumak.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Allied Mûmakil] Speed +**1 → 15**%",
+    "fr": "[Mûmakil alliés] Vitesse +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Speed bonus",
+      "fr": "Bonus de Vitesse"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Mûmakil] No longer attack allies"
+    ],
+    "fr": [
+     "[Mûmakil] N'attaquent plus leurs alliés"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Wild Magic",
+      "fr": "Magie sauvage"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **54.8 → 384**% Focus Damage (effect modified by Focus stat) [1 Allied Unit(s)] Inflicts an additional **22.8 → 160**% Focus Damage (effect modified by Focus stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **54,8 → 384**% de dégâts de Concentration (effet modifié par la Concentration). [1 unité alliée] Inflige **22,8 → 160**% de dégâts de Concentration supplémentaires (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Allied unit additional damage, %",
+        "fr": "Dégâts supplémentaires de l'unité alliée, %"
+       },
+       "values": [
+        "22.8",
+        "45.7",
+        "68.5",
+        "91.4",
+        "114.2",
+        "137.1",
+        "160"
+       ]
+      },
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "54.8",
+        "109.7",
+        "164.5",
+        "219.4",
+        "274.2",
+        "329.1",
+        "384"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Resupply",
+      "fr": "Ravitaillement"
+     },
+     "icon": "icons/skills/healing-crosses.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[2 Allied Unit(s)] Recover **4 → 28**% HP each round (effect modified by Focus stat)",
+      "fr": "[2 unités alliées] Récupèrent **4 → 28**% de PV chaque round (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  }
+ ]
+}

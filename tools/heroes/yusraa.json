@@ -1,0 +1,494 @@
+{
+ "slug": "yusraa",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 154.9,
+   "base": 76,
+   "per_level": 1.1
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 180.59,
+   "base": 87,
+   "per_level": 1.91
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 119.49,
+   "base": 70,
+   "per_level": 1.01
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Experienced Warrior",
+    "fr": "Guerrier aguerri"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal Attack Damage +**4 → 60**%",
+    "fr": "[Commandant] Dégâts des attaques normales +**4 → 60**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Self] Damage against Melee units +10%"
+    ],
+    "fr": [
+     "[Soi-même] Dégâts contre les unités de mêlée +10%"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Hunt Down",
+      "fr": "Traque"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "2, 2, 2, 2, 2, 2, 2",
+     "desc": {
+      "en": "[After the Commander Attacks] [Against Enemy Target] Damage dealt +**1.6 → 11.2**% (effect modified by Might stat) for **2** round(s), up to **2** stack(s)",
+      "fr": "[Après l'attaque du commandant] [Contre la cible] Dégâts infligés +**1,6 → 11,2**% (effet modifié par la Puissance) pendant **2** rounds, jusqu'à **2** cumuls"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "1.6",
+        "3.2",
+        "4.8",
+        "6.4",
+        "8",
+        "9.6",
+        "11.2"
+       ]
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Maximum stacks",
+        "fr": "Cumuls maximum"
+       },
+       "values": [
+        "2"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Collaboration",
+      "fr": "Collaboration"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **17.8 → 125**% Physical Damage",
+      "fr": "[Commandant] Les attaques normales infligent **17,8 → 125**% de dégâts physiques supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "17.8",
+        "35.7",
+        "53.5",
+        "71.4",
+        "89.2",
+        "107.1",
+        "125"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warband Leader",
+    "fr": "Chef de bande"
+   },
+   "icon": "icons/titles/armored-knight.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Army] March Speed +**1 → 15**%",
+    "fr": "[Armée] Vitesse de marche +**1 → 15**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "March Speed bonus, %",
+      "fr": "Bonus de vitesse de marche, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Acts as 2 commanders when completing tips"
+    ],
+    "fr": [
+     "Compte comme 2 commandants pour accomplir les conseils"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Logistics",
+      "fr": "Logistique"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Siege +**1 → 7**",
+      "fr": "[Armée] Siège +**1 → 7**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Siege bonus",
+        "fr": "Bonus de siège"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Collector",
+      "fr": "Collecteur"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Resources gathered +**3 → 21**%",
+      "fr": "Ressources récoltées +**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Resources bonus, %",
+        "fr": "Bonus de ressources, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Easterling",
+    "fr": "Oriental"
+   },
+   "icon": "icons/titles/helm-profile.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks cause enemy stats -**1.3 → 20**% for 1 round(s)",
+    "fr": "[Commandant] Les attaques normales réduisent les statistiques ennemies de **1,3 → 20**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Stats reduction",
+      "fr": "Réduction de statistiques"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Evil Alliance",
+      "fr": "Alliance maléfique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men and Orcs] Damage received -**2 → 14**%",
+      "fr": "[Hommes mauvais et Orques] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Iron Guard",
+      "fr": "Garde de fer"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "**50**% chance of reducing Physical Damage received by **4.2 → 30**%",
+      "fr": "**50**% de chances de réduire les dégâts physiques reçus de **4,2 → 30**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Physical Damage reduction, %",
+        "fr": "Réduction des dégâts physiques, %"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Interrogator",
+    "fr": "Interrogateur"
+   },
+   "icon": "icons/titles/dizzy.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Enemies Stunned or Subject to Madness] Damage received +**6.6 → 100**% for 1 round(s)",
+    "fr": "[Ennemis étourdis ou pris de Folie] Dégâts reçus +**6,6 → 100**% pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "6.6",
+      "13.3",
+      "20",
+      "26.6",
+      "33.3",
+      "40",
+      "46.6",
+      "53.3",
+      "60",
+      "66.6",
+      "73.3",
+      "80",
+      "86.6",
+      "93.3",
+      "100"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Laceration",
+      "fr": "Lacération"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Target(s)] Inflicts Bleed and deals **10 → 70**% damage for 3 round(s)",
+      "fr": "[Contre 1 cible] Provoque un saignement et inflige **10 → 70**% de dégâts pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Restrain",
+      "fr": "Entrave"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] **14.3 → 100**% chance to inflict Stun for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

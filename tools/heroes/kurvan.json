@@ -1,0 +1,494 @@
+{
+ "slug": "kurvan",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 184.55,
+   "base": 89,
+   "per_level": 1.95
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 199.24,
+   "base": 88,
+   "per_level": 1.76
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 89.1,
+   "base": 45,
+   "per_level": 0.9
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Catastrophe of Elves",
+    "fr": "Catastrophe des Elfes"
+   },
+   "icon": "icons/titles/elf-circlet.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Enemy Elves] Damage received +**1.6 → 24**% (affected by Might)",
+    "fr": "[Elfes ennemis] Dégâts reçus +**1,6 → 24**% (selon la Puissance)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "1.6",
+      "3.2",
+      "4.8",
+      "6.4",
+      "8",
+      "9.6",
+      "11.2",
+      "12.8",
+      "14.4",
+      "16",
+      "17.6",
+      "19.2",
+      "20.8",
+      "22.4",
+      "24"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy Elves] Cannot recover HP"
+    ],
+    "fr": [
+     "[Elfes ennemis] Ne peuvent pas récupérer de PV"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Nimbleness",
+      "fr": "Agilité"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Damage received from enemy Ranged units -**4 → 28**%",
+      "fr": "[Unités alliées] Dégâts reçus des unités à distance ennemies -**4 → 28**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Everlasting Torture",
+      "fr": "Torture éternelle"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Damage dealt -**1 → 7**% every round. Can stack each round",
+      "fr": "[Unités ennemies] Dégâts infligés -**1 → 7**% chaque round. Cumulable chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Catastrophe of Dwarves",
+    "fr": "Catastrophe des Nains"
+   },
+   "icon": "icons/titles/dwarf-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Enemy Dwarves] Damage received +**1.6 → 24**% (affected by Might)",
+    "fr": "[Nains ennemis] Dégâts reçus +**1,6 → 24**% (selon la Puissance)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "1.6",
+      "3.2",
+      "4.8",
+      "6.4",
+      "8",
+      "9.6",
+      "11.2",
+      "12.8",
+      "14.4",
+      "16",
+      "17.6",
+      "19.2",
+      "20.8",
+      "22.4",
+      "24"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy Dwarves] Cannot recover HP"
+    ],
+    "fr": [
+     "[Nains ennemis] Ne peuvent pas récupérer de PV"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Armour Corrosion",
+      "fr": "Corrosion d'armure"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Units] Damage ignores **5 → 35**% of target's Defence",
+      "fr": "[Unités alliées] Les dégâts ignorent **5 → 35**% de la Défense de la cible"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence ignored, %",
+        "fr": "Défense ignorée, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Consequence of Greed",
+      "fr": "Conséquence de la cupidité"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Units] **14.3 → 100**% chance to inflict Madness",
+      "fr": "[Contre les unités ennemies] **14,3 → 100**% de chances d'infliger la Folie"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ringwraith",
+    "fr": "Spectre de l'Anneau"
+   },
+   "icon": "icons/titles/hooded-wraith.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against All Enemies] Burn, Poison and Focus Damage received +**2 → 30**%",
+    "fr": "[Contre tous les ennemis] Dégâts de brûlure, de poison et de Concentration reçus +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Morgul Poison",
+      "fr": "Poison de Morgul"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] Normal attacks inflict **10 → 70**% Poison Damage (Continuous) for 2 round(s) (stacks up to 2 times)",
+      "fr": "[Chaque round] Les attaques normales infligent **10 → 70**% de dégâts de poison (continus) pendant 2 rounds (jusqu'à 2 cumuls)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Nazgûl Screech",
+      "fr": "Cri du Nazgûl"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 1] [Against 2 Enemy Unit(s)] **14.3 → 100**% chance of inflicting Stun and inflicts **23.4 → 164**% Focus Damage (Continuous) once after the Stun effect ends (Effect modified by Focus stat)",
+      "fr": "[1er round] [Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir, puis **23,4 → 164**% de dégâts de Concentration (continus) une fois l'étourdissement terminé (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "23.4",
+        "46.8",
+        "70.2",
+        "93.7",
+        "117.1",
+        "140.5",
+        "164"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Catastrophe of Men",
+    "fr": "Catastrophe des Hommes"
+   },
+   "icon": "icons/titles/crowned-king.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Enemy Men] Damage received +**1.6 → 24**% (affected by Might)",
+    "fr": "[Hommes ennemis] Dégâts reçus +**1,6 → 24**% (selon la Puissance)"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "1.6",
+      "3.2",
+      "4.8",
+      "6.4",
+      "8",
+      "9.6",
+      "11.2",
+      "12.8",
+      "14.4",
+      "16",
+      "17.6",
+      "19.2",
+      "20.8",
+      "22.4",
+      "24"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy Men] Cannot recover HP"
+    ],
+    "fr": [
+     "[Hommes ennemis] Ne peuvent pas récupérer de PV"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Intimidation",
+      "fr": "Intimidation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander] Might -**4 → 28** each round, **2.1 → 15**% chance to inflict Stun",
+      "fr": "[Contre le commandant ennemi] Puissance -**4 → 28** chaque round, **2,1 → 15**% de chances de l'étourdir"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Might reduction",
+        "fr": "Réduction de Puissance"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "2.1",
+        "4.2",
+        "6.4",
+        "8.5",
+        "10.7",
+        "12.8",
+        "15"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Feint",
+      "fr": "Feinte"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] For each 4 instances of damage dealt, all units' next damage +**5 → 35**%",
+      "fr": "[Commandant] Toutes les 4 instances de dégâts infligées, prochains dégâts de toutes les unités +**5 → 35**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

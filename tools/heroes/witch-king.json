@@ -1,0 +1,517 @@
+{
+ "slug": "witch-king",
+ "ability": {
+  "en": "Leader",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 213.74,
+   "base": 103,
+   "per_level": 2.26
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 173.83,
+   "base": 92,
+   "per_level": 1.67
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 198.59,
+   "base": 105,
+   "per_level": 1.91
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Lord of the Nazgûl",
+    "fr": "Seigneur des Nazgûl"
+   },
+   "icon": "icons/titles/spiked-crown.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against Enemy Commander] Damage -**2 → 30**%",
+    "fr": "[Contre le commandant ennemi] Dégâts -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage reduction, %",
+      "fr": "Réduction des dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy Commander] [Round 1] 20% chance of being stunned"
+    ],
+    "fr": [
+     "[Commandant ennemi] [Round 1] 20% de chances d'être étourdi"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Break Defences",
+      "fr": "Brise-défense"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **37.1 → 260**% Physical Damage, Defence -**4.2 → 30**% for 1 round(s)",
+      "fr": "[Contre 1 cible ennemie] Inflige **37,1 → 260**% de dégâts physiques, Défense -**4,2 → 30**% pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      },
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Enflame",
+      "fr": "Embraser"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Normal attacks cause an additional **10.7 → 75**% Burn Damage",
+      "fr": "[Commandant] Les attaques normales infligent **10,7 → 75**% de dégâts de brûlure supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Burn Damage, %",
+        "fr": "Dégâts de brûlure, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Black Captain",
+    "fr": "Capitaine noir"
+   },
+   "icon": "icons/titles/flaming-sword.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Orcs, Uruk-hai, Trolls and Evil Men] Damage dealt +**2 → 30**%",
+    "fr": "[Orques, Uruk-hai, Trolls et Hommes mauvais] Dégâts infligés +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Races mentioned above] HP +2"
+    ],
+    "fr": [
+     "[Races citées ci-dessus] PV +2"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Morgul Commander",
+      "fr": "Commandant de Morgul"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Orcs and Uruk-hai] Damage received -**2 → 14**%",
+      "fr": "[Orques et Uruk-hai] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Convener",
+      "fr": "Rassembleur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [All Allied Units] Gains Initiative. **10.7 → 75**% chance to gain Follow-up each round",
+      "fr": "[2 premiers rounds] [Toutes les unités alliées] Obtiennent l'Initiative. **10,7 → 75**% de chances d'obtenir une attaque supplémentaire chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Ringwraith",
+    "fr": "Spectre de l'Anneau"
+   },
+   "icon": "icons/titles/hooded-wraith.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Against All Enemies] Burn, Poison and Focus Damage received +**2 → 30**%",
+    "fr": "[Contre tous les ennemis] Dégâts de brûlure, de poison et de Concentration reçus +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received bonus, %",
+      "fr": "Bonus de dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Morgul Poison",
+      "fr": "Poison de Morgul"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Each Round] Normal attacks inflict **10 → 70**% Poison Damage (Continuous) for 2 round(s) (stacks up to 2 times)",
+      "fr": "[Chaque round] Les attaques normales infligent **10 → 70**% de dégâts de poison (continus) pendant 2 rounds (jusqu'à 2 cumuls)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Nazgûl Screech",
+      "fr": "Cri du Nazgûl"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Round 1] [Against 2 Enemy Unit(s)] **14.3 → 100**% chance of inflicting Stun and inflicts **23.4 → 164**% Focus Damage (Continuous) once after the Stun effect ends (Effect modified by Focus stat)",
+      "fr": "[1er round] [Contre 2 unités ennemies] **14,3 → 100**% de chances d'étourdir, puis **23,4 → 164**% de dégâts de Concentration (continus) une fois l'étourdissement terminé (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "23.4",
+        "46.8",
+        "70.2",
+        "93.7",
+        "117.1",
+        "140.5",
+        "164"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Lord of Minas Morgul",
+    "fr": "Seigneur de Minas Morgul"
+   },
+   "icon": "icons/titles/dark-tower.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[When using Fellbeasts] [Witch-king] Focus and Speed +**3 → 45** [Enemy Commander] Might and Focus -**3 → 45**",
+    "fr": "[Avec des Bêtes ailées] [Roi-Sorcier] Concentration et Vitesse +**3 → 45**. [Commandant ennemi] Puissance et Concentration -**3 → 45**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Enemy stats reduction",
+      "fr": "Réduction des statistiques ennemies"
+     },
+     "values": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24",
+      "27",
+      "30",
+      "33",
+      "36",
+      "39",
+      "42",
+      "45"
+     ]
+    },
+    {
+     "label": {
+      "en": "Own stats bonus",
+      "fr": "Bonus de ses statistiques"
+     },
+     "values": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15",
+      "18",
+      "21",
+      "24",
+      "27",
+      "30",
+      "33",
+      "36",
+      "39",
+      "42",
+      "45"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Fellbeasts] Gain Stun Immunity"
+    ],
+    "fr": [
+     "[Bêtes ailées] Immunité à l'étourdissement"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Chaotic Retreat",
+      "fr": "Retraite chaotique"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Defence -**5 → 35**",
+      "fr": "[Unités ennemies] Défense -**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Dishearten",
+      "fr": "Découragement"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Enemy Units] Damage -**3 → 21**%",
+      "fr": "[Unités ennemies] Dégâts -**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage reduction, %",
+        "fr": "Réduction des dégâts, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

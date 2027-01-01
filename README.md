@@ -1,4 +1,4 @@
-# Chroniques de la Terre du Milieu — wiki LOTR: Rise to War (côté du Bien)
+# Chroniques de la Terre du Milieu — wiki LOTR: Rise to War (Bien et Mal)
 
 Site 100 % statique (HTML/CSS/JS), FR + EN, sans build ni serveur.
 Ouvre `index.html` ou déploie le dossier tel quel.
@@ -11,9 +11,9 @@ Ouvre `index.html` ou déploie le dossier tel quel.
 - **GitHub Pages** : Settings > Pages > Source : GitHub Actions. Les pages `fr/` et `en/` sont générées automatiquement à chaque envoi.
 
 ## Contenu
-- 36 héros du Bien, 169 objets, 54 unités (50 du Bien + 4 neutres), 527 pages.
-- Statistiques, titres, compétences et simulateur pour les 36 héros.
-- Statistiques (0 à 5 étoiles) et effets pour les 169 objets ; coûts de recrutement pour 40 unités.
+- 68 héros (36 du Bien, 32 du Mal), 169 objets, 101 unités, 685 pages.
+- Statistiques, titres, compétences et simulateur pour les 68 héros.
+- Statistiques (0 à 5 étoiles) et effets pour les 169 objets ; coûts de recrutement pour 76 unités.
 - Filtres + recherche sur les listes ; fiches détaillées pour chaque entrée.
 
 ## Modifier les données

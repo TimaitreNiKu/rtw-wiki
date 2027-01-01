@@ -1,0 +1,517 @@
+{
+ "slug": "grima",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 54.01,
+   "base": 30,
+   "per_level": 0.49
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 197.26,
+   "base": 87,
+   "per_level": 1.74
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 153.11,
+   "base": 85,
+   "per_level": 1.39
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Wormtongue",
+    "fr": "Langue de Serpent"
+   },
+   "icon": "icons/titles/long-haired-man.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[Enemy Commander] Inflict Madness, and Focus -**3.3 → 50** for 1 round(s)",
+    "fr": "[Commandant ennemi] Provoque la Folie, Concentration -**3,3 → 50** pendant 1 round"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus reduction",
+      "fr": "Réduction de Concentration"
+     },
+     "values": [
+      "3.3",
+      "6.6",
+      "10",
+      "13.3",
+      "16.6",
+      "20",
+      "23.3",
+      "26.6",
+      "30",
+      "33.3",
+      "36.6",
+      "40",
+      "43.3",
+      "46.6",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Target's Might -50"
+    ],
+    "fr": [
+     "Puissance de la cible -50"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Master of Mischief",
+      "fr": "Maître des méfaits"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Inflicts Madness, Defense -**5 → 35** for 1 round(s)",
+      "fr": "[Contre 2 unités ennemies] Provoque la Folie, Défense -**5 → 35** pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence reduction",
+        "fr": "Réduction de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Enfeeble",
+      "fr": "Affaiblissement"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemies affected by Madness] Damage received +**5.7 → 40**%",
+      "fr": "[Contre les ennemis sous l'effet de la Folie] Dégâts reçus +**5,7 → 40**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received increase, %",
+        "fr": "Augmentation des dégâts reçus, %"
+       },
+       "values": [
+        "5.7",
+        "11.4",
+        "17.1",
+        "22.8",
+        "28.5",
+        "34.2",
+        "40"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Second-in-Command",
+    "fr": "Second"
+   },
+   "icon": "icons/titles/smashing-blow.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**1 → 15** [Allied Melee Units] Damage dealt +**1 → 15**% during combat",
+    "fr": "[Commandant] Concentration +**1 → 15**. [Unités de mêlée alliées] Dégâts infligés +**1 → 15**% pendant le combat"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    },
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Defence +**5 → 35**",
+      "fr": "[Armée] Défense +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Anticipation",
+      "fr": "Anticipation"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Allied Unit with the Lowest Defense] **10.7 → 75**% chance to Avoid all damage from the next **4** attack(s)",
+      "fr": "[Unité alliée à la Défense la plus basse] **10,7 → 75**% de chances d'éviter tous les dégâts des **4** prochaines attaques"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Attacks",
+        "fr": "Attaques"
+       },
+       "values": [
+        "4"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "10.7",
+        "21.4",
+        "32.1",
+        "42.8",
+        "53.5",
+        "64.2",
+        "75"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Survivor",
+    "fr": "Survivant"
+   },
+   "icon": "icons/titles/arrow-shield.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Round 5 Onwards] [Allied Units] Damage received -**2 → 30**%",
+    "fr": "[À partir du round 5] [Unités alliées] Dégâts reçus -**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage received reduction, %",
+      "fr": "Réduction des dégâts reçus, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Takes effect in round 4"
+    ],
+    "fr": [
+     "Prend effet dès le round 4"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Deftness",
+      "fr": "Adresse"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Focus +**1 → 7**% [Commander] Speed +**1 → 7**%",
+      "fr": "[Commandant] Concentration +**1 → 7**%. [Commandant] Vitesse +**1 → 7**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Stats bonus",
+        "fr": "Bonus de statistiques"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Prudence",
+      "fr": "Prudence"
+     },
+     "icon": "icons/skills/armored-knight.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 2 Round(s)] [All Allied Units] **7.1 → 50**% chance to Avoid damage, damage -30%",
+      "fr": "[2 premiers rounds] [Toutes les unités alliées] **7,1 → 50**% de chances d'éviter les dégâts, dégâts -30%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Avoid chance, %",
+        "fr": "Chance d'esquive, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Wizard's Assistant",
+    "fr": "Assistant du Magicien"
+   },
+   "icon": "icons/titles/bloody-dagger.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks have a **50**% chance of dealing an additional **18.6 → 280**% Poison Damage",
+    "fr": "[Commandant] Les attaques normales ont **50**% de chances d'infliger **18,6 → 280**% de dégâts de poison supplémentaires"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "50"
+     ],
+     "all_levels": true
+    },
+    {
+     "label": {
+      "en": "Poison Damage, %",
+      "fr": "Dégâts de poison, %"
+     },
+     "values": [
+      "18.6",
+      "37.3",
+      "56",
+      "74.6",
+      "93.3",
+      "112",
+      "130.6",
+      "149.3",
+      "168",
+      "186.6",
+      "205.3",
+      "224",
+      "242.6",
+      "261.3",
+      "280"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Outflank",
+      "fr": "Débordement"
+     },
+     "icon": "icons/skills/runner.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Ranged Units] Damage dealt +**2 → 14**%",
+      "fr": "[Contre les unités à distance ennemies] Dégâts infligés +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Lower Defences",
+      "fr": "Défenses abaissées"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[On Hit] [Against Enemy Army] **50**% chance to receive an additional **4.2 → 30**% damage",
+      "fr": "[À l'impact] [Contre l'armée ennemie] **50**% de chances de subir **4,2 → 30**% de dégâts supplémentaires"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Chance, %",
+        "fr": "Chance, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "4.2",
+        "8.5",
+        "12.8",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

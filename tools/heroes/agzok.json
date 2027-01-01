@@ -1,0 +1,504 @@
+{
+ "slug": "agzok",
+ "ability": {
+  "en": "Warrior",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 214,
+   "base": 91,
+   "per_level": 2
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 70.95,
+   "base": 44,
+   "per_level": 0.55
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 91.67,
+   "base": 51,
+   "per_level": 0.83
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Pursuer",
+    "fr": "Poursuivant"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Damage dealt +**1.3 → 20**% while attacking",
+    "fr": "[Commandant] Dégâts infligés +**1,3 → 20**% en attaque"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Damage bonus effects are modified by Speed"
+    ],
+    "fr": [
+     "Le bonus de dégâts est modifié par la Vitesse"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Deepen Wounds",
+      "fr": "Plaies profondes"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Target(s)] Deals **42.8 → 300**% Physical Damage and next damage received +**3 → 21**% (effect modified by Might stat)",
+      "fr": "[Contre 1 cible ennemie] Inflige **42,8 → 300**% de dégâts physiques, prochains dégâts reçus +**3 → 21**% (effet modifié par la Puissance)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      },
+      {
+       "label": {
+        "en": "Next damage received bonus, %",
+        "fr": "Bonus de prochains dégâts reçus, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Overwhelm",
+      "fr": "Submersion"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against Unit with the Lowest Defence] Deals **28.5 → 200**% Physical Damage and an additional **42.8 → 300**% Physical Damage after 1 round",
+      "fr": "[Contre l'unité à la Défense la plus basse] Inflige **28,5 → 200**% de dégâts physiques, puis **42,8 → 300**% de dégâts physiques supplémentaires après 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "28.5",
+        "57.1",
+        "85.7",
+        "114.2",
+        "142.8",
+        "171.4",
+        "200"
+       ]
+      },
+      {
+       "label": {
+        "en": "Additional damage, %",
+        "fr": "Dégâts supplémentaires, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Black Númenórean",
+    "fr": "Númenóréen noir"
+   },
+   "icon": "icons/titles/dark-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks inflict an additional **10 → 150**% Focus Damage",
+    "fr": "[Commandant] Les attaques normales infligent **10 → 150**% de dégâts de Concentration supplémentaires"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] HP +2"
+    ],
+    "fr": [
+     "[Hommes mauvais] PV +2"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Dark Mantle",
+      "fr": "Manteau sombre"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against All Enemies] Physical Damage received +**2 → 14**%",
+      "fr": "[Contre tous les ennemis] Dégâts physiques reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Black Arts",
+      "fr": "Magie noire"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.2 → 156**% Focus Damage (effect modified by Focus stat), cannot recover HP for 1 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,2 → 156**% de dégâts de Concentration (effet modifié par la Concentration) ; elles ne peuvent pas récupérer de PV pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "22.2",
+        "44.5",
+        "66.8",
+        "89.1",
+        "111.4",
+        "133.7",
+        "156"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Shadow of the Mist",
+    "fr": "Ombre de la brume"
+   },
+   "icon": "icons/titles/zigzag-sword.webp",
+   "rounds": "1, 5, 9",
+   "desc": {
+    "en": "[Rush] [Against 1 Enemy Unit(s)] [Each Round] Deals **12 → 180**% Physical Damage (Continuous) once for 2 round(s)",
+    "fr": "[Ruée] [Contre 1 unité ennemie] [Chaque round] Inflige **12 → 180**% de dégâts physiques (continus) pendant 2 rounds"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage, %",
+      "fr": "Dégâts, %"
+     },
+     "values": [
+      "12",
+      "24",
+      "36",
+      "48",
+      "60",
+      "72",
+      "84",
+      "96",
+      "108",
+      "120",
+      "132",
+      "144",
+      "156",
+      "168",
+      "180"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Duration extended to 3 rounds"
+    ],
+    "fr": [
+     "Durée portée à 3 rounds"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Laceration",
+      "fr": "Lacération"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "4, 8",
+     "desc": {
+      "en": "[Against 1 Target(s)] Inflicts Bleed and deals **10 → 70**% damage for 3 round(s)",
+      "fr": "[Contre 1 cible] Provoque un saignement et inflige **10 → 70**% de dégâts pendant 3 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Bleed damage, %",
+        "fr": "Dégâts de saignement, %"
+       },
+       "values": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Weapons Expertise",
+      "fr": "Maîtrise des armes"
+     },
+     "icon": "icons/skills/smashing-blow.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] **50**% chance of gaining Damage +**7.1 → 50**%",
+      "fr": "[Commandant] **50**% de chances d'obtenir Dégâts +**7,1 → 50**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      },
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "7.1",
+        "14.2",
+        "21.4",
+        "28.5",
+        "35.7",
+        "42.8",
+        "50"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Mountain Warrior",
+    "fr": "Guerrier des montagnes"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Agzok] [Against Ranged Units] Damage dealt +**2 → 30**%",
+    "fr": "[Agzok] [Contre les unités à distance] Dégâts infligés +**2 → 30**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Speed +15"
+    ],
+    "fr": [
+     "Vitesse +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Seeker",
+      "fr": "Chasseur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Commander] Damage against Ranged units +**3.5 → 25**%",
+      "fr": "[Commandant] Dégâts contre les unités à distance +**3,5 → 25**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage bonus, %",
+        "fr": "Bonus de dégâts, %"
+       },
+       "values": [
+        "3.5",
+        "7.1",
+        "10.7",
+        "14.2",
+        "17.8",
+        "21.4",
+        "25"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Heart Seeker",
+      "fr": "Perce-cœur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against Enemy Target with the Lowest HP] Deals **35.7 → 250**% Physical Damage once",
+      "fr": "[Contre la cible ennemie aux PV les plus bas] Inflige **35,7 → 250**% de dégâts physiques une fois"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "35.7",
+        "71.4",
+        "107.1",
+        "142.8",
+        "178.5",
+        "214.2",
+        "250"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  }
+ ]
+}

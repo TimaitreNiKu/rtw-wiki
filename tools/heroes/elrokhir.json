@@ -8,21 +8,21 @@
   {
    "key": "might",
    "icon": "icons/stats/power.png",
-   "value": 203.61,
+   "value": 178.61,
    "base": 86,
    "per_level": 1.89
   },
   {
    "key": "focus",
    "icon": "icons/stats/focus.png",
-   "value": 193.3,
+   "value": 168.3,
    "base": 85,
    "per_level": 1.7
   },
   {
    "key": "speed",
    "icon": "icons/stats/speed.png",
-   "value": 159.21,
+   "value": 134.21,
    "base": 71,
    "per_level": 1.29
   }

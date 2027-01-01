@@ -15,7 +15,7 @@
   {
    "key": "focus",
    "icon": "icons/stats/focus.png",
-   "value": 160.95,
+   "value": 185.95,
    "base": 85,
    "per_level": 1.55
   },

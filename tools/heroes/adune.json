@@ -1,0 +1,555 @@
+{
+ "slug": "adune",
+ "ability": {
+  "en": "Balanced",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 150.48,
+   "base": 76,
+   "per_level": 1.52
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 150.48,
+   "base": 76,
+   "per_level": 1.52
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 133.96,
+   "base": 83,
+   "per_level": 1.04
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Spell Seeker",
+    "fr": "Chercheur de sorts"
+   },
+   "icon": "icons/titles/flame.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Focus +**4 → 60** [Commander] Might -**2 → 30**",
+    "fr": "[Commandant] Concentration +**4 → 60**. [Commandant] Puissance -**2 → 30**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus bonus",
+      "fr": "Bonus de Concentration"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    },
+    {
+     "label": {
+      "en": "Might reduction, %",
+      "fr": "Réduction de Puissance, %"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Soul Siphon",
+      "fr": "Siphon d'âme"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Unit(s)] Deals **8.5 → 60**% Focus Damage (Effect modified by Focus stat) [2 Allied Unit(s)] Recover **8.5 → 60**% HP (Effect modified by Focus stat)",
+      "fr": "[Contre 2 unités ennemies] Inflige **8,5 → 60**% de dégâts de Concentration (effet modifié par la Concentration). [2 unités alliées] Récupèrent **8,5 → 60**% de PV (effet modifié par la Concentration)"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      },
+      {
+       "label": {
+        "en": "HP recovery, %",
+        "fr": "Récupération de PV, %"
+       },
+       "values": [
+        "8.5",
+        "17.1",
+        "25.7",
+        "34.2",
+        "42.8",
+        "51.4",
+        "60"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    },
+    {
+     "name": {
+      "en": "Plague",
+      "fr": "Peste"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **37.1 → 260**% Poison Damage, cannot recover HP for 2 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **37,1 → 260**% de dégâts de poison ; elles ne peuvent pas récupérer de PV pendant 2 rounds"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Poison Damage, %",
+        "fr": "Dégâts de poison, %"
+       },
+       "values": [
+        "37.1",
+        "74.2",
+        "111.4",
+        "148.5",
+        "185.7",
+        "222.8",
+        "260"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Reaper",
+    "fr": "Faucheur"
+   },
+   "icon": "icons/titles/dagger-strike.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Might +**4 → 60** [Commander] Focus -**2 → 30**",
+    "fr": "[Commandant] Puissance +**4 → 60**. [Commandant] Concentration -**2 → 30**"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus reduction",
+      "fr": "Réduction de Concentration"
+     },
+     "values": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30"
+     ]
+    },
+    {
+     "label": {
+      "en": "Might bonus, %",
+      "fr": "Bonus de Puissance, %"
+     },
+     "values": [
+      "4",
+      "8",
+      "12",
+      "16",
+      "20",
+      "24",
+      "28",
+      "32",
+      "36",
+      "40",
+      "44",
+      "48",
+      "52",
+      "56",
+      "60"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Precise Blow",
+      "fr": "Coup précis"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **40 → 280**% Physical Damage once. This damage carries the Pursuit effect",
+      "fr": "[Contre 1 unité ennemie] Inflige **40 → 280**% de dégâts physiques une fois. Ces dégâts portent l'effet de poursuite"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Physical Damage, %",
+        "fr": "Dégâts physiques, %"
+       },
+       "values": [
+        "40",
+        "80",
+        "120",
+        "160",
+        "200",
+        "240",
+        "280"
+       ]
+      }
+     ],
+     "tag": "Might"
+    },
+    {
+     "name": {
+      "en": "Heart Seeker",
+      "fr": "Perce-cœur"
+     },
+     "icon": "icons/skills/crossed-swords.webp",
+     "rounds": "2, 4, 6, 8, 10",
+     "desc": {
+      "en": "[Against Enemy Target with the Lowest HP] Deals **35.7 → 250**% Physical Damage once",
+      "fr": "[Contre la cible ennemie aux PV les plus bas] Inflige **35,7 → 250**% de dégâts physiques une fois"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "35.7",
+        "71.4",
+        "107.1",
+        "142.8",
+        "178.5",
+        "214.2",
+        "250"
+       ]
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Black Númenórean",
+    "fr": "Númenóréen noir"
+   },
+   "icon": "icons/titles/dark-helm.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Normal attacks inflict an additional **10 → 150**% Focus Damage",
+    "fr": "[Commandant] Les attaques normales infligent **10 → 150**% de dégâts de Concentration supplémentaires"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Focus Damage, %",
+      "fr": "Dégâts de Concentration, %"
+     },
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Evil Men] HP +2"
+    ],
+    "fr": [
+     "[Hommes mauvais] PV +2"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Dark Mantle",
+      "fr": "Manteau sombre"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against All Enemies] Physical Damage received +**2 → 14**%",
+      "fr": "[Contre tous les ennemis] Dégâts physiques reçus +**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received bonus, %",
+        "fr": "Bonus de dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Black Arts",
+      "fr": "Magie noire"
+     },
+     "icon": "icons/skills/roaring-beast.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals **22.2 → 156**% Focus Damage (effect modified by Focus stat), cannot recover HP for 1 round(s)",
+      "fr": "[Contre 2 cibles ennemies] Inflige **22,2 → 156**% de dégâts de Concentration (effet modifié par la Concentration) ; elles ne peuvent pas récupérer de PV pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus Damage, %",
+        "fr": "Dégâts de Concentration, %"
+       },
+       "values": [
+        "22.2",
+        "44.5",
+        "66.8",
+        "89.1",
+        "111.4",
+        "133.7",
+        "156"
+       ]
+      }
+     ],
+     "tag": "Focus"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Betrayer",
+    "fr": "Traître"
+   },
+   "icon": "icons/titles/crossed-swords.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[All Allied Units] Damage +**1.4 → 21**%",
+    "fr": "[Toutes les unités alliées] Dégâts +**1,4 → 21**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Damage bonus, %",
+      "fr": "Bonus de dégâts, %"
+     },
+     "values": [
+      "1.4",
+      "2.8",
+      "4.2",
+      "5.6",
+      "7",
+      "8.4",
+      "9.8",
+      "11.2",
+      "12.6",
+      "14",
+      "15.4",
+      "16.8",
+      "18.2",
+      "19.6",
+      "21"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Enemy and Allied Units] Cannot be healed"
+    ],
+    "fr": [
+     "[Unités ennemies et alliées] Ne peuvent pas être soignées"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Intimidation",
+      "fr": "Intimidation"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander] Might -**4 → 28** each round, **2.1 → 15**% chance to inflict Stun",
+      "fr": "[Contre le commandant ennemi] Puissance -**4 → 28** chaque round, **2,1 → 15**% de chances de l'étourdir"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Might reduction",
+        "fr": "Réduction de Puissance"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Stun chance, %",
+        "fr": "Chance d'étourdissement, %"
+       },
+       "values": [
+        "2.1",
+        "4.2",
+        "6.4",
+        "8.5",
+        "10.7",
+        "12.8",
+        "15"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Confusion",
+      "fr": "Confusion"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against Enemy Commander] Focus -**4 → 28** each round, **4.3 → 30**% chance to inflict Silence",
+      "fr": "[Contre le commandant ennemi] Concentration -**4 → 28** chaque round, **4,3 → 30**% de chances de le réduire au Silence"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Focus reduction",
+        "fr": "Réduction de Concentration"
+       },
+       "values": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "24",
+        "28"
+       ]
+      },
+      {
+       "label": {
+        "en": "Silence chance, %",
+        "fr": "Chance de Silence, %"
+       },
+       "values": [
+        "4.3",
+        "8.6",
+        "12.9",
+        "17.1",
+        "21.4",
+        "25.7",
+        "30"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}

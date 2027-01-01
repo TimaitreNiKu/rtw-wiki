@@ -1,0 +1,520 @@
+{
+ "slug": "azru-khor",
+ "ability": {
+  "en": "Support",
+  "icon": null
+ },
+ "stats": [
+  {
+   "key": "might",
+   "icon": "icons/stats/power.png",
+   "value": 155.01,
+   "base": 82,
+   "per_level": 1.49
+  },
+  {
+   "key": "focus",
+   "icon": "icons/stats/focus.png",
+   "value": 180.01,
+   "base": 82,
+   "per_level": 1.49
+  },
+  {
+   "key": "speed",
+   "icon": "icons/stats/speed.png",
+   "value": 155.01,
+   "base": 82,
+   "per_level": 1.49
+  }
+ ],
+ "titles": [
+  {
+   "name": {
+    "en": "Raider",
+    "fr": "Pillard"
+   },
+   "icon": "icons/titles/dark-bolt.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Ranged Units] **2.3 → 35**% chance of dealing an additional **2.6 → 40**% Burn Damage after dealing Physical Damage",
+    "fr": "[Unités à distance] **2,3 → 35**% de chances d'infliger **2,6 → 40**% de dégâts de brûlure supplémentaires après avoir infligé des dégâts physiques"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Burn Damage, %",
+      "fr": "Dégâts de brûlure, %"
+     },
+     "values": [
+      "2.6",
+      "5.3",
+      "8",
+      "10.6",
+      "13.3",
+      "16",
+      "18.6",
+      "21.3",
+      "24",
+      "26.6",
+      "29.3",
+      "32",
+      "34.6",
+      "37.3",
+      "40"
+     ]
+    },
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Might +15"
+    ],
+    "fr": [
+     "Puissance +15"
+    ]
+   },
+   "number": 1,
+   "skills": [
+    {
+     "name": {
+      "en": "Powder Keg",
+      "fr": "Baril de poudre"
+     },
+     "icon": "icons/skills/fiery-rage.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 2 Enemy Target(s)] Deals an additional **42.8 → 300**% Burn Damage when targets sustain Burn Damage",
+      "fr": "[Contre 2 cibles ennemies] Inflige **42,8 → 300**% de dégâts de brûlure supplémentaires quand elles subissent des dégâts de brûlure"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Burn Damage, %",
+        "fr": "Dégâts de brûlure, %"
+       },
+       "values": [
+        "42.8",
+        "85.7",
+        "128.5",
+        "171.4",
+        "214.2",
+        "257.1",
+        "300"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Fuel Oil",
+      "fr": "Huile inflammable"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Against All Enemies] Burn Damage received +**2.8 → 20**%",
+      "fr": "[Contre tous les ennemis] Dégâts de brûlure reçus +**2,8 → 20**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Burn Damage received bonus, %",
+        "fr": "Bonus de dégâts de brûlure reçus, %"
+       },
+       "values": [
+        "2.8",
+        "5.7",
+        "8.5",
+        "11.4",
+        "14.2",
+        "17.1",
+        "20"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Warship Captain",
+    "fr": "Capitaine de navire de guerre"
+   },
+   "icon": "icons/titles/ship.webp",
+   "rounds": "3, 6, 9",
+   "desc": {
+    "en": "[1 Allied Unit(s)] Recover **23.3 → 350**% HP",
+    "fr": "[1 unité alliée] Récupère **23,3 → 350**% de PV"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "HP recovery, %",
+      "fr": "Récupération de PV, %"
+     },
+     "values": [
+      "23.3",
+      "46.6",
+      "70",
+      "93.3",
+      "116.6",
+      "140",
+      "163.3",
+      "186.6",
+      "210",
+      "233.3",
+      "256.6",
+      "280",
+      "303.3",
+      "326.6",
+      "350"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Also removes all debuffs from the army"
+    ],
+    "fr": [
+     "Retire aussi tous les affaiblissements de l'armée"
+    ]
+   },
+   "number": 2,
+   "skills": [
+    {
+     "name": {
+      "en": "Discipline",
+      "fr": "Discipline"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Defence +**5 → 35**",
+      "fr": "[Armée] Défense +**5 → 35**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Defence bonus",
+        "fr": "Bonus de défense"
+       },
+       "values": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30",
+        "35"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Clear-headed",
+      "fr": "Esprit clair"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "Time needed to complete tips -**3 → 21**%",
+      "fr": "Temps nécessaire pour accomplir les conseils -**3 → 21**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Tips time reduction, %",
+        "fr": "Réduction du temps des conseils, %"
+       },
+       "values": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18",
+        "21"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Conspirator",
+    "fr": "Conspirateur"
+   },
+   "icon": "icons/titles/poison-skull.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Commander] Poison and Burn Damage +**2.3 → 35**%, Physical Damage -**1.3 → 20**%",
+    "fr": "[Commandant] Dégâts de poison et de brûlure +**2,3 → 35**%, dégâts physiques -**1,3 → 20**%"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Poison and Burn bonus, %",
+      "fr": "Bonus de poison et de brûlure, %"
+     },
+     "values": [
+      "2.3",
+      "4.6",
+      "7",
+      "9.3",
+      "11.6",
+      "14",
+      "16.3",
+      "18.6",
+      "21",
+      "23.3",
+      "25.6",
+      "28",
+      "30.3",
+      "32.6",
+      "35"
+     ]
+    },
+    {
+     "label": {
+      "en": "Physical Damage reduction, %",
+      "fr": "Réduction des dégâts physiques, %"
+     },
+     "values": [
+      "1.3",
+      "2.6",
+      "4",
+      "5.3",
+      "6.6",
+      "8",
+      "9.3",
+      "10.6",
+      "12",
+      "13.3",
+      "14.6",
+      "16",
+      "17.3",
+      "18.6",
+      "20"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "[Commander] Physical Damage cannot be decreased further"
+    ],
+    "fr": [
+     "[Commandant] Les dégâts physiques ne peuvent plus être réduits davantage"
+    ]
+   },
+   "number": 3,
+   "skills": [
+    {
+     "name": {
+      "en": "Treason",
+      "fr": "Trahison"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[First 4 round(s)] [Against 2 Enemy Unit(s)] **14.3 → 100**% chance of succumbing to Madness each round",
+      "fr": "[4 premiers rounds] [Contre 2 unités ennemies] **14,3 → 100**% de chances de les faire sombrer dans la Folie chaque round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "14.3",
+        "28.6",
+        "42.9",
+        "57.1",
+        "71.4",
+        "85.7",
+        "100"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Trickery",
+      "fr": "Fourberie"
+     },
+     "icon": "icons/skills/dizzy.webp",
+     "rounds": "3, 6, 9",
+     "desc": {
+      "en": "[Against 1 Enemy Unit(s)] Deals **60 → 420**% Physical Damage once. **50**% chance to inflict Madness for 1 round(s)",
+      "fr": "[Contre 1 unité ennemie] Inflige **60 → 420**% de dégâts physiques une fois, avec **50**% de chances de provoquer la Folie pendant 1 round"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage, %",
+        "fr": "Dégâts, %"
+       },
+       "values": [
+        "60",
+        "120",
+        "180",
+        "240",
+        "300",
+        "360",
+        "420"
+       ]
+      },
+      {
+       "label": {
+        "en": "Madness chance, %",
+        "fr": "Chance de Folie, %"
+       },
+       "values": [
+        "50"
+       ],
+       "all_levels": true
+      }
+     ],
+     "tag": "Might"
+    }
+   ]
+  },
+  {
+   "name": {
+    "en": "Corsair of Umbar",
+    "fr": "Corsaire d'Umbar"
+   },
+   "icon": "icons/titles/cutlass.webp",
+   "rounds": null,
+   "desc": {
+    "en": "[Each Round] [Allied Ranged Units] **3.3 → 50**% chance to gain Follow-up, but only deals minimum damage",
+    "fr": "[Chaque round] [Unités à distance alliées] **3,3 → 50**% de chances d'obtenir une attaque supplémentaire, qui n'inflige que des dégâts minimaux"
+   },
+   "table": [
+    {
+     "label": {
+      "en": "Chance, %",
+      "fr": "Chance, %"
+     },
+     "values": [
+      "3.3",
+      "6.6",
+      "10",
+      "13.3",
+      "16.6",
+      "20",
+      "23.3",
+      "26.6",
+      "30",
+      "33.3",
+      "36.6",
+      "40",
+      "43.3",
+      "46.6",
+      "50"
+     ]
+    }
+   ],
+   "effect15": {
+    "en": [
+     "Focus +15"
+    ],
+    "fr": [
+     "Concentration +15"
+    ]
+   },
+   "number": 4,
+   "skills": [
+    {
+     "name": {
+      "en": "Logistics",
+      "fr": "Logistique"
+     },
+     "icon": "icons/skills/charging-warrior.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Army] Siege +**1 → 7**",
+      "fr": "[Armée] Siège +**1 → 7**"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Siege bonus",
+        "fr": "Bonus de siège"
+       },
+       "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+       ]
+      }
+     ],
+     "tag": null
+    },
+    {
+     "name": {
+      "en": "Evil Alliance",
+      "fr": "Alliance maléfique"
+     },
+     "icon": "icons/skills/arrow-shield.webp",
+     "rounds": null,
+     "desc": {
+      "en": "[Evil Men and Orcs] Damage received -**2 → 14**%",
+      "fr": "[Hommes mauvais et Orques] Dégâts reçus -**2 → 14**%"
+     },
+     "table": [
+      {
+       "label": {
+        "en": "Damage received reduction, %",
+        "fr": "Réduction des dégâts reçus, %"
+       },
+       "values": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+       ]
+      }
+     ],
+     "tag": null
+    }
+   ]
+  }
+ ]
+}
