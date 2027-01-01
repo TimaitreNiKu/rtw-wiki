@@ -181,6 +181,17 @@
     });
   });
 
+  var bc = $('bcmd');
+  if (bc) {
+    bc.addEventListener('input', function () {
+      var c = +bc.value;
+      if (!(c > 0) || c > 200) return;
+      document.querySelectorAll('.troops b[data-k]').forEach(function (b) {
+        b.textContent = Math.round(c * b.dataset.k).toLocaleString(document.documentElement.lang);
+      });
+    });
+  }
+
   load(); normalize(); render();
   } catch (err) { __box(String(err && err.message || err)); }
 })();
