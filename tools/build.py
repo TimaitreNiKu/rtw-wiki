@@ -37,6 +37,9 @@ T = {
   "vs_pick": "Choisissez un adversaire pour savoir si votre build est faible, moyen ou fort contre lui.", "vs_empty": "Placez d'abord des points de talent dans l'arbre.", "vs_fort": "Fort", "vs_moyen": "Moyen", "vs_faible": "Faible",
   "vs_msg_up": "Contre {o}, il devrait vous rester environ {n} % d'armée de plus qu'à lui.", "vs_msg_down": "Contre {o}, il devrait lui rester environ {n} % d'armée de plus qu'à vous.", "vs_msg_even": "Contre {o}, les pertes devraient être à peu près égales.",
   "vs_tip": "Il vous reste {f} points. Le meilleur choix contre lui : {t}.", "vs_left": "Il vous reste {f} points à placer.",
+  "b_h": "Builds conseillés", "b_pvp": "PvP", "b_pve": "PvE", "b_pvp_s": "Contre les autres commandants", "b_pve_s": "Contre les garnisons des territoires de niveau 9", "b_army": "Armée", "b_tal": "Talents", "b_gear": "Équipement, 5 étoiles", "b_load": "Charger dans le simulateur", "b_strong": "Fort contre", "b_weak": "Faible contre",
+  "b_r_pvp": "Prend l'avantage contre {n} commandants sur 67 (tous équipés).", "b_r_pve": "Bat en moyenne {n} garnisons d'affilée sans se reposer. Un territoire de niveau 9 en a 2 : réussi {p} % du temps, avec {l} % de l'armée restante.",
+  "b_note": "Meilleurs builds trouvés en combats simulés, niveau 50 et respect 25. Le résultat dépend de votre équipement : à moins de 5 étoiles, il sera plus faible.",
   "vs_gear": "Équipement", "vs_g1": "Conseillé, 5 étoiles", "vs_g0": "Aucun", "vs_g1n": "Pour les deux commandants", "vs_g0n": "Ni pour vous, ni pour lui", "vs_gh": "Équipement conseillé", "vs_gs": "Le meilleur ensemble trouvé en combats simulés, tous adversaires confondus, 5 étoiles en statistiques et en effet. Il change avec l'armée choisie.",
   "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, contre un bon build adverse. Un autre équipement et le hasard peuvent changer le résultat.",
   "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
@@ -68,6 +71,9 @@ T = {
   "vs_pick": "Choose an opponent to see whether your build is weak, average or strong against them.", "vs_empty": "Spend some talent points in the tree first.", "vs_fort": "Strong", "vs_moyen": "Average", "vs_faible": "Weak",
   "vs_msg_up": "Against {o}, you should keep about {n}% more of your army than they do.", "vs_msg_down": "Against {o}, they should keep about {n}% more of their army than you do.", "vs_msg_even": "Against {o}, losses should be about even.",
   "vs_tip": "You have {f} points left. Best pick against them: {t}.", "vs_left": "You have {f} points left to spend.",
+  "b_h": "Recommended builds", "b_pvp": "PvP", "b_pve": "PvE", "b_pvp_s": "Against other commanders", "b_pve_s": "Against level 9 land garrisons", "b_army": "Army", "b_tal": "Talents", "b_gear": "Equipment, 5 stars", "b_load": "Load in the simulator", "b_strong": "Strong against", "b_weak": "Weak against",
+  "b_r_pvp": "Comes out ahead against {n} of 67 commanders (all equipped).", "b_r_pve": "Beats {n} garrisons in a row on average without resting. A level 9 land has 2: cleared {p}% of the time, with {l}% of the army left.",
+  "b_note": "Best builds found in simulated battles at level 50, respect 25. The result depends on your equipment: below 5 stars it will be weaker.",
   "vs_gear": "Equipment", "vs_g1": "Recommended, 5 stars", "vs_g0": "None", "vs_g1n": "For both commanders", "vs_g0n": "Neither for you nor for them", "vs_gh": "Recommended equipment", "vs_gs": "The best set found in simulated battles across all opponents, with 5-star stats and effect. It changes with the army you pick.",
   "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, against a good opposing build. Different equipment and luck can change the outcome.",
   "stars_h": "Stats by star", "stars": "Stars", "eff1": "Effect", "effn": "Possible effects", "eff_note": "Values from 0 to 5 stars.", "cost_h": "Recruitment cost", "cost_note": "For one squad.", "wood": "Wood", "ore": "Ore", "grain": "Grain", "gold": "Gold", "time": "Time", "all_lv": "at all levels",
@@ -112,6 +118,7 @@ if os.path.isdir(_hd):
 _td = os.path.dirname(os.path.abspath(__file__))
 ITEM_DATA = json.load(open(os.path.join(_td, "items.json"), encoding="utf-8"))
 MATCH = json.load(open(os.path.join(_td, "matchups.json"), encoding="utf-8"))
+BUILDS = json.load(open(os.path.join(_td, "builds.json"), encoding="utf-8"))
 UNIT_COST = json.load(open(os.path.join(_td, "units_cost.json"), encoding="utf-8"))
 import math
 def _fmt(x):
@@ -164,7 +171,7 @@ def shell(ctx, title, body, desc="", active=""):
 <meta name="description" content="{esc(desc or t['sub'])}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{ctx.root}assets/style.css?v=3">
+<link rel="stylesheet" href="{ctx.root}assets/style.css?v=4">
 <link rel="icon" href="{ctx.root}assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -343,7 +350,33 @@ def sim_html(ctx, slug):
 <div class="btns"><button type="button" id="b-reset">{t["sim_reset"]}</button><button type="button" id="b-copy">{t["sim_copy"]}</button></div></div>
 <div class="simbody"><div class="tree" id="tree"></div><aside class="panel2" id="panel"></aside></div>
 <script type="application/json" id="sim-data">{data}</script>
-<script src="{ctx.root}assets/sim.js?v=4" defer></script></section>'''
+<script src="{ctx.root}assets/sim.js?v=5" defer></script></section>'''
+
+def builds_html(ctx, slug):
+    if slug not in BUILDS: return ""
+    t = T[ctx.lang]; lang = ctx.lang; by = {it[2]: it for it in ITEMS}; out = ""
+    num = lambda x: (f"{x:.1f}".replace(".", ",") if lang == "fr" else f"{x:.1f}")
+    pc = (lambda x: f"{x} %") if lang == "fr" else (lambda x: f"{x}%")
+    links = lambda xs: ", ".join(f'<a href="{ctx.lp}heroes/{o}/">{esc(hero_name(o, lang))}</a>' for o in xs)
+    for kind in ("pvp", "pve"):
+        b = BUILDS[slug][kind]; p = b["pts"]; tal = ""
+        for i, ti in enumerate(HERO_JSON[slug]["titles"]):
+            if not p[i * 3]: continue
+            sk = ", ".join(f'{esc(k["name"][lang])} <b>{p[i * 3 + 1 + j]}</b>' for j, k in enumerate(ti["skills"]) if p[i * 3 + 1 + j])
+            tal += f'<li><span>{esc(ti["name"][lang])} <b>{p[i * 3]}</b></span>{f"<small>{sk}</small>" if sk else ""}</li>'
+        army = ", ".join(f"{esc(n)} {pc(q)}" for n, q in b["army"])
+        gear = "".join(f'<a class="chip" href="{ctx.lp}items/{a}/">{img_tag(iimg(by[a][1]), by[a][0])}<span>{esc(by[a][0])}{f"<small>{esc(e)}</small>" if e else ""}</span></a>' for a, e in b["gear"])
+        if kind == "pvp":
+            res = f'<p>{t["b_r_pvp"].format(n=b["wins"])}</p>' + (f'<p><b class="up">{t["b_strong"]}</b> {links(b["best"])}</p>' if b["best"] else "") + (f'<p><b class="down">{t["b_weak"]}</b> {links(b["worst"])}</p>' if b["worst"] else "")
+        else:
+            res = f'<p>{t["b_r_pve"].format(n=num(b["beat"]), p=b["clear"], l=b["left"])}</p>'
+        link = "l=50&amp;r=25&amp;t=" + ",".join(str(p[i * 3]) for i in range(4)) + "&amp;s=" + ",".join(f"{p[i * 3 + 1]}.{p[i * 3 + 2]}" for i in range(4))
+        own = 1 if b["army"][0][0] == "Oathbreaker" and len(b["army"]) == 1 else 0
+        out += f'''<article class="bld"><header><h3>{t["b_" + kind]}</h3><p>{t["b_" + kind + "_s"]}</p></header>
+<div class="bres">{res}</div><h4>{t["b_army"]}</h4><p>{army}</p><h4>{t["b_tal"]}</h4><ul class="btal">{tal}</ul>
+<h4>{t["b_gear"]}</h4><div class="chips">{gear}</div>
+<button type="button" class="bload" data-b="{link}" data-own="{own}">{t["b_load"]}</button></article>'''
+    return f'<section class="blds" id="builds"><h2 class="sh">{t["b_h"]}</h2><div class="bgrid">{out}</div><p class="note">{t["b_note"]}</p></section>'
 
 def vs_html(ctx, slug):
     if slug not in MATCH["m"]: return ""
@@ -418,7 +451,7 @@ def page_hero(lang, h):
 <ul class="facts"><li><span>{t['race']}</span><b>{esc(rl)}</b></li><li><span>{t['role']}</span><b>{esc(rol)}</b></li><li><span>{t['faction']}</span><b>{t[side_of(slug)]}</b></li></ul>
 {stats_html(ctx, slug)}{'' if slug in HERO_JSON else f'<p class="note">{t["hero_note"]}</p>'}
 {f'<h2 class="sh sm">{t["signature"]}</h2><div class="sigs">{sig_html}</div>' if sig else ''}</div></article>
-{sim_html(ctx, slug)}{vs_html(ctx, slug)}{titles_html(ctx, slug)}{divider()}<h2 class="sh">{t['compat']}</h2>{groups}
+{builds_html(ctx, slug)}{sim_html(ctx, slug)}{vs_html(ctx, slug)}{titles_html(ctx, slug)}{divider()}<h2 class="sh">{t['compat']}</h2>{groups}
 {f'<h2 class="sh">{t["same_race_units"]}</h2><div class="chips">{units_html}</div>' if units else ''}
 {f'<h2 class="sh">{t["same_race_heroes"]}</h2><div class="chips">{peers_html}</div>' if peers else ''}'''
     write(f"{lang}/heroes/{slug}", shell(ctx, name, body, f"{name} — {rl}", "heroes"))

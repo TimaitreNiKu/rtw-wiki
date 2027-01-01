@@ -173,6 +173,14 @@
     else window.prompt('', url);
   });
 
+  document.querySelectorAll('.bload').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!decode(b.dataset.b)) return;
+      var o = $('vs-own'); if (o) { o.value = b.dataset.own; }
+      normalize(); render(); $('sim').scrollIntoView();
+    });
+  });
+
   load(); normalize(); render();
   } catch (err) { __box(String(err && err.message || err)); }
 })();
