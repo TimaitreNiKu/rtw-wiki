@@ -37,7 +37,8 @@ T = {
   "vs_pick": "Choisissez un adversaire pour savoir si votre build est faible, moyen ou fort contre lui.", "vs_empty": "Placez d'abord des points de talent dans l'arbre.", "vs_fort": "Fort", "vs_moyen": "Moyen", "vs_faible": "Faible",
   "vs_msg_up": "Contre {o}, il devrait vous rester environ {n} % d'armée de plus qu'à lui.", "vs_msg_down": "Contre {o}, il devrait lui rester environ {n} % d'armée de plus qu'à vous.", "vs_msg_even": "Contre {o}, les pertes devraient être à peu près égales.",
   "vs_tip": "Il vous reste {f} points. Le meilleur choix contre lui : {t}.", "vs_left": "Il vous reste {f} points à placer.",
-  "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, sans équipement, contre un bon build adverse. L'équipement et le hasard peuvent changer le résultat.",
+  "vs_gear": "Équipement", "vs_g1": "Conseillé, 5 étoiles", "vs_g0": "Aucun", "vs_g1n": "Pour les deux commandants", "vs_g0n": "Ni pour vous, ni pour lui", "vs_gh": "Équipement conseillé", "vs_gs": "Le meilleur ensemble trouvé en combats simulés, tous adversaires confondus, 5 étoiles en statistiques et en effet. Il change avec l'armée choisie.",
+  "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, contre un bon build adverse. Un autre équipement et le hasard peuvent changer le résultat.",
   "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
  },
  "en": {
@@ -67,7 +68,8 @@ T = {
   "vs_pick": "Choose an opponent to see whether your build is weak, average or strong against them.", "vs_empty": "Spend some talent points in the tree first.", "vs_fort": "Strong", "vs_moyen": "Average", "vs_faible": "Weak",
   "vs_msg_up": "Against {o}, you should keep about {n}% more of your army than they do.", "vs_msg_down": "Against {o}, they should keep about {n}% more of their army than you do.", "vs_msg_even": "Against {o}, losses should be about even.",
   "vs_tip": "You have {f} points left. Best pick against them: {t}.", "vs_left": "You have {f} points left to spend.",
-  "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, without equipment, against a good opposing build. Equipment and luck can change the outcome.",
+  "vs_gear": "Equipment", "vs_g1": "Recommended, 5 stars", "vs_g0": "None", "vs_g1n": "For both commanders", "vs_g0n": "Neither for you nor for them", "vs_gh": "Recommended equipment", "vs_gs": "The best set found in simulated battles across all opponents, with 5-star stats and effect. It changes with the army you pick.",
+  "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, against a good opposing build. Different equipment and luck can change the outcome.",
   "stars_h": "Stats by star", "stars": "Stars", "eff1": "Effect", "effn": "Possible effects", "eff_note": "Values from 0 to 5 stars.", "cost_h": "Recruitment cost", "cost_note": "For one squad.", "wood": "Wood", "ore": "Ore", "grain": "Grain", "gold": "Gold", "time": "Time", "all_lv": "at all levels",
  },
 }
@@ -162,7 +164,7 @@ def shell(ctx, title, body, desc="", active=""):
 <meta name="description" content="{esc(desc or t['sub'])}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{ctx.root}assets/style.css?v=2">
+<link rel="stylesheet" href="{ctx.root}assets/style.css?v=3">
 <link rel="icon" href="{ctx.root}assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -350,18 +352,24 @@ def vs_html(ctx, slug):
     for side in ("good", "evil"):
         hs = sorted((h for h in HEROES if side_of(h[0]) == side and h[0] in opp), key=lambda h: (-h[2], hero_name(h[0], lang)))
         groups += f'<optgroup label="{t[side]}">' + "".join(f'<option value="{opp.index(h[0])}">{esc(hero_name(h[0], lang))}</option>' for h in hs) + "</optgroup>"
-    army = lambda s: ", ".join(f"{n} {p} %" if lang == "fr" else f"{n} {p}%" for n, p in MATCH["army"][s])
+    army = lambda s, k: ", ".join(f"{n} {p} %" if lang == "fr" else f"{n} {p}%" for n, p in MATCH[k][s])
     names = [x["name"][lang] for ti in HERO_JSON[slug]["titles"] for x in [ti] + ti["skills"]]
-    data = {"slug": slug, "self": opp.index(slug), "m": MATCH["m"][slug], "armies": [army(s) for s in opp], "names": names, "i18n": {k: v for k, v in t.items() if k.startswith("vs_")}}
+    data = {"slug": slug, "self": opp.index(slug), "m": [MATCH["m"][slug], MATCH["g"][slug]], "armies": [[army(s, k) for s in opp] for k in ("army", "garmy")], "names": names, "i18n": {k: v for k, v in t.items() if k.startswith("vs_")}}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     arm = f'<option value="0">{t["vs_std"]}</option><option value="1">{t["vs_oa"]}</option>'
+    by = {it[2]: it for it in ITEMS}
+    def gcard(islug, eff):
+        it = by[islug]
+        return f'<a class="sig" href="{ctx.lp}items/{islug}/">{img_tag(iimg(it[1]), it[0])}<div><b>{esc(it[0])}</b><small>{esc(tr(SLOT_L, lang, it[3]))}{" · " + esc(eff) if eff else ""}</small></div></a>'
+    gear = "".join(f'<div class="vsgear" data-own="{i}"{" hidden" if i else ""}>' + "".join(gcard(a, b) for a, b in g) + "</div>" for i, g in enumerate(MATCH["gear"][slug]))
     return f'''<section class="vs" id="vs"><h3>{t["vs_h"]}</h3><div class="vsform">
 <label>{t["vs_opp"]}<select id="vs-opp"><option value="">{t["vs_choose"]}</option>{groups}</select></label>
 <label>{t["vs_own"]}<select id="vs-own">{arm}</select><small id="vs-own-note"></small></label>
-<label>{t["vs_army"]}<select id="vs-army">{arm}</select><small id="vs-army-note"></small></label></div>
-<div class="vsout" id="vs-out" aria-live="polite"></div><p class="note">{t["vs_note"]}</p>
+<label>{t["vs_army"]}<select id="vs-army">{arm}</select><small id="vs-army-note"></small></label>
+<label>{t["vs_gear"]}<select id="vs-gear"><option value="1">{t["vs_g1"]}</option><option value="0">{t["vs_g0"]}</option></select><small id="vs-gear-note"></small></label></div>
+<div class="vsout" id="vs-out" aria-live="polite"></div><div id="vs-gbox"><h4>{t["vs_gh"]}</h4>{gear}<p class="note">{t["vs_gs"]}</p></div><p class="note">{t["vs_note"]}</p>
 <script type="application/json" id="vs-data">{js}</script>
-<script src="{ctx.root}assets/versus.js?v=1" defer></script></section>'''
+<script src="{ctx.root}assets/versus.js?v=2" defer></script></section>'''
 
 def titles_html(ctx, slug):
     d = HERO_JSON.get(slug)

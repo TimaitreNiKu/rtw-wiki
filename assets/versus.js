@@ -4,9 +4,9 @@
   if (!el) return;
   var V = JSON.parse(el.textContent), I = V.i18n, $ = function (id) { return document.getElementById(id); };
   var KEY = 'vs-' + V.slug, LIM = 20, build = null;
-  function pct(n) { return (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n); }
-  // m = 2 armées × (adversaires × 2 armées) × [base, 12 talents] ; valeurs en points de % d'armée restante
-  function row(opp) { return V.m[+$('vs-own').value][opp * 2 + (+$('vs-army').value)]; }
+  function gear() { return +$('vs-gear').value; }
+  // m = [sans, avec équipement] × 2 armées × (adversaires × 2 armées) × [base, 12 talents] ; valeurs en points de % d'armée restante
+  function row(opp) { return V.m[gear()][+$('vs-own').value][opp * 2 + (+$('vs-army').value)]; }
   function feats(b) {
     var x = [];
     b.t.forEach(function (t, i) { x.push(t / 15); b.s[i].forEach(function (s) { x.push(s / 7); }); });
@@ -28,10 +28,13 @@
   function draw() {
     if (!build) return;
     var o = $('vs-opp').value, box = $('vs-out');
-    try { localStorage.setItem(KEY, [o, $('vs-own').value, $('vs-army').value].join('|')); } catch (e) {}
-    $('vs-own-note').textContent = +$('vs-own').value ? I.vs_oath : V.armies[V.self];
+    try { localStorage.setItem(KEY, [o, $('vs-own').value, $('vs-army').value, $('vs-gear').value].join('|')); } catch (e) {}
+    $('vs-own-note').textContent = +$('vs-own').value ? I.vs_oath : V.armies[gear()][V.self];
+    $('vs-gear-note').textContent = gear() ? I.vs_g1n : I.vs_g0n;
+    $('vs-gbox').hidden = !gear();
+    document.querySelectorAll('.vsgear').forEach(function (g) { g.hidden = g.dataset.own !== $('vs-own').value; });
     if (o === '') { box.className = 'vsout'; box.innerHTML = '<p class="vsmsg">' + I.vs_pick + '</p>'; $('vs-army-note').textContent = ''; return; }
-    $('vs-army-note').textContent = +$('vs-army').value ? I.vs_oath : V.armies[o];
+    $('vs-army-note').textContent = +$('vs-army').value ? I.vs_oath : V.armies[gear()][o];
     if (!build.spent) { box.className = 'vsout'; box.innerHTML = '<p class="vsmsg">' + I.vs_empty + '</p>'; return; }
     var r = row(+o), s = Math.round(score(r, feats(build))), c = cls(s), name = $('vs-opp').selectedOptions[0].textContent, t = tip(r);
     box.className = 'vsout ' + c;
@@ -41,8 +44,8 @@
     if (build.free > 0) box.querySelector('.vstip').textContent = t ? I.vs_tip.replace('{f}', build.free).replace('{t}', t.n) : I.vs_left.replace('{f}', build.free);
   }
   document.addEventListener('rtw-build', function (e) { build = e.detail; draw(); });
-  ['vs-opp', 'vs-own', 'vs-army'].forEach(function (id) { $(id).addEventListener('change', draw); });
-  try { var v = (localStorage.getItem(KEY) || '').split('|'); if (v.length === 3) { $('vs-opp').value = v[0]; $('vs-own').value = v[1]; $('vs-army').value = v[2]; } } catch (e) {}
+  ['vs-opp', 'vs-own', 'vs-army', 'vs-gear'].forEach(function (id) { $(id).addEventListener('change', draw); });
+  try { var v = (localStorage.getItem(KEY) || '').split('|'); if (v.length >= 3) { $('vs-opp').value = v[0]; $('vs-own').value = v[1]; $('vs-army').value = v[2]; if (v[3]) $('vs-gear').value = v[3]; } } catch (e) {}
   if ($('vs-opp').selectedIndex < 0) $('vs-opp').value = '';
   if (window.rtwBuild) { build = window.rtwBuild; draw(); }
 })();
