@@ -14,6 +14,7 @@ Ouvre `index.html` ou déploie le dossier tel quel.
 - 68 héros (36 du Bien, 32 du Mal), 169 objets, 101 unités, 685 pages.
 - Statistiques, titres, compétences et simulateur pour les 68 héros.
 - Statistiques (0 à 5 étoiles) et effets pour les 169 objets ; coûts de recrutement pour 76 unités.
+- Bloc « Qui affrontez-vous ? » : verdict Faible / Moyen / Fort selon le build (`tools/matchups.json`, estimations issues de combats simulés).
 - Filtres + recherche sur les listes ; fiches détaillées pour chaque entrée.
 
 ## Modifier les données

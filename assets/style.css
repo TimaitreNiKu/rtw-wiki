@@ -251,3 +251,21 @@ html{-webkit-text-size-adjust:100%}
 .ctl button:first-child,.ctl button:nth-child(2){min-width:48px;font-size:1.2rem}
 @media(max-width:900px){.simbody{grid-template-columns:minmax(0,1fr)}.panel2{position:static;order:-1}.tree{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.simbar input[type=range]{width:100%}.simbar label{width:100%;justify-content:space-between}.simbar label input{flex:1;margin:0 .4rem}.btns{margin-left:0;width:100%}.btns button{flex:1}.panel2{position:static}.ctl button{flex:1;min-height:46px}}
+/* Affronter */
+.vs{margin-top:1rem;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,var(--panel),var(--bg2));padding:1.1rem}
+.vs h3{margin:0 0 .8rem;color:var(--gold2);font-size:1.15rem}
+.vsform{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}
+.vsform label{display:flex;flex-direction:column;gap:.3rem;color:var(--mute);font-size:.9rem;min-width:0}
+.vsform select{width:100%;min-height:44px;background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:.5rem .6rem;font:inherit;font-size:1rem}
+.vsform small{font-size:.82rem;line-height:1.3}
+.vsout{margin-top:1rem;border-radius:10px;border:1px solid var(--line);background:#0f0b07;padding:1rem;text-align:center;--c:var(--mute)}
+.vsout.fort{--c:#63c174}.vsout.moyen{--c:#e3b341}.vsout.faible{--c:#e5675b}
+.vsout.fort,.vsout.moyen,.vsout.faible{border-color:var(--c)}
+.vsv{font-family:var(--disp);font-size:2rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:0 0 .6rem;line-height:1.1}
+.vsbar{position:relative;height:10px;border-radius:6px;max-width:520px;margin:0 auto;background:linear-gradient(90deg,#8d3a32 0 40%,#8a6a22 40% 60%,#37733f 60%)}
+.vsbar i{position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--text);border:3px solid var(--c);transform:translate(-50%,-50%);transition:left .25s}
+.vsends{display:flex;justify-content:space-between;max-width:520px;margin:.45rem auto 0;color:var(--mute);font-size:.82rem}
+.vsmsg{margin:.8rem 0 0}.vstip{margin:.4rem 0 0;color:var(--gold2)}
+.vs .note{margin:.8rem 0 0;font-size:.9rem}
+@media(max-width:720px){.vsform{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.vsbar i{transition:none}}

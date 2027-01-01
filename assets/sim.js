@@ -88,6 +88,8 @@
     $('v-free').parentNode.classList.toggle('zero', free() === 0);
     panel();
     save();
+    window.rtwBuild = { t: S.t.slice(), s: S.s.map(function (a) { return a.slice(); }), free: free(), spent: spent(), open: D.titles.map(function (t, i) { return unlocked(i); }) };
+    document.dispatchEvent(new CustomEvent('rtw-build', { detail: window.rtwBuild }));
   }
 
   function panel() {

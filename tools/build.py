@@ -33,7 +33,12 @@ T = {
   "sim_locked_r": "Verrouillé : respect {r} requis", "sim_locked_t": "Verrouillé : 2 niveaux du titre requis", "sim_current": "Niveau actuel",
   "sim_none": "Aucun point investi.", "sim_max": "Max", "sim_clear": "Retirer tout", "sim_pick": "Touchez un nœud pour le sélectionner.", "sim_lv": "Niv.",
  "titles_h": "Titres et compétences par niveau", "level": "Niveau", "rounds": "Rounds", "title": "Titre", "skill": "Compétence",
-  "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
+  "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "vs_h": "Qui affrontez-vous ?", "vs_opp": "Adversaire", "vs_choose": "Choisir un commandant…", "vs_own": "Votre armée", "vs_army": "Son armée", "vs_std": "Armée classique", "vs_oa": "100 % Parjures", "vs_oath": "Oathbreaker 100 %",
+  "vs_pick": "Choisissez un adversaire pour savoir si votre build est faible, moyen ou fort contre lui.", "vs_empty": "Placez d'abord des points de talent dans l'arbre.", "vs_fort": "Fort", "vs_moyen": "Moyen", "vs_faible": "Faible",
+  "vs_msg_up": "Contre {o}, il devrait vous rester environ {n} % d'armée de plus qu'à lui.", "vs_msg_down": "Contre {o}, il devrait lui rester environ {n} % d'armée de plus qu'à vous.", "vs_msg_even": "Contre {o}, les pertes devraient être à peu près égales.",
+  "vs_tip": "Il vous reste {f} points. Le meilleur choix contre lui : {t}.", "vs_left": "Il vous reste {f} points à placer.",
+  "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, sans équipement, contre un bon build adverse. L'équipement et le hasard peuvent changer le résultat.",
+  "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
  },
  "en": {
   "site": "Chronicles of Middle-earth", "sub": "Knowledge base — LOTR: Rise to War · Good and Evil",
@@ -58,7 +63,12 @@ T = {
   "sim_locked_r": "Locked: respect {r} required", "sim_locked_t": "Locked: needs 2 levels in its title", "sim_current": "Current level",
   "sim_none": "No points spent.", "sim_max": "Max", "sim_clear": "Remove all", "sim_pick": "Tap a node to select it.", "sim_lv": "Lv.",
  "titles_h": "Titles and skills by level", "level": "Level", "rounds": "Rounds", "title": "Title", "skill": "Skill",
-  "effect15": "Effect at level 15", "also_on": "Also on", "might": "Might", "focus": "Focus", "speed_s": "Speed", "per_lv": "/lv", "stars_h": "Stats by star", "stars": "Stars", "eff1": "Effect", "effn": "Possible effects", "eff_note": "Values from 0 to 5 stars.", "cost_h": "Recruitment cost", "cost_note": "For one squad.", "wood": "Wood", "ore": "Ore", "grain": "Grain", "gold": "Gold", "time": "Time", "all_lv": "at all levels",
+  "effect15": "Effect at level 15", "also_on": "Also on", "might": "Might", "focus": "Focus", "speed_s": "Speed", "per_lv": "/lv", "vs_h": "Who are you facing?", "vs_opp": "Opponent", "vs_choose": "Choose a commander…", "vs_own": "Your army", "vs_army": "Their army", "vs_std": "Standard army", "vs_oa": "100% Oathbreaker", "vs_oath": "Oathbreaker 100%",
+  "vs_pick": "Choose an opponent to see whether your build is weak, average or strong against them.", "vs_empty": "Spend some talent points in the tree first.", "vs_fort": "Strong", "vs_moyen": "Average", "vs_faible": "Weak",
+  "vs_msg_up": "Against {o}, you should keep about {n}% more of your army than they do.", "vs_msg_down": "Against {o}, they should keep about {n}% more of their army than you do.", "vs_msg_even": "Against {o}, losses should be about even.",
+  "vs_tip": "You have {f} points left. Best pick against them: {t}.", "vs_left": "You have {f} points left to spend.",
+  "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, without equipment, against a good opposing build. Equipment and luck can change the outcome.",
+  "stars_h": "Stats by star", "stars": "Stars", "eff1": "Effect", "effn": "Possible effects", "eff_note": "Values from 0 to 5 stars.", "cost_h": "Recruitment cost", "cost_note": "For one squad.", "wood": "Wood", "ore": "Ore", "grain": "Grain", "gold": "Gold", "time": "Time", "all_lv": "at all levels",
  },
 }
 RACE_L = {
@@ -99,6 +109,7 @@ if os.path.isdir(_hd):
             HERO_JSON[_f[:-5]] = json.load(open(os.path.join(_hd, _f), encoding="utf-8"))
 _td = os.path.dirname(os.path.abspath(__file__))
 ITEM_DATA = json.load(open(os.path.join(_td, "items.json"), encoding="utf-8"))
+MATCH = json.load(open(os.path.join(_td, "matchups.json"), encoding="utf-8"))
 UNIT_COST = json.load(open(os.path.join(_td, "units_cost.json"), encoding="utf-8"))
 import math
 def _fmt(x):
@@ -151,7 +162,7 @@ def shell(ctx, title, body, desc="", active=""):
 <meta name="description" content="{esc(desc or t['sub'])}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{ctx.root}assets/style.css">
+<link rel="stylesheet" href="{ctx.root}assets/style.css?v=2">
 <link rel="icon" href="{ctx.root}assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -301,7 +312,7 @@ def table_html(ctx, rows, n):
 
 # Respect nécessaire pour ouvrir chaque titre (hypothèse pour le titre 2 : R1)
 UNLOCK_R = [0, 0, 3, 5]  # respect requis pour ouvrir chaque titre
-BONUS_POINTS = 2
+BONUS_POINTS = {"Leader": 0, "Support": 5}  # points de talent en plus selon le rôle (2 pour les autres)
 
 def sim_data(ctx, slug):
     d = HERO_JSON[slug]; lang = ctx.lang
@@ -317,7 +328,7 @@ def sim_data(ctx, slug):
     t = T[lang]
     i18n = {k: t[k] for k in ["sim_free", "sim_of", "sim_level", "sim_respect", "sim_reset", "sim_copy", "sim_copied", "sim_title", "sim_skill",
                               "sim_locked_r", "sim_locked_t", "sim_current", "sim_none", "sim_max", "sim_clear", "sim_pick", "rounds", "effect15", "sim_lv"]}
-    return {"slug": slug, "lang": lang, "bonus": BONUS_POINTS, "titles": titles, "i18n": i18n, "dec": "," if lang == "fr" else "."}
+    return {"slug": slug, "lang": lang, "bonus": BONUS_POINTS.get(HERO_BY[slug][4], 2), "titles": titles, "i18n": i18n, "dec": "," if lang == "fr" else "."}
 
 def sim_html(ctx, slug):
     if slug not in HERO_JSON: return ""
@@ -330,7 +341,27 @@ def sim_html(ctx, slug):
 <div class="btns"><button type="button" id="b-reset">{t["sim_reset"]}</button><button type="button" id="b-copy">{t["sim_copy"]}</button></div></div>
 <div class="simbody"><div class="tree" id="tree"></div><aside class="panel2" id="panel"></aside></div>
 <script type="application/json" id="sim-data">{data}</script>
-<script src="{ctx.root}assets/sim.js?v=3" defer></script></section>'''
+<script src="{ctx.root}assets/sim.js?v=4" defer></script></section>'''
+
+def vs_html(ctx, slug):
+    if slug not in MATCH["m"]: return ""
+    t = T[ctx.lang]; lang = ctx.lang; opp = MATCH["opp"]
+    groups = ""
+    for side in ("good", "evil"):
+        hs = sorted((h for h in HEROES if side_of(h[0]) == side and h[0] in opp), key=lambda h: (-h[2], hero_name(h[0], lang)))
+        groups += f'<optgroup label="{t[side]}">' + "".join(f'<option value="{opp.index(h[0])}">{esc(hero_name(h[0], lang))}</option>' for h in hs) + "</optgroup>"
+    army = lambda s: ", ".join(f"{n} {p} %" if lang == "fr" else f"{n} {p}%" for n, p in MATCH["army"][s])
+    names = [x["name"][lang] for ti in HERO_JSON[slug]["titles"] for x in [ti] + ti["skills"]]
+    data = {"slug": slug, "self": opp.index(slug), "m": MATCH["m"][slug], "armies": [army(s) for s in opp], "names": names, "i18n": {k: v for k, v in t.items() if k.startswith("vs_")}}
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    arm = f'<option value="0">{t["vs_std"]}</option><option value="1">{t["vs_oa"]}</option>'
+    return f'''<section class="vs" id="vs"><h3>{t["vs_h"]}</h3><div class="vsform">
+<label>{t["vs_opp"]}<select id="vs-opp"><option value="">{t["vs_choose"]}</option>{groups}</select></label>
+<label>{t["vs_own"]}<select id="vs-own">{arm}</select><small id="vs-own-note"></small></label>
+<label>{t["vs_army"]}<select id="vs-army">{arm}</select><small id="vs-army-note"></small></label></div>
+<div class="vsout" id="vs-out" aria-live="polite"></div><p class="note">{t["vs_note"]}</p>
+<script type="application/json" id="vs-data">{js}</script>
+<script src="{ctx.root}assets/versus.js?v=1" defer></script></section>'''
 
 def titles_html(ctx, slug):
     d = HERO_JSON.get(slug)
@@ -379,7 +410,7 @@ def page_hero(lang, h):
 <ul class="facts"><li><span>{t['race']}</span><b>{esc(rl)}</b></li><li><span>{t['role']}</span><b>{esc(rol)}</b></li><li><span>{t['faction']}</span><b>{t[side_of(slug)]}</b></li></ul>
 {stats_html(ctx, slug)}{'' if slug in HERO_JSON else f'<p class="note">{t["hero_note"]}</p>'}
 {f'<h2 class="sh sm">{t["signature"]}</h2><div class="sigs">{sig_html}</div>' if sig else ''}</div></article>
-{sim_html(ctx, slug)}{titles_html(ctx, slug)}{divider()}<h2 class="sh">{t['compat']}</h2>{groups}
+{sim_html(ctx, slug)}{vs_html(ctx, slug)}{titles_html(ctx, slug)}{divider()}<h2 class="sh">{t['compat']}</h2>{groups}
 {f'<h2 class="sh">{t["same_race_units"]}</h2><div class="chips">{units_html}</div>' if units else ''}
 {f'<h2 class="sh">{t["same_race_heroes"]}</h2><div class="chips">{peers_html}</div>' if peers else ''}'''
     write(f"{lang}/heroes/{slug}", shell(ctx, name, body, f"{name} — {rl}", "heroes"))
