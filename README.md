@@ -3,6 +3,8 @@
 Site 100 % statique (HTML/CSS/JS), FR + EN, sans build ni serveur.
 Ouvre `index.html` ou déploie le dossier tel quel.
 
+**En ligne :** https://timaitreniku.github.io/rtw-wiki/
+
 ## Déploiement gratuit
 - **Netlify** : app.netlify.com/drop → glisse le dossier.
 - **Cloudflare Pages** / **Vercel** : importe le dossier, aucune commande de build, dossier de sortie = racine.
