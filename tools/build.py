@@ -193,7 +193,14 @@ def _fix_href(m):
     if h == "" or h.endswith("/"): h += "index.html"
     return f'href="{h}"'
 
+def _local_img(content, root):
+    """Image locale (assets/img/) si elle existe, sinon celle du wiki d'origine."""
+    def f(m):
+        return f"{root}assets/img/{m.group(1)}" if os.path.exists(os.path.join(ROOT, "assets", "img", m.group(1))) else m.group(0)
+    return re.sub(re.escape(IMG_BASE) + r"/([\w./-]+\.(?:webp|png))", f, content)
+
 def write(ctx_path, content):
+    content = _local_img(content, "../" * (ctx_path.strip("/").count("/") + 1))
     content = re.sub(r'href="([^"]*)"', _fix_href, content)  # liens explicites : marche aussi en ouvrant les fichiers en local
     p = os.path.join(ROOT, ctx_path, "index.html")
     os.makedirs(os.path.dirname(p), exist_ok=True)

@@ -21,7 +21,7 @@ Ouvre `index.html` ou déploie le dossier tel quel.
 Édite `tools/data.py`, `tools/heroes/*.json`, `tools/items.json` ou `tools/units_cost.json`, puis lance `python3 tools/build.py` (régénère `fr/` et `en/`).
 
 ## Images
-Les images sont chargées depuis le wiki d'origine (lotr-wiki-iota.vercel.app). Si ce site disparaît, elles disparaîtront aussi :
-télécharge-les puis change `IMG_BASE` dans `tools/data.py`.
+Le site utilise les images de `assets/img/` quand elles y sont, sinon celles du wiki d'origine (lotr-wiki-iota.vercel.app).
+Pour tout récupérer : `python3 tools/build.py && python3 tools/images.py && python3 tools/build.py`.
 
 Attention : `tools/mkheroes.py` réécrit certains fichiers de `tools/heroes/` avec les anciens rounds. Ne le relance pas.
