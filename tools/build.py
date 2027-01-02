@@ -33,16 +33,16 @@ T = {
   "sim_locked_r": "Verrouillé : respect {r} requis", "sim_locked_t": "Verrouillé : 2 niveaux du titre requis", "sim_current": "Niveau actuel",
   "sim_none": "Aucun point investi.", "sim_max": "Max", "sim_clear": "Retirer tout", "sim_pick": "Touchez un nœud pour le sélectionner.", "sim_lv": "Niv.",
  "titles_h": "Titres et compétences par niveau", "level": "Niveau", "rounds": "Rounds", "title": "Titre", "skill": "Compétence",
-  "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "vs_h": "Qui affrontez-vous ?", "vs_opp": "Adversaire", "vs_choose": "Choisir un commandant…", "vs_own": "Votre armée", "vs_army": "Son armée", "vs_a0": "Avec unités neutres", "vs_a1": "Sans unité neutre", "vs_a2": "100 % Parjures",
+  "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "vs_wait": "Le verdict est en cours de recalcul avec les nouvelles armées. Il revient bientôt.", "vs_h": "Qui affrontez-vous ?", "vs_opp": "Adversaire", "vs_choose": "Choisir un commandant…", "vs_own": "Votre armée", "vs_army": "Son armée", "vs_a0": "Avec unités neutres", "vs_a1": "Sans unité neutre", "vs_a2": "100 % Parjures",
   "vs_pick": "Choisissez un adversaire pour savoir si votre build est faible, moyen ou fort contre lui.", "vs_empty": "Placez d'abord des points de talent dans l'arbre.", "vs_fort": "Fort", "vs_moyen": "Moyen", "vs_faible": "Faible",
   "vs_msg_up": "Contre {o}, il devrait vous rester environ {n} % d'armée de plus qu'à lui.", "vs_msg_down": "Contre {o}, il devrait lui rester environ {n} % d'armée de plus qu'à vous.", "vs_msg_even": "Contre {o}, les pertes devraient être à peu près égales.",
   "vs_tip": "Il vous reste {f} points. Le meilleur choix contre lui : {t}.", "vs_left": "Il vous reste {f} points à placer.",
   "b_sol": "soldats", "b_cmd": "Votre commandement", "b_cmd_s": "Il est affiché sur votre commandant en jeu. Le nombre de soldats s'y adapte.", "b_neu": "Avec unités neutres", "b_non": "Sans unité neutre", "b_same": "La meilleure armée n'a besoin d'aucune unité neutre.", "b_tag": "neutre", "b_neu_s": "Selon votre faction, les unités neutres peuvent être loin de vous : chaque build a donc aussi une armée sans elles. Une armée n'a jamais plus d'une unité T4 de faction.", "rk_pvp": "Classement PvP", "rk_pve": "Classement PvE", "rk_of": "{n} sur 68", "rk_sort": "Trier", "rk_s_pvp": "Meilleurs en PvP", "rk_s_pve": "Meilleurs en PvE", "b_alt_pvp": "Avantage contre {n} commandants sur 67.", "b_alt_pve": "{n} garnisons d'affilée, territoire réussi {p} % du temps.",
   "b_h": "Builds conseillés", "b_pvp": "PvP", "b_pve": "PvE", "b_pvp_s": "Contre les autres commandants", "b_pve_s": "Contre les garnisons des territoires de niveau 9", "b_army": "Armée", "b_tal": "Talents", "b_gear": "Équipement, 5 étoiles", "b_load": "Charger dans le simulateur", "b_strong": "Fort contre", "b_weak": "Faible contre",
   "b_r_pvp": "Prend l'avantage contre {n} commandants sur 67, tous équipés et avec leurs armées conseillées.", "b_r_pve": "Bat en moyenne {n} garnisons d'affilée sans se reposer. Un territoire de niveau 9 en a 2 : réussi {p} % du temps, avec {l} % de l'armée restante.",
-  "b_note": "Meilleurs builds trouvés en combats simulés, niveau 50 et respect 25. Le résultat dépend de votre équipement : à moins de 5 étoiles, il sera plus faible.",
+  "b_note": "Meilleurs builds trouvés en combats simulés : niveau 50, respect 25 et capacités des unités au niveau maximum. Le résultat dépend de votre équipement : à moins de 5 étoiles, il sera plus faible.",
   "vs_gear": "Équipement", "vs_g1": "Conseillé, 5 étoiles", "vs_g0": "Aucun", "vs_g1n": "Pour les deux commandants", "vs_g0n": "Ni pour vous, ni pour lui", "vs_gh": "Équipement conseillé", "vs_gs": "Le meilleur ensemble trouvé en combats simulés, tous adversaires confondus, 5 étoiles en statistiques et en effet.",
-  "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, contre un bon build adverse. Un autre équipement et le hasard peuvent changer le résultat.",
+  "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, capacités des unités au maximum, contre un bon build adverse. Un autre équipement et le hasard peuvent changer le résultat.",
   "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
  },
  "en": {
@@ -68,16 +68,16 @@ T = {
   "sim_locked_r": "Locked: respect {r} required", "sim_locked_t": "Locked: needs 2 levels in its title", "sim_current": "Current level",
   "sim_none": "No points spent.", "sim_max": "Max", "sim_clear": "Remove all", "sim_pick": "Tap a node to select it.", "sim_lv": "Lv.",
  "titles_h": "Titles and skills by level", "level": "Level", "rounds": "Rounds", "title": "Title", "skill": "Skill",
-  "effect15": "Effect at level 15", "also_on": "Also on", "might": "Might", "focus": "Focus", "speed_s": "Speed", "per_lv": "/lv", "vs_h": "Who are you facing?", "vs_opp": "Opponent", "vs_choose": "Choose a commander…", "vs_own": "Your army", "vs_army": "Their army", "vs_a0": "With neutral units", "vs_a1": "Without neutral units", "vs_a2": "100% Oathbreaker",
+  "effect15": "Effect at level 15", "also_on": "Also on", "might": "Might", "focus": "Focus", "speed_s": "Speed", "per_lv": "/lv", "vs_wait": "The verdict is being recalculated with the new armies. It will be back soon.", "vs_h": "Who are you facing?", "vs_opp": "Opponent", "vs_choose": "Choose a commander…", "vs_own": "Your army", "vs_army": "Their army", "vs_a0": "With neutral units", "vs_a1": "Without neutral units", "vs_a2": "100% Oathbreaker",
   "vs_pick": "Choose an opponent to see whether your build is weak, average or strong against them.", "vs_empty": "Spend some talent points in the tree first.", "vs_fort": "Strong", "vs_moyen": "Average", "vs_faible": "Weak",
   "vs_msg_up": "Against {o}, you should keep about {n}% more of your army than they do.", "vs_msg_down": "Against {o}, they should keep about {n}% more of their army than you do.", "vs_msg_even": "Against {o}, losses should be about even.",
   "vs_tip": "You have {f} points left. Best pick against them: {t}.", "vs_left": "You have {f} points left to spend.",
   "b_sol": "soldiers", "b_cmd": "Your command", "b_cmd_s": "It is shown on your commander in the game. The number of soldiers adapts to it.", "b_neu": "With neutral units", "b_non": "Without neutral units", "b_same": "The best army needs no neutral units.", "b_tag": "neutral", "b_neu_s": "Depending on your faction, neutral units can be far from you, so each build also has an army without them. An army never has more than one faction T4 unit.", "rk_pvp": "PvP ranking", "rk_pve": "PvE ranking", "rk_of": "{n} of 68", "rk_sort": "Sort", "rk_s_pvp": "Best in PvP", "rk_s_pve": "Best in PvE", "b_alt_pvp": "Ahead against {n} of 67 commanders.", "b_alt_pve": "{n} garrisons in a row, land cleared {p}% of the time.",
   "b_h": "Recommended builds", "b_pvp": "PvP", "b_pve": "PvE", "b_pvp_s": "Against other commanders", "b_pve_s": "Against level 9 land garrisons", "b_army": "Army", "b_tal": "Talents", "b_gear": "Equipment, 5 stars", "b_load": "Load in the simulator", "b_strong": "Strong against", "b_weak": "Weak against",
   "b_r_pvp": "Comes out ahead against {n} of 67 commanders, all equipped and with their recommended armies.", "b_r_pve": "Beats {n} garrisons in a row on average without resting. A level 9 land has 2: cleared {p}% of the time, with {l}% of the army left.",
-  "b_note": "Best builds found in simulated battles at level 50, respect 25. The result depends on your equipment: below 5 stars it will be weaker.",
+  "b_note": "Best builds found in simulated battles: level 50, respect 25 and unit abilities at maximum level. The result depends on your equipment: below 5 stars it will be weaker.",
   "vs_gear": "Equipment", "vs_g1": "Recommended, 5 stars", "vs_g0": "None", "vs_g1n": "For both commanders", "vs_g0n": "Neither for you nor for them", "vs_gh": "Recommended equipment", "vs_gs": "The best set found in simulated battles across all opponents, with 5-star stats and effect.",
-  "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, against a good opposing build. Different equipment and luck can change the outcome.",
+  "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, unit abilities at maximum, against a good opposing build. Different equipment and luck can change the outcome.",
   "stars_h": "Stats by star", "stars": "Stars", "eff1": "Effect", "effn": "Possible effects", "eff_note": "Values from 0 to 5 stars.", "cost_h": "Recruitment cost", "cost_note": "For one squad.", "wood": "Wood", "ore": "Ore", "grain": "Grain", "gold": "Gold", "time": "Time", "all_lv": "at all levels",
  },
 }
@@ -409,7 +409,9 @@ def builds_html(ctx, slug):
     return f'<section class="blds" id="builds"><h2 class="sh">{t["b_h"]}</h2><div class="bcmd"><label for="bcmd">{t["b_cmd"]}</label><input id="bcmd" type="number" inputmode="numeric" min="1" max="200" value="{BUILDS[slug]["cmd"]}"><small>{t["b_cmd_s"]}</small></div><div class="bgrid">{out}</div><p class="note">{t["b_neu_s"]}</p><p class="note">{t["b_note"]}</p></section>'
 
 def vs_html(ctx, slug):
-    if slug not in MATCH["m"]: return ""
+    if slug not in MATCH["m"]:
+        t = T[ctx.lang]
+        return f'<section class="vs" id="vs"><h3>{t["vs_h"]}</h3><p class="note">{t["vs_wait"]}</p></section>'
     t = T[ctx.lang]; lang = ctx.lang; opp = MATCH["opp"]
     groups = ""
     for side in ("good", "evil"):
