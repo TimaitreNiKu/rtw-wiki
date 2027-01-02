@@ -33,15 +33,15 @@ T = {
   "sim_locked_r": "Verrouillé : respect {r} requis", "sim_locked_t": "Verrouillé : 2 niveaux du titre requis", "sim_current": "Niveau actuel",
   "sim_none": "Aucun point investi.", "sim_max": "Max", "sim_clear": "Retirer tout", "sim_pick": "Touchez un nœud pour le sélectionner.", "sim_lv": "Niv.",
  "titles_h": "Titres et compétences par niveau", "level": "Niveau", "rounds": "Rounds", "title": "Titre", "skill": "Compétence",
-  "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "vs_h": "Qui affrontez-vous ?", "vs_opp": "Adversaire", "vs_choose": "Choisir un commandant…", "vs_own": "Votre armée", "vs_army": "Son armée", "vs_std": "Armée classique", "vs_oa": "100 % Parjures", "vs_oath": "Oathbreaker 100 %",
+  "effect15": "Effet au niveau 15", "also_on": "Aussi chez", "might": "Puissance", "focus": "Concentration", "speed_s": "Vitesse", "per_lv": "/niv.", "vs_h": "Qui affrontez-vous ?", "vs_opp": "Adversaire", "vs_choose": "Choisir un commandant…", "vs_own": "Votre armée", "vs_army": "Son armée", "vs_a0": "Avec unités neutres", "vs_a1": "Sans unité neutre", "vs_a2": "100 % Parjures",
   "vs_pick": "Choisissez un adversaire pour savoir si votre build est faible, moyen ou fort contre lui.", "vs_empty": "Placez d'abord des points de talent dans l'arbre.", "vs_fort": "Fort", "vs_moyen": "Moyen", "vs_faible": "Faible",
   "vs_msg_up": "Contre {o}, il devrait vous rester environ {n} % d'armée de plus qu'à lui.", "vs_msg_down": "Contre {o}, il devrait lui rester environ {n} % d'armée de plus qu'à vous.", "vs_msg_even": "Contre {o}, les pertes devraient être à peu près égales.",
   "vs_tip": "Il vous reste {f} points. Le meilleur choix contre lui : {t}.", "vs_left": "Il vous reste {f} points à placer.",
-  "b_sol": "soldats", "b_cmd": "Votre commandement", "b_cmd_s": "Il est affiché sur votre commandant en jeu. Le nombre de soldats s'y adapte.", "b_alt": "Sans Parjures :", "b_alt_e": "Sans Parjures ni Mûmakil :", "b_alt_pvp": "Avantage contre {n} commandants sur 67.", "b_alt_pve": "{n} garnisons d'affilée, territoire réussi {p} % du temps.",
+  "b_sol": "soldats", "b_cmd": "Votre commandement", "b_cmd_s": "Il est affiché sur votre commandant en jeu. Le nombre de soldats s'y adapte.", "b_neu": "Avec unités neutres", "b_non": "Sans unité neutre", "b_same": "La meilleure armée n'a besoin d'aucune unité neutre.", "b_tag": "neutre", "b_neu_s": "Selon votre faction, les unités neutres peuvent être loin de vous : chaque build a donc aussi une armée sans elles. Une armée n'a jamais plus d'une unité T4 de faction.", "rk_pvp": "Classement PvP", "rk_pve": "Classement PvE", "rk_of": "{n} sur 68", "rk_sort": "Trier", "rk_s_pvp": "Meilleurs en PvP", "rk_s_pve": "Meilleurs en PvE", "b_alt_pvp": "Avantage contre {n} commandants sur 67.", "b_alt_pve": "{n} garnisons d'affilée, territoire réussi {p} % du temps.",
   "b_h": "Builds conseillés", "b_pvp": "PvP", "b_pve": "PvE", "b_pvp_s": "Contre les autres commandants", "b_pve_s": "Contre les garnisons des territoires de niveau 9", "b_army": "Armée", "b_tal": "Talents", "b_gear": "Équipement, 5 étoiles", "b_load": "Charger dans le simulateur", "b_strong": "Fort contre", "b_weak": "Faible contre",
-  "b_r_pvp": "Prend l'avantage contre {n} commandants sur 67, tous équipés et avec leur meilleure armée.", "b_r_pve": "Bat en moyenne {n} garnisons d'affilée sans se reposer. Un territoire de niveau 9 en a 2 : réussi {p} % du temps, avec {l} % de l'armée restante.",
+  "b_r_pvp": "Prend l'avantage contre {n} commandants sur 67, tous équipés et avec leurs armées conseillées.", "b_r_pve": "Bat en moyenne {n} garnisons d'affilée sans se reposer. Un territoire de niveau 9 en a 2 : réussi {p} % du temps, avec {l} % de l'armée restante.",
   "b_note": "Meilleurs builds trouvés en combats simulés, niveau 50 et respect 25. Le résultat dépend de votre équipement : à moins de 5 étoiles, il sera plus faible.",
-  "vs_gear": "Équipement", "vs_g1": "Conseillé, 5 étoiles", "vs_g0": "Aucun", "vs_g1n": "Pour les deux commandants", "vs_g0n": "Ni pour vous, ni pour lui", "vs_gh": "Équipement conseillé", "vs_gs": "Le meilleur ensemble trouvé en combats simulés, tous adversaires confondus, 5 étoiles en statistiques et en effet. Il change avec l'armée choisie.",
+  "vs_gear": "Équipement", "vs_g1": "Conseillé, 5 étoiles", "vs_g0": "Aucun", "vs_g1n": "Pour les deux commandants", "vs_g0n": "Ni pour vous, ni pour lui", "vs_gh": "Équipement conseillé", "vs_gs": "Le meilleur ensemble trouvé en combats simulés, tous adversaires confondus, 5 étoiles en statistiques et en effet.",
   "vs_note": "Estimation tirée de centaines de milliers de combats simulés au niveau 50, respect 25, contre un bon build adverse. Un autre équipement et le hasard peuvent changer le résultat.",
   "stars_h": "Statistiques par étoile", "stars": "Étoiles", "eff1": "Effet", "effn": "Effets possibles", "eff_note": "Valeurs de 0 à 5 étoiles.", "cost_h": "Coût de recrutement", "cost_note": "Pour une escouade.", "wood": "Bois", "ore": "Minerai", "grain": "Céréales", "gold": "Or", "time": "Durée", "all_lv": "à tous les niveaux",
  },
@@ -68,15 +68,15 @@ T = {
   "sim_locked_r": "Locked: respect {r} required", "sim_locked_t": "Locked: needs 2 levels in its title", "sim_current": "Current level",
   "sim_none": "No points spent.", "sim_max": "Max", "sim_clear": "Remove all", "sim_pick": "Tap a node to select it.", "sim_lv": "Lv.",
  "titles_h": "Titles and skills by level", "level": "Level", "rounds": "Rounds", "title": "Title", "skill": "Skill",
-  "effect15": "Effect at level 15", "also_on": "Also on", "might": "Might", "focus": "Focus", "speed_s": "Speed", "per_lv": "/lv", "vs_h": "Who are you facing?", "vs_opp": "Opponent", "vs_choose": "Choose a commander…", "vs_own": "Your army", "vs_army": "Their army", "vs_std": "Standard army", "vs_oa": "100% Oathbreaker", "vs_oath": "Oathbreaker 100%",
+  "effect15": "Effect at level 15", "also_on": "Also on", "might": "Might", "focus": "Focus", "speed_s": "Speed", "per_lv": "/lv", "vs_h": "Who are you facing?", "vs_opp": "Opponent", "vs_choose": "Choose a commander…", "vs_own": "Your army", "vs_army": "Their army", "vs_a0": "With neutral units", "vs_a1": "Without neutral units", "vs_a2": "100% Oathbreaker",
   "vs_pick": "Choose an opponent to see whether your build is weak, average or strong against them.", "vs_empty": "Spend some talent points in the tree first.", "vs_fort": "Strong", "vs_moyen": "Average", "vs_faible": "Weak",
   "vs_msg_up": "Against {o}, you should keep about {n}% more of your army than they do.", "vs_msg_down": "Against {o}, they should keep about {n}% more of their army than you do.", "vs_msg_even": "Against {o}, losses should be about even.",
   "vs_tip": "You have {f} points left. Best pick against them: {t}.", "vs_left": "You have {f} points left to spend.",
-  "b_sol": "soldiers", "b_cmd": "Your command", "b_cmd_s": "It is shown on your commander in the game. The number of soldiers adapts to it.", "b_alt": "Without Oathbreakers:", "b_alt_e": "Without Oathbreakers or Mûmakil:", "b_alt_pvp": "Ahead against {n} of 67 commanders.", "b_alt_pve": "{n} garrisons in a row, land cleared {p}% of the time.",
+  "b_sol": "soldiers", "b_cmd": "Your command", "b_cmd_s": "It is shown on your commander in the game. The number of soldiers adapts to it.", "b_neu": "With neutral units", "b_non": "Without neutral units", "b_same": "The best army needs no neutral units.", "b_tag": "neutral", "b_neu_s": "Depending on your faction, neutral units can be far from you, so each build also has an army without them. An army never has more than one faction T4 unit.", "rk_pvp": "PvP ranking", "rk_pve": "PvE ranking", "rk_of": "{n} of 68", "rk_sort": "Sort", "rk_s_pvp": "Best in PvP", "rk_s_pve": "Best in PvE", "b_alt_pvp": "Ahead against {n} of 67 commanders.", "b_alt_pve": "{n} garrisons in a row, land cleared {p}% of the time.",
   "b_h": "Recommended builds", "b_pvp": "PvP", "b_pve": "PvE", "b_pvp_s": "Against other commanders", "b_pve_s": "Against level 9 land garrisons", "b_army": "Army", "b_tal": "Talents", "b_gear": "Equipment, 5 stars", "b_load": "Load in the simulator", "b_strong": "Strong against", "b_weak": "Weak against",
-  "b_r_pvp": "Comes out ahead against {n} of 67 commanders, all equipped and with their best army.", "b_r_pve": "Beats {n} garrisons in a row on average without resting. A level 9 land has 2: cleared {p}% of the time, with {l}% of the army left.",
+  "b_r_pvp": "Comes out ahead against {n} of 67 commanders, all equipped and with their recommended armies.", "b_r_pve": "Beats {n} garrisons in a row on average without resting. A level 9 land has 2: cleared {p}% of the time, with {l}% of the army left.",
   "b_note": "Best builds found in simulated battles at level 50, respect 25. The result depends on your equipment: below 5 stars it will be weaker.",
-  "vs_gear": "Equipment", "vs_g1": "Recommended, 5 stars", "vs_g0": "None", "vs_g1n": "For both commanders", "vs_g0n": "Neither for you nor for them", "vs_gh": "Recommended equipment", "vs_gs": "The best set found in simulated battles across all opponents, with 5-star stats and effect. It changes with the army you pick.",
+  "vs_gear": "Equipment", "vs_g1": "Recommended, 5 stars", "vs_g0": "None", "vs_g1n": "For both commanders", "vs_g0n": "Neither for you nor for them", "vs_gh": "Recommended equipment", "vs_gs": "The best set found in simulated battles across all opponents, with 5-star stats and effect.",
   "vs_note": "Estimate based on hundreds of thousands of simulated battles at level 50, respect 25, against a good opposing build. Different equipment and luck can change the outcome.",
   "stars_h": "Stats by star", "stars": "Stars", "eff1": "Effect", "effn": "Possible effects", "eff_note": "Values from 0 to 5 stars.", "cost_h": "Recruitment cost", "cost_note": "For one squad.", "wood": "Wood", "ore": "Ore", "grain": "Grain", "gold": "Gold", "time": "Time", "all_lv": "at all levels",
  },
@@ -173,7 +173,7 @@ def shell(ctx, title, body, desc="", active=""):
 <meta name="description" content="{esc(desc or t['sub'])}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{ctx.root}assets/style.css?v=5">
+<link rel="stylesheet" href="{ctx.root}assets/style.css?v=6">
 <link rel="icon" href="{ctx.root}assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -184,7 +184,7 @@ def shell(ctx, title, body, desc="", active=""):
 </div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">{esc(t['footer'])}</div></footer>
-<script src="{ctx.root}assets/app.js?v=2" defer></script>
+<script src="{ctx.root}assets/app.js?v=3" defer></script>
 </body></html>"""
 
 def _fix_href(m):
@@ -205,13 +205,19 @@ def tier_badge(lang, n):
 def divider(): return '<div class="rule"><span>◆</span></div>'
 
 # ---- cards
+RK_ICO = {"pvp": '<path d="M3 3l10.5 10.5M21 3L10.5 13.5M6 14l4 4M18 14l-4 4M8 16l-4.5 4.5M16 16l4.5 4.5M3 3v3.5M3 3h3.5M21 3v3.5M21 3h-3.5"/>', "pve": '<path d="M5 21V9H4V4h3v2h3V4h4v2h3V4h3v5h-1v12zM10 21v-5a2 2 0 0 1 4 0v5"/>'}
+def rk_svg(k): return f'<svg viewBox="0 0 24 24" aria-hidden="true">{RK_ICO[k]}</svg>'
+def rank_badge(lang, slug, k):
+    n = BUILDS[slug][k]["rank"]; t = T[lang]; lab = f'{t["rk_" + k]} : {t["rk_of"].format(n=n)}' if lang == "fr" else f'{t["rk_" + k]}: {t["rk_of"].format(n=n)}'
+    return f'<span class="rk {k}{" top" if n <= 3 else ""}" role="img" aria-label="{lab}" title="{lab}">{rk_svg(k)}{n}</span>'
+def ranks(lang, slug): return f'<div class="rks">{rank_badge(lang, slug, "pvp")}{rank_badge(lang, slug, "pve")}</div>'
 def hero_card(ctx, h):
     slug, name, tier, race, role = h
     t = T[ctx.lang]
     rl = tr(RACE_L, ctx.lang, RACES[race]); rol = tr(ROLE_L, ctx.lang, role) if role else t["no_role"]
     name = hero_name(slug, ctx.lang)
-    return f'''<a class="card hero" href="{ctx.lp}heroes/{slug}/" data-name="{esc((name + " " + h[1]).lower())}" data-tier="{tier}" data-race="{race}" data-role="{role or ''}" data-side="{side_of(slug)}">
- <div class="ph">{img_tag(himg(slug), name)}{tier_badge(ctx.lang, tier)}</div>
+    return f'''<a class="card hero" href="{ctx.lp}heroes/{slug}/" data-name="{esc((name + " " + h[1]).lower())}" data-tier="{tier}" data-race="{race}" data-role="{role or ''}" data-side="{side_of(slug)}" data-pvp="{BUILDS[slug]["pvp"]["rank"]}" data-pve="{BUILDS[slug]["pve"]["rank"]}">
+ <div class="ph">{img_tag(himg(slug), name)}{tier_badge(ctx.lang, tier)}{ranks(ctx.lang, slug)}</div>
  <div class="meta"><h3>{esc(name)}</h3><p>{esc(rl)} · {esc(rol)}</p></div></a>'''
 
 def item_race_label(ctx, it):
@@ -270,7 +276,8 @@ def page_heroes(lang):
     roles = [(r, tr(ROLE_L, lang, r)) for r in ["Balanced", "Leader", "Strategist", "Support", "Warrior"]]
     sides = [("good", t["good"]), ("evil", t["evil"])]
     tools = toolbar(ctx, [select(t["faction"], "side", sides), select(t["tier"], "tier", [("3", "3"), ("2", "2"), ("1", "1")]),
-                          select(t["race"], "race", races), select(t["role"], "role", roles)])
+                          select(t["race"], "race", races), select(t["role"], "role", roles),
+                          f'<select id="sort" aria-label="{t["rk_sort"]}"><option value="">{t["rk_sort"]}</option><option value="pvp">{t["rk_s_pvp"]}</option><option value="pve">{t["rk_s_pve"]}</option></select>'])
     body = f'<h1 class="pt">{t["heroes"]}</h1><p class="pd">{t["heroes_d"]}</p>{tools}<div class="grid heroes" id="list">{cards}</div><p class="none" id="none" hidden>{t["none"]}</p>'
     write(f"{lang}/heroes", shell(ctx, t["heroes"], body, t["heroes_d"], "heroes"))
 
@@ -352,7 +359,7 @@ def sim_html(ctx, slug):
 <div class="btns"><button type="button" id="b-reset">{t["sim_reset"]}</button><button type="button" id="b-copy">{t["sim_copy"]}</button></div></div>
 <div class="simbody"><div class="tree" id="tree"></div><aside class="panel2" id="panel"></aside></div>
 <script type="application/json" id="sim-data">{data}</script>
-<script src="{ctx.root}assets/sim.js?v=6" defer></script></section>'''
+<script src="{ctx.root}assets/sim.js?v=7" defer></script></section>'''
 
 def norm_u(n):
     import unicodedata
@@ -375,24 +382,24 @@ def builds_html(ctx, slug):
             z = ""
             for n, pts, per in a:
                 u = uby[norm_u(n)]; k = f"{round(cmd * pts / 100 * per):,}".replace(",", "\u202f" if lang == "fr" else ",")
-                z += f'<a class="chip" href="{ctx.lp}units/{u[1]}/">{img_tag(uimg(u[1]), u[0])}<span>{esc(u[0])}<small><b data-k="{pts * per / 100:g}">{k}</b> {t["b_sol"]} · {pc(pts)}</small></span></a>'
+                z += f'<a class="chip" href="{ctx.lp}units/{u[1]}/">{img_tag(uimg(u[1]), u[0])}<span>{esc(u[0])}<small><b data-k="{pts * per / 100:g}">{k}</b> {t["b_sol"]} · {pc(pts)}{" · <i>" + t["b_tag"] + "</i>" if n in BUILDS["_neutral"] else ""}</small></span></a>'
             return f'<div class="chips troops">{z}</div>'
-        army = troops(b["army"])
         if b.get("alt"):
             x = b["alt"]
-            army += f'<p class="balt"><b>{t["b_alt_e" if side_of(slug) == "evil" else "b_alt"]}</b> {t["b_alt_" + kind].format(n=x["wins"] if kind == "pvp" else num(x["beat"]), p=x.get("clear"))}</p>' + troops(x["army"])
+            army = f'<h4>{t["b_neu"]}</h4>{troops(b["army"])}<h4>{t["b_non"]}</h4><p class="balt">{t["b_alt_" + kind].format(n=x["wins"] if kind == "pvp" else num(x["beat"]), p=x.get("clear"))}</p>{troops(x["army"])}'
+        else:
+            army = f'<h4>{t["b_non"]}</h4><p class="balt">{t["b_same"]}</p>{troops(b["army"])}'
         gear = "".join(f'<a class="chip" href="{ctx.lp}items/{a}/">{img_tag(iimg(by[a][1]), by[a][0])}<span>{esc(by[a][0])}{f"<small>{esc(e)}</small>" if e else ""}</span></a>' for a, e in b["gear"])
         if kind == "pvp":
             res = f'<p>{t["b_r_pvp"].format(n=b["wins"])}</p>' + (f'<p><b class="up">{t["b_strong"]}</b> {links(b["best"])}</p>' if b["best"] else "") + (f'<p><b class="down">{t["b_weak"]}</b> {links(b["worst"])}</p>' if b["worst"] else "")
         else:
             res = f'<p>{t["b_r_pve"].format(n=num(b["beat"]), p=b["clear"], l=b["left"])}</p>'
         link = "l=50&amp;r=25&amp;t=" + ",".join(str(p[i * 3]) for i in range(4)) + "&amp;s=" + ",".join(f"{p[i * 3 + 1]}.{p[i * 3 + 2]}" for i in range(4))
-        own = 1 if sum(a[1] for a in b["army"] if a[0] == "Oathbreaker") > 50 else 0
-        out += f'''<article class="bld"><header><h3>{t["b_" + kind]}</h3><p>{t["b_" + kind + "_s"]}</p></header>
-<div class="bres">{res}</div><h4>{t["b_army"]}</h4>{army}<h4>{t["b_tal"]}</h4><ul class="btal">{tal}</ul>
+        out += f'''<article class="bld"><header><h3>{t["b_" + kind]} {rank_badge(lang, slug, kind)}</h3><p>{t["b_" + kind + "_s"]}</p></header>
+<div class="bres">{res}</div>{army}<h4>{t["b_tal"]}</h4><ul class="btal">{tal}</ul>
 <h4>{t["b_gear"]}</h4><div class="chips">{gear}</div>
-<button type="button" class="bload" data-b="{link}" data-own="{own}">{t["b_load"]}</button></article>'''
-    return f'<section class="blds" id="builds"><h2 class="sh">{t["b_h"]}</h2><div class="bcmd"><label for="bcmd">{t["b_cmd"]}</label><input id="bcmd" type="number" inputmode="numeric" min="1" max="200" value="{BUILDS[slug]["cmd"]}"><small>{t["b_cmd_s"]}</small></div><div class="bgrid">{out}</div><p class="note">{t["b_note"]}</p></section>'
+<button type="button" class="bload" data-b="{link}" data-own="0">{t["b_load"]}</button></article>'''
+    return f'<section class="blds" id="builds"><h2 class="sh">{t["b_h"]}</h2><div class="bcmd"><label for="bcmd">{t["b_cmd"]}</label><input id="bcmd" type="number" inputmode="numeric" min="1" max="200" value="{BUILDS[slug]["cmd"]}"><small>{t["b_cmd_s"]}</small></div><div class="bgrid">{out}</div><p class="note">{t["b_neu_s"]}</p><p class="note">{t["b_note"]}</p></section>'
 
 def vs_html(ctx, slug):
     if slug not in MATCH["m"]: return ""
@@ -401,11 +408,11 @@ def vs_html(ctx, slug):
     for side in ("good", "evil"):
         hs = sorted((h for h in HEROES if side_of(h[0]) == side and h[0] in opp), key=lambda h: (-h[2], hero_name(h[0], lang)))
         groups += f'<optgroup label="{t[side]}">' + "".join(f'<option value="{opp.index(h[0])}">{esc(hero_name(h[0], lang))}</option>' for h in hs) + "</optgroup>"
-    army = lambda s, k: ", ".join(f"{n} {p} %" if lang == "fr" else f"{n} {p}%" for n, p in MATCH[k][s])
+    army = lambda s, k: ", ".join(f"{n} {p} %" if lang == "fr" else f"{n} {p}%" for n, p in MATCH["army"][s][k])
     names = [x["name"][lang] for ti in HERO_JSON[slug]["titles"] for x in [ti] + ti["skills"]]
-    data = {"slug": slug, "self": opp.index(slug), "m": [MATCH["m"][slug], MATCH["g"][slug]], "armies": [[army(s, k) for s in opp] for k in ("army", "garmy")], "names": names, "i18n": {k: v for k, v in t.items() if k.startswith("vs_")}}
+    data = {"slug": slug, "self": opp.index(slug), "m": [MATCH["m"][slug], MATCH["g"][slug]], "armies": [[army(s, k) for s in opp] for k in range(3)], "names": names, "i18n": {k: v for k, v in t.items() if k.startswith("vs_")}}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    arm = f'<option value="0">{t["vs_std"]}</option><option value="1">{t["vs_oa"]}</option>'
+    arm = "".join(f'<option value="{i}">{t["vs_a" + str(i)]}</option>' for i in range(3))
     by = {it[2]: it for it in ITEMS}
     def gcard(islug, eff):
         it = by[islug]
@@ -418,7 +425,7 @@ def vs_html(ctx, slug):
 <label>{t["vs_gear"]}<select id="vs-gear"><option value="1">{t["vs_g1"]}</option><option value="0">{t["vs_g0"]}</option></select><small id="vs-gear-note"></small></label></div>
 <div class="vsout" id="vs-out" aria-live="polite"></div><div id="vs-gbox"><h4>{t["vs_gh"]}</h4>{gear}<p class="note">{t["vs_gs"]}</p></div><p class="note">{t["vs_note"]}</p>
 <script type="application/json" id="vs-data">{js}</script>
-<script src="{ctx.root}assets/versus.js?v=2" defer></script></section>'''
+<script src="{ctx.root}assets/versus.js?v=3" defer></script></section>'''
 
 def titles_html(ctx, slug):
     d = HERO_JSON.get(slug)
@@ -464,6 +471,7 @@ def page_hero(lang, h):
     body = f'''<a class="back" href="{ctx.lp}heroes/">{t['back_h']}</a>
 <article class="detail"><div class="portrait">{img_tag(himg(slug), name)}</div>
 <div class="info"><p class="kick">{t['tier_n'].format(n=tier)}</p><h1>{esc(name)}</h1>
+<ul class="rkl">{"".join(f'<li>{rank_badge(lang, slug, k)}<span>{t["rk_" + k]}<b>{t["rk_of"].format(n=BUILDS[slug][k]["rank"])}</b></span></li>' for k in ("pvp", "pve"))}</ul>
 <ul class="facts"><li><span>{t['race']}</span><b>{esc(rl)}</b></li><li><span>{t['role']}</span><b>{esc(rol)}</b></li><li><span>{t['faction']}</span><b>{t[side_of(slug)]}</b></li></ul>
 {stats_html(ctx, slug)}{'' if slug in HERO_JSON else f'<p class="note">{t["hero_note"]}</p>'}
 {f'<h2 class="sh sm">{t["signature"]}</h2><div class="sigs">{sig_html}</div>' if sig else ''}</div></article>

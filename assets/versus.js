@@ -3,10 +3,10 @@
   var el = document.getElementById('vs-data');
   if (!el) return;
   var V = JSON.parse(el.textContent), I = V.i18n, $ = function (id) { return document.getElementById(id); };
-  var KEY = 'vs-' + V.slug, LIM = 20, build = null;
+  var KEY = 'vs3-' + V.slug, LIM = 20, build = null;
   function gear() { return +$('vs-gear').value; }
-  // m = [sans, avec équipement] × 2 armées × (adversaires × 2 armées) × [base, 12 talents] ; valeurs en points de % d'armée restante
-  function row(opp) { return V.m[gear()][+$('vs-own').value][opp * 2 + (+$('vs-army').value)]; }
+  // m = [sans, avec équipement] × 3 armées × (adversaires × 3 armées) × [base, 12 talents] ; valeurs en points de % d'armée restante
+  function row(opp) { return V.m[gear()][+$('vs-own').value][opp * 3 + (+$('vs-army').value)]; }
   function feats(b) {
     var x = [];
     b.t.forEach(function (t, i) { x.push(t / 15); b.s[i].forEach(function (s) { x.push(s / 7); }); });
@@ -29,12 +29,12 @@
     if (!build) return;
     var o = $('vs-opp').value, box = $('vs-out');
     try { localStorage.setItem(KEY, [o, $('vs-own').value, $('vs-army').value, $('vs-gear').value].join('|')); } catch (e) {}
-    $('vs-own-note').textContent = +$('vs-own').value ? I.vs_oath : V.armies[gear()][V.self];
+    $('vs-own-note').textContent = V.armies[+$('vs-own').value][V.self];
     $('vs-gear-note').textContent = gear() ? I.vs_g1n : I.vs_g0n;
     $('vs-gbox').hidden = !gear();
     document.querySelectorAll('.vsgear').forEach(function (g) { g.hidden = g.dataset.own !== $('vs-own').value; });
     if (o === '') { box.className = 'vsout'; box.innerHTML = '<p class="vsmsg">' + I.vs_pick + '</p>'; $('vs-army-note').textContent = ''; return; }
-    $('vs-army-note').textContent = +$('vs-army').value ? I.vs_oath : V.armies[gear()][o];
+    $('vs-army-note').textContent = V.armies[+$('vs-army').value][o];
     if (!build.spent) { box.className = 'vsout'; box.innerHTML = '<p class="vsmsg">' + I.vs_empty + '</p>'; return; }
     var r = row(+o), s = Math.round(score(r, feats(build))), c = cls(s), name = $('vs-opp').selectedOptions[0].textContent, t = tip(r);
     box.className = 'vsout ' + c;

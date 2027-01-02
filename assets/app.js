@@ -24,6 +24,12 @@
     count.textContent = shown + ' ' + count.dataset.label;
     none.hidden = shown !== 0;
   }
+  var sort = document.getElementById('sort');
+  if (sort) sort.addEventListener('change', function () {
+    var k = sort.value;
+    (k ? cards.slice().sort(function (a, b) { return a.dataset[k] - b.dataset[k]; }) : cards).forEach(function (c) { list.appendChild(c); });
+    list.dataset.sort = k;
+  });
   q.addEventListener('input', apply);
   selects.forEach(function (s) { s.addEventListener('change', apply); });
   apply();
